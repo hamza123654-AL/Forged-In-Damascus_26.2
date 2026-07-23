@@ -1,0 +1,13 @@
+{
+  "itemGroup.forgedindamascus": "Example Mod Tab",
+  "block.forgedindamascus.example_block": "Example Block",
+  "item.forgedindamascus.example_item": "Example Item",
+
+  "forgedindamascus.configuration.title": "Forged In Damascus Configs",
+  "forgedindamascus.configuration.section.forgedindamascus.common.toml": "Forged In Damascus Configs",
+  "forgedindamascus.configuration.section.forgedindamascus.common.toml.title": "Forged In Damascus Configs",
+  "forgedindamascus.configuration.items": "Item List",
+  "forgedindamascus.configuration.logDirtBlock": "Log Dirt Block",
+  "forgedindamascus.configuration.magicNumberIntroduction": "Magic Number Text",
+  "forgedindamascus.configuration.magicNumber": "Magic Number"
+}
