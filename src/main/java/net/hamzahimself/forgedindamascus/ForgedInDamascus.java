@@ -1,5 +1,8 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.hamzahimself.forgedindamascus.creativemodetab.ModCreativeModeTabs;
+import net.hamzahimself.forgedindamascus.item.Moditems;
+import net.minecraft.world.item.CreativeModeTab;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -31,6 +34,9 @@ public class ForgedInDamascus {
         modEventBus.addListener(this::commonSetup);
 
 
+        ModCreativeModeTabs.register(modEventBus);
+
+        Moditems.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 
