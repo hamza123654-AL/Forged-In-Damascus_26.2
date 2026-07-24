@@ -1,6 +1,14 @@
 {
  "item.forgedindamascus.pig_iron_ingot": "Pig Iron Ingot",
  "item.forgedindamascus.cast_iron_ingot": "Cast Iron Ingot",
+ "item.forgedindamascus.damascus_steel_ingot": "Damascus Steel Ingot",
+ "item.forgedindamascus.coke_coal": "Coke Coal",
+
+
+ "block.forgedindamascus.block_of_damascus_steel": "Block of Damascus Steel",
+ "block.forgedindamascus.block_of_pig_iron": "Block of Pig Iron",
+ "block.forgedindamascus.block_of_cast_iron": "Block of Cast Iron",
+ "block.forgedindamascus.block_of_coke_coal": "Block of Coke Coal",
 
 
 

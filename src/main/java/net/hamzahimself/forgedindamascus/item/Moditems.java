@@ -11,6 +11,8 @@ public class Moditems {
 
     public static final DeferredItem<Item> PIGIRONINGOT = ITEMS.registerSimpleItem("pig_iron_ingot");
     public static final DeferredItem<Item> CASTIRONINGOT = ITEMS.registerSimpleItem("cast_iron_ingot");
+    public static final DeferredItem<Item> DAMASCUSSTEELINGOT = ITEMS.registerSimpleItem("damascus_steel_ingot");
+    public static final DeferredItem<Item> COKECOAL = ITEMS.registerSimpleItem("coke_coal");
 
 
     public static void register(IEventBus eventBus) {

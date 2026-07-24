@@ -1,6 +1,7 @@
 package net.hamzahimself.forgedindamascus.creativemodetab;
 
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
+import net.hamzahimself.forgedindamascus.block.Modblocks;
 import net.hamzahimself.forgedindamascus.item.Moditems;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -16,12 +17,17 @@ public class ModCreativeModeTabs {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ForgedInDamascus.MOD_ID);
 
     public static final Supplier<CreativeModeTab> FORGED_IN_DAMASCUS = CREATIVE_MOD_TABS.register("forged_in_damascus_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(Moditems.PIGIRONINGOT.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(Moditems.DAMASCUSSTEELINGOT.get()))
                     .title(Component.translatable("creativetab.forged_in_damascus"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(Moditems.DAMASCUSSTEELINGOT);
+                        output.accept(Modblocks.DAMASCUS_STEEL_BLOCK);
                         output.accept(Moditems.PIGIRONINGOT);
+                        output.accept(Modblocks.PIG_IRON_BLOCK);
                         output.accept(Moditems.CASTIRONINGOT);
-
+                        output.accept(Modblocks.CAST_IRON_BLOCK);
+                        output.accept(Moditems.COKECOAL);
+                        output.accept(Modblocks.COKE_COAL_BLOCK);
                     })
                     .build());
 

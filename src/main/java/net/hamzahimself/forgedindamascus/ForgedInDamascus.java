@@ -1,5 +1,6 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.hamzahimself.forgedindamascus.block.Modblocks;
 import net.hamzahimself.forgedindamascus.creativemodetab.ModCreativeModeTabs;
 import net.hamzahimself.forgedindamascus.item.Moditems;
 import net.minecraft.world.item.CreativeModeTab;
@@ -37,6 +38,7 @@ public class ForgedInDamascus {
         ModCreativeModeTabs.register(modEventBus);
 
         Moditems.register(modEventBus);
+        Modblocks.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 
