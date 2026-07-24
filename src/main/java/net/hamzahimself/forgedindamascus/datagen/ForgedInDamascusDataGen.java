@@ -28,5 +28,6 @@ public class ForgedInDamascusDataGen {
                         lookupProvider));
 
         generator.addProvider(true, new ModRecipeProvider.runner(packOutput,lookupProvider));
+        generator.addProvider(true, new ModDataMapProvider(packOutput,lookupProvider));
     }
 }
