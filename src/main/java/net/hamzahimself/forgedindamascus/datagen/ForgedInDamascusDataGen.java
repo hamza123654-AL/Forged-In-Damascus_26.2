@@ -22,12 +22,14 @@ public class ForgedInDamascusDataGen {
         var lookupProvider = event.getLookupProvider();
 
         generator.addProvider(true, new ModModelProvider(packOutput));
-        generator.addProvider(true,new ModBlocksTagsProvider(packOutput, lookupProvider));
         generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(ModBLocksLootTableProvider::new, LootContextParamSets.BLOCK)),
                         lookupProvider));
 
         generator.addProvider(true, new ModRecipeProvider.runner(packOutput,lookupProvider));
         generator.addProvider(true, new ModDataMapProvider(packOutput,lookupProvider));
+        generator.addProvider(true, new ModItemTagsProvider(packOutput,lookupProvider));
+        generator.addProvider(true,new ModBlocksTagsProvider(packOutput, lookupProvider));
+
     }
 }

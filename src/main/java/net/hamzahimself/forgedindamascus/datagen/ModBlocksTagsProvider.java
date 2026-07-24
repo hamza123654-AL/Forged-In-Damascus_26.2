@@ -2,6 +2,7 @@ package net.hamzahimself.forgedindamascus.datagen;
 
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
 import net.hamzahimself.forgedindamascus.block.ModBlocks;
+import net.hamzahimself.forgedindamascus.tags.blocks.CommonBlockTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -32,5 +33,20 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
         tag(BlockTags.INFINIBURN_OVERWORLD).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
         tag(BlockTags.INFINIBURN_END).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
         tag(BlockTags.INFINIBURN_NETHER).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
+
+
+
+        //common tags
+        tag(CommonBlockTags.STORAGE_BLOCKS_CAST_IRON).add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()));
+        tag(CommonBlockTags.STORAGE_BLOCKS_PIG_IRON).add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()));
+        tag(CommonBlockTags.STORAGE_BLOCKS_COKE_COAL).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
+        tag(CommonBlockTags.STORAGE_BLOCKS_DAMASCUS_STEEL).add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BLOCK.get()));
+
+
+        tag(CommonBlockTags.STORAGE_BLOCKS)
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()));
     }
 }

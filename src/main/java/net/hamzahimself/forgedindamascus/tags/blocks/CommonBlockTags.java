@@ -1,0 +1,34 @@
+package net.hamzahimself.forgedindamascus.tags.blocks;
+
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.level.block.Block;
+
+public class CommonBlockTags {
+    //tags
+    public static final TagKey<Block> STORAGE_BLOCKS_DAMASCUS_STEEL = createCBlockTag("storage_blocks/damascus_steel");
+    public static final TagKey<Block> STORAGE_BLOCKS_PIG_IRON = createCBlockTag("storage_blocks/pig_iron");
+    public static final TagKey<Block> STORAGE_BLOCKS_COKE_COAL = createCBlockTag("storage_blocks/coke_coal");
+    public static final TagKey<Block> STORAGE_BLOCKS_CAST_IRON = createCBlockTag("storage_blocks/cast_iron");
+    public static final TagKey<Block> STORAGE_BLOCKS = createCBlockTag("storage_blocks");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    private static TagKey<Block> createCBlockTag(String name) {
+        return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c",name));
+    }
+}
