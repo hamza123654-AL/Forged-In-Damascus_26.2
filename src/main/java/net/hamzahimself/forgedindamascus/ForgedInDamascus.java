@@ -1,16 +1,12 @@
 package net.hamzahimself.forgedindamascus;
 
-import net.hamzahimself.forgedindamascus.block.Modblocks;
+import net.hamzahimself.forgedindamascus.block.ModBlocks;
 import net.hamzahimself.forgedindamascus.creativemodetab.ModCreativeModeTabs;
 import net.hamzahimself.forgedindamascus.item.Moditems;
-import net.minecraft.world.item.CreativeModeTab;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
 
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
@@ -38,7 +34,7 @@ public class ForgedInDamascus {
         ModCreativeModeTabs.register(modEventBus);
 
         Moditems.register(modEventBus);
-        Modblocks.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 
