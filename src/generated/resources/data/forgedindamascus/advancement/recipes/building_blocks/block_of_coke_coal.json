@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_coke_coal": {
+      "conditions": {
+        "items": [
+          {
+            "items": "forgedindamascus:coke_coal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "forgedindamascus:block_of_coke_coal"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_coke_coal"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "forgedindamascus:block_of_coke_coal"
+    ]
+  }
+}

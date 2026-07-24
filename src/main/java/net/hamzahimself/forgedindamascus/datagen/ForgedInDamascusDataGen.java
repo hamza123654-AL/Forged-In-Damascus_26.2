@@ -26,5 +26,7 @@ public class ForgedInDamascusDataGen {
         generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(ModBLocksLootTableProvider::new, LootContextParamSets.BLOCK)),
                         lookupProvider));
+
+        generator.addProvider(true, new ModRecipeProvider.runner(packOutput,lookupProvider));
     }
 }

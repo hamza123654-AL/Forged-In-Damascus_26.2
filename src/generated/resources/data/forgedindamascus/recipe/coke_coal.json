@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    "forgedindamascus:block_of_coke_coal"
+  ],
+  "result": {
+    "count": 9,
+    "id": "forgedindamascus:coke_coal"
+  }
+}
