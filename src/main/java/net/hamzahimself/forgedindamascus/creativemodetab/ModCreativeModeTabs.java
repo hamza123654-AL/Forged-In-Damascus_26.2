@@ -1,8 +1,8 @@
 package net.hamzahimself.forgedindamascus.creativemodetab;
 
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
-import net.hamzahimself.forgedindamascus.block.ModBlocks;
-import net.hamzahimself.forgedindamascus.item.Moditems;
+import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
+import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -21,10 +21,13 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativetab.forged_in_damascus"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(Moditems.DAMASCUSSTEELINGOT);
+                        output.accept(Moditems.DAMASCUSSTEELNUGGET);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BLOCK);
                         output.accept(Moditems.PIGIRONINGOT);
+                        output.accept(Moditems.PIGIRONNUGGET);
                         output.accept(ModBlocks.PIG_IRON_BLOCK);
                         output.accept(Moditems.CASTIRONINGOT);
+                        output.accept(Moditems.CASTIRONNUGGET);
                         output.accept(ModBlocks.CAST_IRON_BLOCK);
                         output.accept(Moditems.COKECOAL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);

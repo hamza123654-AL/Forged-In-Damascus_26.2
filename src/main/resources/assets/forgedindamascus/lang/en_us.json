@@ -2,6 +2,9 @@
  "item.forgedindamascus.pig_iron_ingot": "Pig Iron Ingot",
  "item.forgedindamascus.cast_iron_ingot": "Cast Iron Ingot",
  "item.forgedindamascus.damascus_steel_ingot": "Damascus Steel Ingot",
+ "item.forgedindamascus.damascus_steel_nugget": "Damascus Steel Nugget",
+ "item.forgedindamascus.pig_iron_nugget": "Pig Iron Nugget",
+ "item.forgedindamascus.cast_iron_nugget": "Cast Iron Nugget",
  "item.forgedindamascus.coke_coal": "Coke Coal",
 
 
@@ -14,5 +17,6 @@
 
 
 
- "creativetab.forged_in_damascus": "Forged In Damascus"
+ "creativetab.forged_in_damascus": "Forged In Damascus",
+ "tooltip.forgedindamascus.coke.coal.block": "§7Burns indefinitly like Netherrack"
 }

@@ -1,8 +1,8 @@
 package net.hamzahimself.forgedindamascus.datagen;
 
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
-import net.hamzahimself.forgedindamascus.block.ModBlocks;
-import net.hamzahimself.forgedindamascus.item.Moditems;
+import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
+import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
@@ -19,6 +19,9 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.CASTIRONINGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.COKECOAL.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUSSTEELINGOT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUSSTEELNUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.PIGIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.CASTIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
 
 
 

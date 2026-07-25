@@ -1,7 +1,7 @@
 package net.hamzahimself.forgedindamascus.datagen;
 
 
-import net.hamzahimself.forgedindamascus.block.ModBlocks;
+import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.loot.BlockLootSubProvider;

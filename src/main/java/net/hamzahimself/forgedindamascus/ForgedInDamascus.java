@@ -1,8 +1,8 @@
 package net.hamzahimself.forgedindamascus;
 
-import net.hamzahimself.forgedindamascus.block.ModBlocks;
+import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.creativemodetab.ModCreativeModeTabs;
-import net.hamzahimself.forgedindamascus.item.Moditems;
+import net.hamzahimself.forgedindamascus.items.Moditems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;

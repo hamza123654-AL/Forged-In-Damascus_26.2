@@ -1,6 +1,6 @@
 package net.hamzahimself.forgedindamascus.datagen;
 
-import net.hamzahimself.forgedindamascus.item.Moditems;
+import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.DataMapProvider;
