@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    "forgedindamascus:block_of_damascus_steel"
+  ],
+  "result": {
+    "count": 9,
+    "id": "forgedindamascus:damascus_steel_ingot"
+  }
+}

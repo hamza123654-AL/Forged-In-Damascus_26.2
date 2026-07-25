@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    "forgedindamascus:block_of_pig_iron"
+  ],
+  "result": {
+    "count": 9,
+    "id": "forgedindamascus:pig_iron_ingot"
+  }
+}
