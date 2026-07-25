@@ -10,8 +10,14 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.ButtonBlock;
+import net.minecraft.world.level.block.PressurePlateBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -23,23 +29,97 @@ public class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(ForgedInDamascus.MOD_ID);
 
+    //damascus steel
     public static final DeferredBlock<Block> DAMASCUS_STEEL_BLOCK = registerblock("block_of_damascus_steel",
             properties -> new Block(properties.strength(4f)
-                    .requiresCorrectToolForDrops().sound(SoundType.NETHERITE_BLOCK)));
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_GRAY)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .sound(SoundType.NETHERITE_BLOCK)));
 
+    public static final DeferredBlock<Block> DAMASCUS_STEEL_BUTTON = registerblock("damascus_steel_button",
+            properties -> new ButtonBlock(BlockSetType.IRON,200,properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .pushReaction(PushReaction.DESTROY)
+                    .noCollision()
+                    .sound(SoundType.METAL)),Component.translatable("tooltip.forgedindamascus.damascus.steel.button"));
+
+    public static final DeferredBlock<Block> DAMASCUS_STEEL_PRESSURE_PLATE = registerblock("damascus_steel_pressure_plate",
+            properties -> new PressurePlateBlock(BlockSetType.IRON,properties
+                    .forceSolidOn()
+                    .mapColor(MapColor.COLOR_GRAY)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noCollision()
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
+    //coke coal
     public static final DeferredBlock<Block> COKE_COAL_BLOCK = registerblock("block_of_coke_coal",
             properties -> new Block(properties.strength(4f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)),Component.translatable("tooltip.forgedindamascus.coke.coal.block"));
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_CYAN)
+                    .instrument(NoteBlockInstrument.PIGLIN)
+                    .sound(SoundType.STONE)),Component.translatable("tooltip.forgedindamascus.coke.coal.block"));
 
+    //pig iron
     public static final DeferredBlock<Block> PIG_IRON_BLOCK = registerblock("block_of_pig_iron",
             properties -> new Block(properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_PINK)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .sound(SoundType.METAL)));
+
+    public static final DeferredBlock<Block> PIG_IRON_BUTTON = registerblock("pig_iron_button",
+            properties -> new ButtonBlock(BlockSetType.IRON,100,properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .pushReaction(PushReaction.DESTROY)
+                    .noCollision()
+                    .sound(SoundType.METAL)),Component.translatable("tooltip.forgedindamascus.pigiron_button.block"));
+
+    public static final DeferredBlock<Block> PIG_IRON_PRESSURE_PLATE = registerblock("pig_iron_pressure_plate",
+            properties -> new PressurePlateBlock(BlockSetType.IRON,properties
+                    .forceSolidOn()
+                    .mapColor(MapColor.COLOR_PINK)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noCollision()
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.METAL)));
 
+    //cast iron
     public static final DeferredBlock<Block> CAST_IRON_BLOCK = registerblock("block_of_cast_iron",
             properties -> new Block(properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_CYAN)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .sound(SoundType.METAL)));
+
+ public static final DeferredBlock<Block> CAST_IRON_BUTTON = registerblock("cast_iron_button",
+            properties -> new ButtonBlock(BlockSetType.IRON,60,properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .pushReaction(PushReaction.DESTROY)
+                    .noCollision()
+                    .sound(SoundType.METAL)),Component.translatable("tooltip.forgedindamascus.cast.iron.button"));
+
+  public static final DeferredBlock<Block> CAST_IRON_PRESSURE_PLATE = registerblock("cast_iron_pressure_plate",
+            properties -> new PressurePlateBlock(BlockSetType.IRON,properties
+                    .forceSolidOn()
+                    .mapColor(MapColor.COLOR_CYAN)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noCollision()
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.METAL)));
 
 
+
+
+
+
+
+
+  
     private static <T extends Block> DeferredBlock<T> registerblock(String name, Function<BlockBehaviour.Properties,T> function) {
         DeferredBlock<T> toReturn = BLOCKS.registerBlock(name, function);
         registerBlockItem(name, toReturn);

@@ -2,6 +2,14 @@
   "type": "minecraft:crafting_shapeless",
   "group": "Damascus Recipes",
   "ingredients": [
+    "forgedindamascus:cast_iron_nugget",
+    "forgedindamascus:cast_iron_nugget",
+    "forgedindamascus:cast_iron_nugget",
+    "forgedindamascus:cast_iron_nugget",
+    "forgedindamascus:cast_iron_nugget",
+    "forgedindamascus:cast_iron_nugget",
+    "forgedindamascus:cast_iron_nugget",
+    "forgedindamascus:cast_iron_nugget",
     "forgedindamascus:cast_iron_nugget"
   ],
   "result": {

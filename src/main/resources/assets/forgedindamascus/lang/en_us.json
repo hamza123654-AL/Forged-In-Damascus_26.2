@@ -11,6 +11,12 @@
  "block.forgedindamascus.block_of_damascus_steel": "Block of Damascus Steel",
  "block.forgedindamascus.block_of_pig_iron": "Block of Pig Iron",
  "block.forgedindamascus.block_of_cast_iron": "Block of Cast Iron",
+ "block.forgedindamascus.cast_iron_button": "Cast Iron Button",
+ "block.forgedindamascus.pig_iron_button": "Pig Iron Button",
+ "block.forgedindamascus.damascus_steel_button": "Damascus Steel Button",
+ "block.forgedindamascus.pig_iron_pressure_plate": "Pig Iron Pressure Plate",
+ "block.forgedindamascus.cast_iron_pressure_plate": "Cast Iron Pressure Plate",
+ "block.forgedindamascus.damascus_steel_pressure_plate": "Damascus Steel Pressure Plate",
  "block.forgedindamascus.block_of_coke_coal": "Block of Coke Coal",
 
 
@@ -18,5 +24,8 @@
 
 
  "creativetab.forged_in_damascus": "Forged In Damascus",
- "tooltip.forgedindamascus.coke.coal.block": "§7Burns indefinitly like Netherrack"
+ "tooltip.forgedindamascus.coke.coal.block": "§7Burns indefinitly like Netherrack",
+ "tooltip.forgedindamascus.cast.iron.button": "§7Stays on for 3 seconds",
+ "tooltip.forgedindamascus.pigiron_button.block": "§7Stays on for 5 seconds",
+ "tooltip.forgedindamascus.damascus.steel.button": "§7Stays on for 10 seconds"
 }

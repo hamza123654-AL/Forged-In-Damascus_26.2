@@ -1,10 +1,12 @@
 package net.hamzahimself.forgedindamascus.datagen;
 
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
+import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.hamzahimself.forgedindamascus.tags.items.CommonItemTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
+import net.minecraft.tags.BlockTags;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 
 import java.util.concurrent.CompletableFuture;
@@ -36,6 +38,10 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(Moditems.getRK(PIGIRONNUGGET.get()))
                 .add(Moditems.getRK(CASTIRONNUGGET.get()))
                 .add(Moditems.getRK(DAMASCUSSTEELNUGGET.get()));
+
+
+
+
 
 
     }

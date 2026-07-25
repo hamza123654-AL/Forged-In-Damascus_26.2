@@ -20,8 +20,14 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BUTTON.get()))
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()))
-                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_PRESSURE_PLATE.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BUTTON.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_PRESSURE_PLATE.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BUTTON.get()));
 
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()))
@@ -34,6 +40,15 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
         tag(BlockTags.INFINIBURN_END).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
         tag(BlockTags.INFINIBURN_NETHER).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
 
+        tag(BlockTags.BUTTONS)
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BUTTON.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BUTTON.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BUTTON.get()));
+
+        tag(BlockTags.PRESSURE_PLATES)
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_PRESSURE_PLATE.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_PRESSURE_PLATE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get()));
 
 
         //common tags

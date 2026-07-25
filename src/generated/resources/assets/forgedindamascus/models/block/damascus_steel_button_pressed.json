@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "forgedindamascus:block/block_of_damascus_steel"
+  }
+}

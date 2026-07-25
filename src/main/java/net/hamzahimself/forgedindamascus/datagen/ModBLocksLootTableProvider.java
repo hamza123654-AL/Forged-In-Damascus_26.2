@@ -19,8 +19,14 @@ public class ModBLocksLootTableProvider extends BlockLootSubProvider {
     @Override
     protected void generate() {
         dropSelf(ModBlocks.PIG_IRON_BLOCK.get());
+        dropSelf(ModBlocks.PIG_IRON_PRESSURE_PLATE.get());
+        dropSelf(ModBlocks.PIG_IRON_BUTTON.get());
         dropSelf(ModBlocks.CAST_IRON_BLOCK.get());
+        dropSelf(ModBlocks.CAST_IRON_BUTTON.get());
+        dropSelf(ModBlocks.CAST_IRON_PRESSURE_PLATE.get());
         dropSelf(ModBlocks.DAMASCUS_STEEL_BLOCK.get());
+        dropSelf(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get());
+        dropSelf(ModBlocks.DAMASCUS_STEEL_BUTTON.get());
         dropSelf(ModBlocks.COKE_COAL_BLOCK.get());
     }
 

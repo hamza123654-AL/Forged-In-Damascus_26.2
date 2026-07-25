@@ -2,7 +2,13 @@
   "values": [
     "forgedindamascus:block_of_coke_coal",
     "forgedindamascus:block_of_damascus_steel",
+    "forgedindamascus:damascus_steel_pressure_plate",
+    "forgedindamascus:damascus_steel_button",
     "forgedindamascus:block_of_cast_iron",
-    "forgedindamascus:block_of_pig_iron"
+    "forgedindamascus:cast_iron_pressure_plate",
+    "forgedindamascus:cast_iron_button",
+    "forgedindamascus:block_of_pig_iron",
+    "forgedindamascus:pig_iron_pressure_plate",
+    "forgedindamascus:pig_iron_button"
   ]
 }

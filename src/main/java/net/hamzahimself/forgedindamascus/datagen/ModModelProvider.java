@@ -26,9 +26,19 @@ public class ModModelProvider extends ModelProvider {
 
 
         //Blocks
-        blockModels.createTrivialCube(ModBlocks.DAMASCUS_STEEL_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.COKE_COAL_BLOCK.get());
-        blockModels.createTrivialCube(ModBlocks.CAST_IRON_BLOCK.get());
-        blockModels.createTrivialCube(ModBlocks.PIG_IRON_BLOCK.get());
+
+        //block families
+        blockModels.family(ModBlocks.DAMASCUS_STEEL_BLOCK.get())
+                .button(ModBlocks.DAMASCUS_STEEL_BUTTON.get())
+                .pressurePlate(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get());
+
+        blockModels.family(ModBlocks.PIG_IRON_BLOCK.get())
+                .button(ModBlocks.PIG_IRON_BUTTON.get())
+                .pressurePlate(ModBlocks.PIG_IRON_PRESSURE_PLATE.get());
+
+        blockModels.family(ModBlocks.CAST_IRON_BLOCK.get())
+                .button(ModBlocks.CAST_IRON_BUTTON.get())
+                .pressurePlate(ModBlocks.CAST_IRON_PRESSURE_PLATE.get());
     }
 }
