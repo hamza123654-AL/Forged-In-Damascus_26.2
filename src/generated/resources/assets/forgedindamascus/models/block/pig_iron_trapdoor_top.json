@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_orientable_trapdoor_top",
+  "textures": {
+    "texture": "forgedindamascus:block/pig_iron_trapdoor"
+  }
+}

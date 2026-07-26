@@ -22,19 +22,31 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get()))
                 .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BUTTON.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get()))
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_PRESSURE_PLATE.get()))
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BUTTON.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_TRAPDOOR.get()))
                 .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.PIG_IRON_PRESSURE_PLATE.get()))
-                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BUTTON.get()));
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BUTTON.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_TRAPDOOR.get()));
 
-        tag(BlockTags.NEEDS_IRON_TOOL)
+        tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()))
-                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_TRAPDOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_TRAPDOOR.get()));
 
         tag(BlockTags.NEEDS_DIAMOND_TOOL)
-                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get()));
 
         tag(BlockTags.INFINIBURN_OVERWORLD).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
         tag(BlockTags.INFINIBURN_END).add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()));
@@ -49,6 +61,16 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.PIG_IRON_PRESSURE_PLATE.get()))
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_PRESSURE_PLATE.get()))
                 .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get()));
+
+        tag(BlockTags.DOORS)
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_DOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_DOOR.get()));
+
+        tag(BlockTags.TRAPDOORS)
+                .add(ModBlocks.getRK(ModBlocks.PIG_IRON_TRAPDOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.CAST_IRON_TRAPDOOR.get()))
+                .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get()));
 
 
         //common tags

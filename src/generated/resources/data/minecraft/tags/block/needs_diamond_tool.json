@@ -1,5 +1,7 @@
 {
   "values": [
-    "forgedindamascus:block_of_damascus_steel"
+    "forgedindamascus:block_of_damascus_steel",
+    "forgedindamascus:damascus_steel_door",
+    "forgedindamascus:damascus_steel_trapdoor"
   ]
 }

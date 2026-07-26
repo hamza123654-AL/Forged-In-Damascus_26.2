@@ -9,10 +9,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.TooltipDisplay;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.ButtonBlock;
-import net.minecraft.world.level.block.PressurePlateBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
@@ -54,6 +51,26 @@ public class ModBlocks {
                     .strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.METAL)));
 
+    public static final DeferredBlock<Block> DAMASCUS_STEEL_TRAPDOOR = registerblock("damascus_steel_trapdoor",
+            properties -> new TrapDoorBlock(BlockSetType.IRON,properties
+                    .mapColor(MapColor.COLOR_GRAY)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noOcclusion()
+                    .explosionResistance(1200.0f)
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
+    public static final DeferredBlock<Block> DAMASCUS_STEEL_DOOR = registerblock("damascus_steel_door",
+            properties -> new DoorBlock(BlockSetType.IRON,properties
+                    .mapColor(MapColor.COLOR_GRAY)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noOcclusion()
+                    .explosionResistance(1200.0f)
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
     //coke coal
     public static final DeferredBlock<Block> COKE_COAL_BLOCK = registerblock("block_of_coke_coal",
             properties -> new Block(properties.strength(4f)
@@ -72,6 +89,7 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> PIG_IRON_BUTTON = registerblock("pig_iron_button",
             properties -> new ButtonBlock(BlockSetType.IRON,100,properties.strength(4f)
+                    .forceSolidOn()
                     .requiresCorrectToolForDrops()
                     .pushReaction(PushReaction.DESTROY)
                     .noCollision()
@@ -83,6 +101,24 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_PINK)
                     .instrument(NoteBlockInstrument.BASS)
                     .noCollision()
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
+    public static final DeferredBlock<Block> PIG_IRON_TRAPDOOR = registerblock("pig_iron_trapdoor",
+            properties -> new TrapDoorBlock(BlockSetType.COPPER,properties
+                    .mapColor(MapColor.COLOR_PINK)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noOcclusion()
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
+    public static final DeferredBlock<Block> PIG_IRON_DOOR = registerblock("pig_iron_door",
+            properties -> new DoorBlock(BlockSetType.COPPER,properties
+                    .mapColor(MapColor.COLOR_PINK)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noOcclusion()
                     .pushReaction(PushReaction.DESTROY)
                     .strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.METAL)));
@@ -108,6 +144,25 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_CYAN)
                     .instrument(NoteBlockInstrument.BASS)
                     .noCollision()
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
+
+  public static final DeferredBlock<Block> CAST_IRON_TRAPDOOR = registerblock("cast_iron_trapdoor",
+            properties -> new TrapDoorBlock(BlockSetType.COPPER,properties
+                    .mapColor(MapColor.COLOR_CYAN)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noOcclusion()
+                    .pushReaction(PushReaction.DESTROY)
+                    .strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
+    public static final DeferredBlock<Block> CAST_IRON_DOOR = registerblock("cast_iron_door",
+            properties -> new DoorBlock(BlockSetType.COPPER,properties
+                    .mapColor(MapColor.COLOR_CYAN)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .noOcclusion()
                     .pushReaction(PushReaction.DESTROY)
                     .strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.METAL)));

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "Damascus Recipes",
+  "key": {
+    "#": "forgedindamascus:damascus_steel_nugget"
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 2,
+    "id": "forgedindamascus:damascus_steel_trapdoor"
+  }
+}

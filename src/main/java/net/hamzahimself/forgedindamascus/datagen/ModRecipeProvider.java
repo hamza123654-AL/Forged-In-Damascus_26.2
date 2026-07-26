@@ -7,6 +7,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.world.item.crafting.Ingredient;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -62,15 +63,24 @@ public class ModRecipeProvider extends RecipeProvider {
 
         shaped(RecipeCategory.REDSTONE, ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get(), 1)
                 .pattern("$$")
-                        .define('$',Moditems.DAMASCUSSTEELNUGGET.get())
-                                .unlockedBy(getHasName(Moditems.DAMASCUSSTEELNUGGET.get()), has(Moditems.DAMASCUSSTEELNUGGET))
-                                        .group("Damascus Recipes")
-                                                .save(output);
+                .define('$',Moditems.DAMASCUSSTEELNUGGET.get())
+                .unlockedBy(getHasName(Moditems.DAMASCUSSTEELNUGGET.get()), has(Moditems.DAMASCUSSTEELNUGGET))
+                .group("Damascus Recipes")
+                .save(output);
 
         shaped(RecipeCategory.REDSTONE, ModBlocks.DAMASCUS_STEEL_BUTTON.get(), 1)
                 .pattern("$")
                 .define('$',Moditems.DAMASCUSSTEELNUGGET.get())
                 .unlockedBy(getHasName(Moditems.DAMASCUSSTEELINGOT.get()), has(Moditems.DAMASCUSSTEELINGOT))
+                .group("Damascus Recipes")
+                .save(output);
+
+        doorBuilder(ModBlocks.DAMASCUS_STEEL_DOOR.get(), Ingredient.of(Moditems.DAMASCUSSTEELNUGGET.get()))
+                .unlockedBy(getHasName(Moditems.DAMASCUSSTEELNUGGET.get()), has(Moditems.DAMASCUSSTEELNUGGET))
+                .group("Damascus Recipes")
+                .save(output);
+        trapdoorBuilder(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get(), Ingredient.of(Moditems.DAMASCUSSTEELNUGGET.get()))
+                .unlockedBy(getHasName(Moditems.DAMASCUSSTEELNUGGET.get()), has(Moditems.DAMASCUSSTEELNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
 
@@ -126,6 +136,15 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output);
 
+        doorBuilder(ModBlocks.PIG_IRON_DOOR.get(), Ingredient.of(Moditems.PIGIRONINGOT.get()))
+                .unlockedBy(getHasName(Moditems.PIGIRONINGOT.get()), has(Moditems.PIGIRONINGOT))
+                .group("Damascus Recipes")
+                .save(output);
+        trapdoorBuilder(ModBlocks.PIG_IRON_TRAPDOOR.get(), Ingredient.of(Moditems.PIGIRONINGOT.get()))
+                .unlockedBy(getHasName(Moditems.PIGIRONINGOT.get()), has(Moditems.PIGIRONINGOT))
+                .group("Damascus Recipes")
+                .save(output);
+
         // cast iron
         shapeless(RecipeCategory.MISC, Moditems.CASTIRONINGOT.get(), 9)
                 .requires(ModBlocks.CAST_IRON_BLOCK)
@@ -165,6 +184,15 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Moditems.CASTIRONNUGGET.get()), has(Moditems.CASTIRONNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
+
+        doorBuilder(ModBlocks.CAST_IRON_DOOR.get(), Ingredient.of(Moditems.CASTIRONINGOT.get()))
+                .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
+                .group("Damascus Recipes")
+                .save(output);
+        trapdoorBuilder(ModBlocks.CAST_IRON_TRAPDOOR.get(), Ingredient.of(Moditems.CASTIRONINGOT.get()))
+                .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
+                .group("Damascus Recipes")
+                .save(output);;
 
     }
 }

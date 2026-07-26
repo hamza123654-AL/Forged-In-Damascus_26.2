@@ -25,16 +25,22 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.DAMASCUS_STEEL_BLOCK);
                         output.accept(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BUTTON);
+                        output.accept(ModBlocks.DAMASCUS_STEEL_DOOR);
+                        output.accept(ModBlocks.DAMASCUS_STEEL_TRAPDOOR);
                         output.accept(Moditems.PIGIRONINGOT);
                         output.accept(Moditems.PIGIRONNUGGET);
                         output.accept(ModBlocks.PIG_IRON_BLOCK);
                         output.accept(ModBlocks.PIG_IRON_PRESSURE_PLATE);
                         output.accept(ModBlocks.PIG_IRON_BUTTON);
+                        output.accept(ModBlocks.PIG_IRON_DOOR);
+                        output.accept(ModBlocks.PIG_IRON_TRAPDOOR);
                         output.accept(Moditems.CASTIRONINGOT);
                         output.accept(Moditems.CASTIRONNUGGET);
                         output.accept(ModBlocks.CAST_IRON_BLOCK);
                         output.accept(ModBlocks.CAST_IRON_PRESSURE_PLATE);
                         output.accept(ModBlocks.CAST_IRON_BUTTON);
+                        output.accept(ModBlocks.CAST_IRON_DOOR);
+                        output.accept(ModBlocks.CAST_IRON_TRAPDOOR);
                         output.accept(Moditems.COKECOAL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);
                     })

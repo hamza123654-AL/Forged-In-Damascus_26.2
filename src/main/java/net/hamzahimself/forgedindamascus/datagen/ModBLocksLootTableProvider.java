@@ -21,12 +21,18 @@ public class ModBLocksLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.PIG_IRON_BLOCK.get());
         dropSelf(ModBlocks.PIG_IRON_PRESSURE_PLATE.get());
         dropSelf(ModBlocks.PIG_IRON_BUTTON.get());
+        add(ModBlocks.PIG_IRON_DOOR.get(), this::createDoorTable);
+        dropSelf(ModBlocks.PIG_IRON_TRAPDOOR.get());
         dropSelf(ModBlocks.CAST_IRON_BLOCK.get());
         dropSelf(ModBlocks.CAST_IRON_BUTTON.get());
         dropSelf(ModBlocks.CAST_IRON_PRESSURE_PLATE.get());
+        add(ModBlocks.CAST_IRON_DOOR.get(), this::createDoorTable);
+        dropSelf(ModBlocks.CAST_IRON_TRAPDOOR.get());
         dropSelf(ModBlocks.DAMASCUS_STEEL_BLOCK.get());
         dropSelf(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get());
         dropSelf(ModBlocks.DAMASCUS_STEEL_BUTTON.get());
+        dropSelf(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get());
+        add(ModBlocks.DAMASCUS_STEEL_DOOR.get(), this::createDoorTable);
         dropSelf(ModBlocks.COKE_COAL_BLOCK.get());
     }
 

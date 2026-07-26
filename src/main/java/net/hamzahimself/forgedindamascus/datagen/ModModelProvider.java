@@ -13,6 +13,7 @@ public class ModModelProvider extends ModelProvider {
     public ModModelProvider(PackOutput output) {
         super(output, ForgedInDamascus.MOD_ID);
     }
+
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
         itemModels.generateFlatItem(Moditems.PIGIRONINGOT.get(), ModelTemplates.FLAT_ITEM);
@@ -24,21 +25,26 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.CASTIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
 
 
-
         //Blocks
         blockModels.createTrivialCube(ModBlocks.COKE_COAL_BLOCK.get());
 
         //block families
         blockModels.family(ModBlocks.DAMASCUS_STEEL_BLOCK.get())
                 .button(ModBlocks.DAMASCUS_STEEL_BUTTON.get())
-                .pressurePlate(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get());
+                .pressurePlate(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get())
+                .door(ModBlocks.DAMASCUS_STEEL_DOOR.get())
+                .trapdoor(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get());
 
         blockModels.family(ModBlocks.PIG_IRON_BLOCK.get())
                 .button(ModBlocks.PIG_IRON_BUTTON.get())
-                .pressurePlate(ModBlocks.PIG_IRON_PRESSURE_PLATE.get());
+                .pressurePlate(ModBlocks.PIG_IRON_PRESSURE_PLATE.get())
+                .door(ModBlocks.PIG_IRON_DOOR.get())
+                .trapdoor(ModBlocks.PIG_IRON_TRAPDOOR.get());
 
         blockModels.family(ModBlocks.CAST_IRON_BLOCK.get())
                 .button(ModBlocks.CAST_IRON_BUTTON.get())
-                .pressurePlate(ModBlocks.CAST_IRON_PRESSURE_PLATE.get());
+                .pressurePlate(ModBlocks.CAST_IRON_PRESSURE_PLATE.get())
+                .door(ModBlocks.CAST_IRON_DOOR.get())
+                .trapdoor(ModBlocks.CAST_IRON_TRAPDOOR.get());
     }
 }
