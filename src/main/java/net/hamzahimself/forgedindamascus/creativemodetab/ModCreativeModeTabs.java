@@ -20,13 +20,21 @@ public class ModCreativeModeTabs {
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(Moditems.DAMASCUSSTEELINGOT.get()))
                     .title(Component.translatable("creativetab.forged_in_damascus"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        //damascus steel
                         output.accept(Moditems.DAMASCUSSTEELINGOT);
                         output.accept(Moditems.DAMASCUSSTEELNUGGET);
+                        output.accept(Moditems.DAMASCUS_STEEL_SWORD);
+                        output.accept(Moditems.DAMASCUS_STEEL_SPEAR);
+                        output.accept(Moditems.DAMASCUS_STEEL_PICKAXE);
+                        output.accept(Moditems.DAMASCUS_STEEL_AXE);
+                        output.accept(Moditems.DAMASCUS_STEEL_SHOVEL);
+                        output.accept(Moditems.DAMASCUS_STEEL_HOE);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BLOCK);
                         output.accept(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BUTTON);
                         output.accept(ModBlocks.DAMASCUS_STEEL_DOOR);
                         output.accept(ModBlocks.DAMASCUS_STEEL_TRAPDOOR);
+                        //pig iron
                         output.accept(Moditems.PIGIRONINGOT);
                         output.accept(Moditems.PIGIRONNUGGET);
                         output.accept(ModBlocks.PIG_IRON_BLOCK);
@@ -34,6 +42,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.PIG_IRON_BUTTON);
                         output.accept(ModBlocks.PIG_IRON_DOOR);
                         output.accept(ModBlocks.PIG_IRON_TRAPDOOR);
+                        //cast iron
                         output.accept(Moditems.CASTIRONINGOT);
                         output.accept(Moditems.CASTIRONNUGGET);
                         output.accept(ModBlocks.CAST_IRON_BLOCK);
@@ -41,6 +50,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.CAST_IRON_BUTTON);
                         output.accept(ModBlocks.CAST_IRON_DOOR);
                         output.accept(ModBlocks.CAST_IRON_TRAPDOOR);
+                        //coke coal
                         output.accept(Moditems.COKECOAL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);
                     })

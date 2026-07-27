@@ -19,10 +19,18 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.PIGIRONINGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.CASTIRONINGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.COKECOAL.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(Moditems.DAMASCUSSTEELINGOT.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(Moditems.DAMASCUSSTEELNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.PIGIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.CASTIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
+
+        //damascus steel
+        itemModels.generateFlatItem(Moditems.DAMASCUSSTEELINGOT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUSSTEELNUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateSpear(Moditems.DAMASCUS_STEEL_SPEAR.get());
 
 
         //Blocks

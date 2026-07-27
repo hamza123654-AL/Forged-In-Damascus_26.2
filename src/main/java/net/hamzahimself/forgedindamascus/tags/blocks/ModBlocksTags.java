@@ -11,4 +11,8 @@ public class ModBlocksTags {
         return BlockTags.create(Identifier.fromNamespaceAndPath(ForgedInDamascus.MOD_ID,name));
     }
 
+    public static final TagKey<Block> NEEDS_DAMASCUS_STEEL_TOOL = createBlockTag("needs_damascus_steel_tool");
+    public static final TagKey<Block> INCORRECT_DAMASCUS_STEEL_TOOL = createBlockTag("incorrect_damascus_steel_tool");
+
+
 }

@@ -3,10 +3,10 @@
   "category": "redstone",
   "group": "Damascus Recipes",
   "key": {
-    "$": "forgedindamascus:pig_iron_nugget"
+    "#": "forgedindamascus:pig_iron_nugget"
   },
   "pattern": [
-    "$$"
+    "##"
   ],
   "result": {
     "id": "forgedindamascus:pig_iron_pressure_plate"

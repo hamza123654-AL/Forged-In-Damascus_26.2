@@ -1,12 +1,9 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "group": "Damascus Recipes",
-  "key": {
-    "$": "forgedindamascus:pig_iron_nugget"
-  },
-  "pattern": [
-    "$"
+  "ingredients": [
+    "forgedindamascus:pig_iron_nugget"
   ],
   "result": {
     "id": "forgedindamascus:pig_iron_button"

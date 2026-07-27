@@ -3,6 +3,7 @@ package net.hamzahimself.forgedindamascus.datagen;
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.tags.blocks.CommonBlockTags;
+import net.hamzahimself.forgedindamascus.tags.blocks.ModBlocksTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -71,6 +72,12 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.PIG_IRON_TRAPDOOR.get()))
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_TRAPDOOR.get()))
                 .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get()));
+
+        tag(ModBlocksTags.NEEDS_DAMASCUS_STEEL_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+
+        tag(ModBlocksTags.INCORRECT_DAMASCUS_STEEL_TOOL)
+                .addTag(BlockTags.INCORRECT_FOR_NETHERITE_TOOL);
 
 
         //common tags

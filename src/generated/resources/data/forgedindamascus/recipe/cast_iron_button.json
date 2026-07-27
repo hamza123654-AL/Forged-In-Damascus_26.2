@@ -1,12 +1,9 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "group": "Damascus Recipes",
-  "key": {
-    "$": "forgedindamascus:cast_iron_nugget"
-  },
-  "pattern": [
-    "$"
+  "ingredients": [
+    "forgedindamascus:cast_iron_nugget"
   ],
   "result": {
     "id": "forgedindamascus:cast_iron_button"

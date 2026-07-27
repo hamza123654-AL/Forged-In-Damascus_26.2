@@ -10,4 +10,8 @@ public class ModItemTags {
     private static TagKey<Item> createItemTag(String name) {
         return ItemTags.create(Identifier.fromNamespaceAndPath(ForgedInDamascus.MOD_ID,name));
     }
+
+    public static TagKey<Item> DAMASCUS_STEEL_REPAIRABLE = createItemTag("damascus_steel_repairable");
+
+
 }

@@ -61,17 +61,13 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output);
 
-        shaped(RecipeCategory.REDSTONE, ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE.get(), 1)
-                .pattern("$$")
-                .define('$',Moditems.DAMASCUSSTEELNUGGET.get())
+        pressurePlateBuilder(RecipeCategory.REDSTONE,ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE, Ingredient.of(Moditems.DAMASCUSSTEELNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.DAMASCUSSTEELNUGGET.get()), has(Moditems.DAMASCUSSTEELNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
 
-        shaped(RecipeCategory.REDSTONE, ModBlocks.DAMASCUS_STEEL_BUTTON.get(), 1)
-                .pattern("$")
-                .define('$',Moditems.DAMASCUSSTEELNUGGET.get())
-                .unlockedBy(getHasName(Moditems.DAMASCUSSTEELINGOT.get()), has(Moditems.DAMASCUSSTEELINGOT))
+        buttonBuilder(ModBlocks.DAMASCUS_STEEL_BUTTON, Ingredient.of(Moditems.DAMASCUSSTEELNUGGET.get()))
+                .unlockedBy(getHasName(Moditems.DAMASCUSSTEELNUGGET.get()), has(Moditems.DAMASCUSSTEELNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
 
@@ -122,16 +118,12 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output);
 
-        shaped(RecipeCategory.REDSTONE, ModBlocks.PIG_IRON_PRESSURE_PLATE.get(), 1)
-                .pattern("$$")
-                .define('$',Moditems.PIGIRONNUGGET.get())
+        pressurePlateBuilder(RecipeCategory.REDSTONE,ModBlocks.PIG_IRON_PRESSURE_PLATE.get(), Ingredient.of(Moditems.PIGIRONNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.PIGIRONNUGGET.get()), has(Moditems.PIGIRONNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
 
-        shaped(RecipeCategory.REDSTONE, ModBlocks.PIG_IRON_BUTTON.get(), 1)
-                .pattern("$")
-                .define('$',Moditems.PIGIRONNUGGET.get())
+      buttonBuilder(ModBlocks.PIG_IRON_BUTTON.get(), Ingredient.of(Moditems.PIGIRONNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.PIGIRONNUGGET.get()), has(Moditems.PIGIRONNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
@@ -171,16 +163,12 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output);
 
-        shaped(RecipeCategory.REDSTONE, ModBlocks.CAST_IRON_PRESSURE_PLATE.get(), 1)
-                .pattern("$$")
-                .define('$',Moditems.CASTIRONNUGGET.get())
+        pressurePlateBuilder(RecipeCategory.REDSTONE,ModBlocks.CAST_IRON_PRESSURE_PLATE.get(), Ingredient.of(Moditems.CASTIRONNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.CASTIRONNUGGET.get()), has(Moditems.CASTIRONNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
 
-        shaped(RecipeCategory.REDSTONE, ModBlocks.CAST_IRON_BUTTON.get(), 1)
-                .pattern("$")
-                .define('$',Moditems.CASTIRONNUGGET.get())
+        buttonBuilder(ModBlocks.CAST_IRON_BUTTON.get(), Ingredient.of(Moditems.CASTIRONNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.CASTIRONNUGGET.get()), has(Moditems.CASTIRONNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
@@ -192,7 +180,9 @@ public class ModRecipeProvider extends RecipeProvider {
         trapdoorBuilder(ModBlocks.CAST_IRON_TRAPDOOR.get(), Ingredient.of(Moditems.CASTIRONINGOT.get()))
                 .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
                 .group("Damascus Recipes")
-                .save(output);;
+                .save(output);
+
+
 
     }
 }
