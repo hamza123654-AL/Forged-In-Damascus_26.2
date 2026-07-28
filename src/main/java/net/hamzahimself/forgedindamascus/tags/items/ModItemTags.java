@@ -12,6 +12,7 @@ public class ModItemTags {
     }
 
     public static TagKey<Item> DAMASCUS_STEEL_REPAIRABLE = createItemTag("damascus_steel_repairable");
+    public static TagKey<Item> DAMASCUS_TOOL_MATERIAL = createItemTag("damascus_tool_material");
 
 
 }

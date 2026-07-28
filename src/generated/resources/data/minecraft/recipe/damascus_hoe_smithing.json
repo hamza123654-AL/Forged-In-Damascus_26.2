@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "forgedindamascus:damascus_steel_ingot",
+  "base": "minecraft:netherite_hoe",
+  "result": {
+    "id": "forgedindamascus:damascus_steel_hoe"
+  },
+  "template": "forgedindamascus:damascus_steel_upgrade_template"
+}

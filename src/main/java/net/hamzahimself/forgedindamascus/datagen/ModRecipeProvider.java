@@ -2,11 +2,14 @@ package net.hamzahimself.forgedindamascus.datagen;
 
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.items.Moditems;
+import net.hamzahimself.forgedindamascus.tags.items.ModItemTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.recipes.SmithingTransformRecipeBuilder;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 
 import java.util.concurrent.CompletableFuture;
@@ -181,6 +184,96 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
                 .group("Damascus Recipes")
                 .save(output);
+
+        //Damascus Smithing
+
+        //sword
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.NETHERITE_SWORD),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT),
+                        RecipeCategory.COMBAT,
+                        Moditems.DAMASCUS_STEEL_SWORD.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_TOOL_MATERIAL)
+                )
+                .save(this.output, "damascus_sword_smithing");
+        //pickaxe
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.NETHERITE_PICKAXE),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.TOOLS,
+                        Moditems.DAMASCUS_STEEL_PICKAXE.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_TOOL_MATERIAL)
+                )
+                .save(this.output, "damascus_pickaxe_smithing");
+
+
+// Axe
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.NETHERITE_AXE),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.TOOLS,
+                        Moditems.DAMASCUS_STEEL_AXE.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_TOOL_MATERIAL)
+                )
+                .save(this.output, "damascus_axe_smithing");
+
+
+// Shovel
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.NETHERITE_SHOVEL),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.TOOLS,
+                        Moditems.DAMASCUS_STEEL_SHOVEL.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_TOOL_MATERIAL)
+                )
+                .save(this.output, "damascus_shovel_smithing");
+
+
+// Hoe
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.NETHERITE_HOE),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.TOOLS,
+                        Moditems.DAMASCUS_STEEL_HOE.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_TOOL_MATERIAL)
+                )
+                .save(this.output, "damascus_hoe_smithing");
+
+
+// Spear
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.NETHERITE_SPEAR),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.COMBAT,
+                        Moditems.DAMASCUS_STEEL_SPEAR.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_TOOL_MATERIAL)
+                )
+                .save(this.output, "damascus_spear_smithing");
+
 
 
 

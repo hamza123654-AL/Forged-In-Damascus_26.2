@@ -31,6 +31,7 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateSpear(Moditems.DAMASCUS_STEEL_SPEAR.get());
+        itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
 
 
         //Blocks

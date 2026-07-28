@@ -3,12 +3,13 @@
  "item.forgedindamascus.cast_iron_ingot": "Cast Iron Ingot",
  "item.forgedindamascus.damascus_steel_ingot": "Damascus Steel Ingot",
  "item.forgedindamascus.damascus_steel_nugget": "Damascus Steel Nugget",
- "item.forgedindamascus.damascus_steel_sword": "Damascus Steel Sword",
+ "item.forgedindamascus.damascus_sword": "Damascus Steel Sword",
  "item.forgedindamascus.damascus_steel_pickaxe": "Damascus Steel Pickaxe",
  "item.forgedindamascus.damascus_steel_axe": "Damascus Steel Axe",
  "item.forgedindamascus.damascus_steel_shovel": "Damascus Steel Shovel",
  "item.forgedindamascus.damascus_steel_hoe": "Damascus Steel Hoe",
  "item.forgedindamascus.damascus_steel_spear": "Damascus Steel Spear",
+ "item.forgedindamascus.damascus_steel_upgrade_template": "Damascus Steel Upgrade",
  "item.forgedindamascus.pig_iron_nugget": "Pig Iron Nugget",
  "item.forgedindamascus.cast_iron_nugget": "Cast Iron Nugget",
  "item.forgedindamascus.coke_coal": "Coke Coal",
@@ -39,5 +40,9 @@
  "tooltip.forgedindamascus.coke.coal.block": "§7Burns indefinitly like Netherrack",
  "tooltip.forgedindamascus.cast.iron.button": "§7Stays on for 3 seconds",
  "tooltip.forgedindamascus.pigiron_button.block": "§7Stays on for 5 seconds",
- "tooltip.forgedindamascus.damascus.steel.button": "§7Stays on for 10 seconds"
+ "tooltip.forgedindamascus.damascus.steel.button": "§7Stays on for 10 seconds",
+ "item.forgedindamascus.damascus_upgrade_smithing_template.applies_to": "§9Netherite Equipment",
+ "item.forgedindamascus.damascus_upgrade_smithing_template.ingredients": "§9Damascus Steel Ingot",
+ "item.forgedindamascus.damascus_upgrade_smithing_template.base_slot_description": "Add Netherite Equipment",
+ "item.forgedindamascus.damascus_upgrade_smithing_template.additions_slot_description": "Add Damascus Steel Ingot"
 }

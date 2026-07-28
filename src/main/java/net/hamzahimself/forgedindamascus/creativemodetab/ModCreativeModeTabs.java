@@ -29,6 +29,7 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.DAMASCUS_STEEL_AXE);
                         output.accept(Moditems.DAMASCUS_STEEL_SHOVEL);
                         output.accept(Moditems.DAMASCUS_STEEL_HOE);
+                        output.accept(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BLOCK);
                         output.accept(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BUTTON);
