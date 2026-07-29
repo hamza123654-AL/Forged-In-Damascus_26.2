@@ -30,6 +30,10 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.DAMASCUS_STEEL_SHOVEL);
                         output.accept(Moditems.DAMASCUS_STEEL_HOE);
                         output.accept(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE);
+                        output.accept(Moditems.DAMASCUS_STEEL_HELMET);
+                        output.accept(Moditems.DAMASCUS_STEEL_CHESTPLATE);
+                        output.accept(Moditems.DAMASCUS_STEEL_LEGGINGS);
+                        output.accept(Moditems.DAMASCUS_STEEL_BOOTS);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BLOCK);
                         output.accept(ModBlocks.DAMASCUS_STEEL_PRESSURE_PLATE);
                         output.accept(ModBlocks.DAMASCUS_STEEL_BUTTON);
@@ -46,6 +50,7 @@ public class ModCreativeModeTabs {
                         //cast iron
                         output.accept(Moditems.CASTIRONINGOT);
                         output.accept(Moditems.CASTIRONNUGGET);
+                        output.accept(Moditems.CAST_IRON_SKILLET);
                         output.accept(ModBlocks.CAST_IRON_BLOCK);
                         output.accept(ModBlocks.CAST_IRON_PRESSURE_PLATE);
                         output.accept(ModBlocks.CAST_IRON_BUTTON);

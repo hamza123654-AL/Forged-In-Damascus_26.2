@@ -2,6 +2,7 @@ package net.hamzahimself.forgedindamascus.datagen;
 
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
+import net.hamzahimself.forgedindamascus.items.ModArmorMaterials;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -22,6 +23,9 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.PIGIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.CASTIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
 
+        itemModels.generateFlatItem(Moditems.CAST_IRON_SKILLET.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+
+
         //damascus steel
         itemModels.generateFlatItem(Moditems.DAMASCUSSTEELINGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUSSTEELNUGGET.get(), ModelTemplates.FLAT_ITEM);
@@ -32,6 +36,12 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateSpear(Moditems.DAMASCUS_STEEL_SPEAR.get());
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
+
+
+        itemModels.generateTrimmableItem(Moditems.DAMASCUS_STEEL_HELMET.get(), ModArmorMaterials.DAMASCUS_STEEL_KEY,ItemModelGenerators.TRIM_PREFIX_HELMET,false);
+        itemModels.generateTrimmableItem(Moditems.DAMASCUS_STEEL_CHESTPLATE.get(), ModArmorMaterials.DAMASCUS_STEEL_KEY,ItemModelGenerators.TRIM_PREFIX_CHESTPLATE,false);
+        itemModels.generateTrimmableItem(Moditems.DAMASCUS_STEEL_LEGGINGS.get(), ModArmorMaterials.DAMASCUS_STEEL_KEY,ItemModelGenerators.TRIM_PREFIX_LEGGINGS,false);
+        itemModels.generateTrimmableItem(Moditems.DAMASCUS_STEEL_BOOTS.get(), ModArmorMaterials.DAMASCUS_STEEL_KEY,ItemModelGenerators.TRIM_PREFIX_BOOTS,false);
 
 
         //Blocks

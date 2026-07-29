@@ -10,8 +10,15 @@
  "item.forgedindamascus.damascus_steel_hoe": "Damascus Steel Hoe",
  "item.forgedindamascus.damascus_steel_spear": "Damascus Steel Spear",
  "item.forgedindamascus.damascus_steel_upgrade_template": "Damascus Steel Upgrade",
+
+ "item.forgedindamascus.damascus_steel_helmet": "Damascus Steel Helmet",
+ "item.forgedindamascus.damascus_steel_chestplate": "Damascus Steel Chestplate",
+ "item.forgedindamascus.damascus_steel_leggings": "Damascus Steel Leggings",
+ "item.forgedindamascus.damascus_steel_boots": "Damascus Steel Boots",
+
  "item.forgedindamascus.pig_iron_nugget": "Pig Iron Nugget",
  "item.forgedindamascus.cast_iron_nugget": "Cast Iron Nugget",
+ "item.forgedindamascus.cast_iron_skillet": "Cast Iron Skillet",
  "item.forgedindamascus.coke_coal": "Coke Coal",
 
 

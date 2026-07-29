@@ -83,6 +83,17 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output);
 
+        shaped(RecipeCategory.MISC, Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get(), 2)
+                .pattern("DTD")
+                .pattern("DBD")
+                .pattern("DDD")
+                .define('D', Ingredient.of(Moditems.DAMASCUSSTEELNUGGET.get()))
+                .define('T', Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()))
+                .define('B', Items.DEEPSLATE)
+                .unlockedBy(getHasName(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),has(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE))
+                .group("Damascus Recipes")
+                .save(output, "damascus_steel_upgrade_duplication");
+
         //coke coal
         shapeless(RecipeCategory.MISC, Moditems.COKECOAL.get(), 9)
                 .requires(ModBlocks.COKE_COAL_BLOCK)
@@ -185,6 +196,16 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output);
 
+        shaped(RecipeCategory.COMBAT, Moditems.CAST_IRON_SKILLET.get(),1)
+                .pattern("CCC")
+                .pattern("CCC")
+                .pattern(" S ")
+                .define('C', Ingredient.of(Moditems.CASTIRONINGOT.get()))
+                .define('S', Ingredient.of(Items.STICK))
+                .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
+                .group("Damascus Recipes")
+                .save(output);
+
         //Damascus Smithing
 
         //sword
@@ -273,6 +294,98 @@ public class ModRecipeProvider extends RecipeProvider {
                         this.has(ModItemTags.DAMASCUS_TOOL_MATERIAL)
                 )
                 .save(this.output, "damascus_spear_smithing");
+
+
+//armor
+
+        shaped(RecipeCategory.COMBAT, Items.CHAINMAIL_HELMET,1)
+                .pattern("CCC")
+                .pattern("C C")
+                .define('C', Ingredient.of(Items.IRON_CHAIN))
+                .unlockedBy(getHasName(Items.IRON_CHAIN), has(Items.IRON_CHAIN))
+                .group("Damascus Recipes")
+                .save(output,"chain_helmet");
+
+        shaped(RecipeCategory.COMBAT, Items.CHAINMAIL_CHESTPLATE,1)
+                .pattern("C C")
+                .pattern("CCC")
+                .pattern("CCC")
+                .define('C', Ingredient.of(Items.IRON_CHAIN))
+                .unlockedBy(getHasName(Items.IRON_CHAIN), has(Items.IRON_CHAIN))
+                .group("Damascus Recipes")
+                .save(output,"chain_chestplate");
+
+        shaped(RecipeCategory.COMBAT, Items.CHAINMAIL_LEGGINGS,1)
+                .pattern("CCC")
+                .pattern("C C")
+                .pattern("C C")
+                .define('C', Ingredient.of(Items.IRON_CHAIN))
+                .unlockedBy(getHasName(Items.IRON_CHAIN), has(Items.IRON_CHAIN))
+                .group("Damascus Recipes")
+                .save(output,"chain_leggings");
+
+        shaped(RecipeCategory.COMBAT, Items.CHAINMAIL_BOOTS,1)
+                .pattern("C C")
+                .pattern("C C")
+                .define('C', Ingredient.of(Items.IRON_CHAIN))
+                .unlockedBy(getHasName(Items.IRON_CHAIN), has(Items.IRON_CHAIN))
+                .group("Damascus Recipes")
+                .save(output,"chain_boots");
+
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.CHAINMAIL_HELMET),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.COMBAT,
+                        Moditems.DAMASCUS_STEEL_HELMET.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_STEEL_REPAIRABLE)
+                )
+                .save(this.output, "damascus_helmet_smithing");
+
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.CHAINMAIL_CHESTPLATE),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.COMBAT,
+                        Moditems.DAMASCUS_STEEL_CHESTPLATE.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_STEEL_REPAIRABLE)
+                )
+                .save(this.output, "damascus_chestplate_smithing");
+
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.CHAINMAIL_LEGGINGS),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.COMBAT,
+                        Moditems.DAMASCUS_STEEL_LEGGINGS.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_STEEL_REPAIRABLE)
+                )
+                .save(this.output, "damascus_leggings_smithing");
+
+
+
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
+                        Ingredient.of(Items.CHAINMAIL_BOOTS),
+                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        RecipeCategory.COMBAT,
+                        Moditems.DAMASCUS_STEEL_BOOTS.get()
+                )
+                .unlocks(
+                        "has_damascus_steel",
+                        this.has(ModItemTags.DAMASCUS_STEEL_REPAIRABLE)
+                )
+                .save(this.output, "damascus_boots_smithing");
+
 
 
 

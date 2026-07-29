@@ -30,6 +30,8 @@ public class ForgedInDamascusDataGen {
         generator.addProvider(true, new ModDataMapProvider(packOutput,lookupProvider));
         generator.addProvider(true, new ModItemTagsProvider(packOutput,lookupProvider));
         generator.addProvider(true,new ModBlocksTagsProvider(packOutput, lookupProvider));
+        generator.addProvider(true, new ModGlobalLootModifierProvider(packOutput, lookupProvider));
+        generator.addProvider(true,new ModEquipmentAsset(packOutput,lookupProvider));
 
     }
 }

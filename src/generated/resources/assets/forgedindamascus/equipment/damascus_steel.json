@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "forgedindamascus:damascus_steel"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "forgedindamascus:damascus_steel"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "forgedindamascus:damascus_steel"
+      }
+    ]
+  }
+}
