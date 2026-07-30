@@ -11,6 +11,7 @@ import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.SmithingTransformRecipeBuilder;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.level.block.Blocks;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -331,6 +332,19 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Items.IRON_CHAIN), has(Items.IRON_CHAIN))
                 .group("Damascus Recipes")
                 .save(output,"chain_boots");
+
+        shaped(RecipeCategory.DECORATIONS, ModBlocks.FORGE_FURNACE,1)
+                .pattern("BNB")
+                .pattern("NRN")
+                .pattern("BTB")
+                .define('B', Ingredient.of(Items.BLAZE_ROD))
+                .define('N', Ingredient.of(Blocks.NETHER_BRICKS))
+                .define('R', Ingredient.of(Items.NETHERITE_INGOT))
+                .define('T', Ingredient.of(Blocks.TINTED_GLASS))
+                .unlockedBy(getHasName(Items.NETHERITE_INGOT), has(Items.NETHERITE_INGOT))
+                .group("Damascus Recipes")
+                .save(output,"forge_furnace");
+
 
         SmithingTransformRecipeBuilder.smithing(
                         Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),

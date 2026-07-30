@@ -8,11 +8,28 @@ import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
 import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.core.Holder;
 import net.minecraft.data.PackOutput;
+import net.minecraft.world.level.block.Block;
+
+import java.util.Set;
+import java.util.stream.Stream;
 
 public class ModModelProvider extends ModelProvider {
+    // Blocks whose blockstate + model JSONs are hand-authored under src/main/resources
+    // (e.g. custom Blockbench geometry with FACING variants) and therefore excluded
+    // from datagen's "did we generate a blockstate for every registered block" validation.
+    private static final Set<Block> HAND_MODELED_BLOCKS = Set.of(
+            ModBlocks.FORGE_FURNACE.get()
+    );
+
     public ModModelProvider(PackOutput output) {
         super(output, ForgedInDamascus.MOD_ID);
+    }
+
+    @Override
+    protected Stream<? extends Holder<Block>> getKnownBlocks() {
+        return super.getKnownBlocks().filter(h -> !HAND_MODELED_BLOCKS.contains(h.value()));
     }
 
     @Override
@@ -65,5 +82,8 @@ public class ModModelProvider extends ModelProvider {
                 .pressurePlate(ModBlocks.CAST_IRON_PRESSURE_PLATE.get())
                 .door(ModBlocks.CAST_IRON_DOOR.get())
                 .trapdoor(ModBlocks.CAST_IRON_TRAPDOOR.get());
+
     }
+
+
 }

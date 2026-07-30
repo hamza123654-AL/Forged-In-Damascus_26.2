@@ -17,7 +17,7 @@ public class ModCreativeModeTabs {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ForgedInDamascus.MOD_ID);
 
     public static final Supplier<CreativeModeTab> FORGED_IN_DAMASCUS = CREATIVE_MOD_TABS.register("forged_in_damascus_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(Moditems.DAMASCUSSTEELINGOT.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(Moditems.DAMASCUS_STEEL_SWORD.get()))
                     .title(Component.translatable("creativetab.forged_in_damascus"))
                     .displayItems((itemDisplayParameters, output) -> {
                         //damascus steel
@@ -59,6 +59,8 @@ public class ModCreativeModeTabs {
                         //coke coal
                         output.accept(Moditems.COKECOAL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);
+                        //functional
+                        output.accept(ModBlocks.FORGE_FURNACE);
                     })
                     .build());
 

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "forgedindamascus:block/forge_furnace" },
+    "facing=south": { "model": "forgedindamascus:block/forge_furnace", "y": 180 },
+    "facing=east":  { "model": "forgedindamascus:block/forge_furnace", "y": 90 },
+    "facing=west":  { "model": "forgedindamascus:block/forge_furnace", "y": 270 }
+  }
+}

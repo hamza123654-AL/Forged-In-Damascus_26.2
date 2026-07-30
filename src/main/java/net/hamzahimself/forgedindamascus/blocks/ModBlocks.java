@@ -167,6 +167,14 @@ public class ModBlocks {
                     .strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.METAL)));
 
+    //forge furnace
+    public static final DeferredBlock<Block> FORGE_FURNACE = registerblock("forge_furnace",
+            properties -> new ForgeFurnace(properties.strength(5f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .sound(SoundType.NETHER_BRICKS)));
+
 
 
 
