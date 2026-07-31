@@ -345,6 +345,37 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output,"forge_furnace");
 
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COKE_BRICKS,4)
+                .pattern("BB")
+                .pattern("BM")
+                .define('B', Ingredient.of(Items.BRICK))
+                .define('M', Ingredient.of(Blocks.MUD))
+                .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
+                .group("Damascus Recipes")
+                .save(output,"coke_bricks");
+
+        shaped(RecipeCategory.DECORATIONS, ModBlocks.COKE_OVEN,1)
+                .pattern("BBB")
+                .pattern("BFB")
+                .pattern("BBB")
+                .define('B', Ingredient.of(ModBlocks.COKE_BRICKS.get()))
+                .define('F', Ingredient.of(Blocks.BLAST_FURNACE))
+                .unlockedBy(getHasName(ModBlocks.COKE_BRICKS.get()), has(ModBlocks.COKE_BRICKS.get()))
+                .group("Damascus Recipes")
+                .save(output,"coke_oven");
+
+        shaped(RecipeCategory.DECORATIONS, ModBlocks.PIGGY_BANK,1)
+                .pattern("P P")
+                .pattern("PCP")
+                .pattern("PPP")
+                .define('P', Ingredient.of(Moditems.PIGIRONINGOT.get()))
+                .define('C', Ingredient.of(Blocks.CHEST))
+                .unlockedBy(getHasName(Moditems.PIGIRONINGOT.get()), has(Moditems.PIGIRONINGOT.get()))
+                .group("Damascus Recipes")
+                .save(output,"piggy_bank");
+
+
+
 
         SmithingTransformRecipeBuilder.smithing(
                         Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),

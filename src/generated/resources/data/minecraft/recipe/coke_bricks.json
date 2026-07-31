@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "Damascus Recipes",
+  "key": {
+    "B": "minecraft:brick",
+    "M": "minecraft:mud"
+  },
+  "pattern": [
+    "BB",
+    "BM"
+  ],
+  "result": {
+    "count": 4,
+    "id": "forgedindamascus:coke_bricks"
+  }
+}

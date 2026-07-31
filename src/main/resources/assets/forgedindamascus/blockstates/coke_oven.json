@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "forgedindamascus:block/coke_oven" },
+    "facing=south": { "model": "forgedindamascus:block/coke_oven", "y": 180 },
+    "facing=east":  { "model": "forgedindamascus:block/coke_oven", "y": 90 },
+    "facing=west":  { "model": "forgedindamascus:block/coke_oven", "y": 270 }
+  }
+}

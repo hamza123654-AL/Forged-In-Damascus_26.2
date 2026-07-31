@@ -79,6 +79,13 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.PIGLIN)
                     .sound(SoundType.STONE)),Component.translatable("tooltip.forgedindamascus.coke.coal.block"));
 
+    public static final DeferredBlock<Block> COKE_BRICKS = registerblock("coke_bricks",
+            properties -> new Block(properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.PIGLIN)
+                    .sound(SoundType.MUD_BRICKS)));
+
     //pig iron
     public static final DeferredBlock<Block> PIG_IRON_BLOCK = registerblock("block_of_pig_iron",
             properties -> new Block(properties.strength(4f)
@@ -174,6 +181,22 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_RED)
                     .instrument(NoteBlockInstrument.BASS)
                     .sound(SoundType.NETHER_BRICKS)));
+
+    //coke oven
+    public static final DeferredBlock<Block> COKE_OVEN = registerblock("coke_oven",
+            properties -> new CokeOven(properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.FLUTE)
+                    .sound(SoundType.MUD_BRICKS)));
+
+    //piggy bank
+    public static final DeferredBlock<Block> PIGGY_BANK = registerblock("piggy_bank",
+            properties -> new PiggyBank(properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_PINK)
+                    .instrument(NoteBlockInstrument.COW_BELL)
+                    .sound(SoundType.METAL)));
 
 
 

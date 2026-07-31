@@ -2,6 +2,7 @@ package net.hamzahimself.forgedindamascus;
 
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.creativemodetab.ModCreativeModeTabs;
+import net.hamzahimself.forgedindamascus.datagen.ModBlockEntities;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.hamzahimself.forgedindamascus.loot.ModLootTableModifiers;
 import org.slf4j.Logger;
@@ -37,6 +38,7 @@ public class ForgedInDamascus {
         Moditems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModLootTableModifiers.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 

@@ -59,8 +59,11 @@ public class ModCreativeModeTabs {
                         //coke coal
                         output.accept(Moditems.COKECOAL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);
+                        output.accept(ModBlocks.COKE_BRICKS);
                         //functional
                         output.accept(ModBlocks.FORGE_FURNACE);
+                        output.accept(ModBlocks.COKE_OVEN);
+                        output.accept(ModBlocks.PIGGY_BANK);
                     })
                     .build());
 

@@ -16,11 +16,11 @@ import java.util.Set;
 import java.util.stream.Stream;
 
 public class ModModelProvider extends ModelProvider {
-    // Blocks whose blockstate + model JSONs are hand-authored under src/main/resources
-    // (e.g. custom Blockbench geometry with FACING variants) and therefore excluded
-    // from datagen's "did we generate a blockstate for every registered block" validation.
+
     private static final Set<Block> HAND_MODELED_BLOCKS = Set.of(
-            ModBlocks.FORGE_FURNACE.get()
+            ModBlocks.FORGE_FURNACE.get(),
+            ModBlocks.COKE_OVEN.get(),
+            ModBlocks.PIGGY_BANK.get()
     );
 
     public ModModelProvider(PackOutput output) {
@@ -63,6 +63,7 @@ public class ModModelProvider extends ModelProvider {
 
         //Blocks
         blockModels.createTrivialCube(ModBlocks.COKE_COAL_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.COKE_BRICKS.get());
 
         //block families
         blockModels.family(ModBlocks.DAMASCUS_STEEL_BLOCK.get())

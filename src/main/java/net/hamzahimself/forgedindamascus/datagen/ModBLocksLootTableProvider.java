@@ -35,6 +35,9 @@ public class ModBLocksLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.DAMASCUS_STEEL_DOOR.get(), this::createDoorTable);
         dropSelf(ModBlocks.COKE_COAL_BLOCK.get());
         dropSelf(ModBlocks.FORGE_FURNACE.get());
+        dropSelf(ModBlocks.COKE_BRICKS.get());
+        dropSelf(ModBlocks.COKE_OVEN.get());
+        dropSelf(ModBlocks.PIGGY_BANK.get());
     }
 
     @Override
