@@ -38,7 +38,8 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.FORGE_FURNACE.get()))
                 .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS.get()))
                 .add(ModBlocks.getRK(ModBlocks.COKE_OVEN.get()))
-                .add(ModBlocks.getRK(ModBlocks.PIGGY_BANK.get()));
+                .add(ModBlocks.getRK(ModBlocks.PIGGY_BANK.get()))
+                .add(ModBlocks.getRK(ModBlocks.ENGRAVED_LANTERN.get()));
 
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()))

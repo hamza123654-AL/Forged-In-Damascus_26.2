@@ -20,7 +20,8 @@ public class ModModelProvider extends ModelProvider {
     private static final Set<Block> HAND_MODELED_BLOCKS = Set.of(
             ModBlocks.FORGE_FURNACE.get(),
             ModBlocks.COKE_OVEN.get(),
-            ModBlocks.PIGGY_BANK.get()
+            ModBlocks.PIGGY_BANK.get(),
+            ModBlocks.ENGRAVED_LANTERN.get()
     );
 
     public ModModelProvider(PackOutput output) {
@@ -47,6 +48,7 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.DAMASCUSSTEELINGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUSSTEELNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(Moditems.STAR_DAMASCUS_STEEL_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);

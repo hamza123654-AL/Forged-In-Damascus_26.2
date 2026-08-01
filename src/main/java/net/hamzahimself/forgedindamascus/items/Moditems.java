@@ -41,49 +41,53 @@ public class Moditems {
     //Weapons/Tools
     public static final DeferredItem<Item> DAMASCUS_STEEL_SWORD
             = ITEMS.registerItem("damascus_sword", properties ->
-            new Item(properties.sword(ModToolTiers.DAMASCUS_STEEL, 7f, -2.2f).fireResistant().rarity(Rarity.EPIC)));
+            new Item(properties.sword(ModToolTiers.DAMASCUS_STEEL, 7f, -2.2f).fireResistant().rarity(Rarity.RARE)));
+
+    public static final DeferredItem<Item> STAR_DAMASCUS_STEEL_SWORD
+            = ITEMS.registerItem("star_infused_damascus_sword", properties ->
+            new Item(properties.sword(ModToolTiers.STAR_DAMASCUS_STEEL, 7f, -2.2f).fireResistant().rarity(Rarity.EPIC)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_PICKAXE
             = ITEMS.registerItem("damascus_steel_pickaxe", properties ->
-            new Item(properties.pickaxe(ModToolTiers.DAMASCUS_STEEL, -2.0f, -2.8f).fireResistant().rarity(Rarity.EPIC)));
+            new Item(properties.pickaxe(ModToolTiers.DAMASCUS_STEEL, -2.0f, -2.8f).fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_SHOVEL
             = ITEMS.registerItem("damascus_steel_shovel", properties ->
-            new ShovelItem(ModToolTiers.DAMASCUS_STEEL, -0.5f, -3.0f,properties.fireResistant().rarity(Rarity.EPIC)));
+            new ShovelItem(ModToolTiers.DAMASCUS_STEEL, -0.5f, -3.0f,properties.fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_AXE
             = ITEMS.registerItem("damascus_steel_axe", properties ->
-            new AxeItem(ModToolTiers.DAMASCUS_STEEL, 5.0f, -3.0f,properties.fireResistant().rarity(Rarity.EPIC)));
+            new AxeItem(ModToolTiers.DAMASCUS_STEEL, 5.0f, -3.0f,properties.fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_HOE
             = ITEMS.registerItem("damascus_steel_hoe", properties ->
-            new HoeItem(ModToolTiers.DAMASCUS_STEEL, -6.0f, -3.0f,properties.fireResistant().rarity(Rarity.EPIC)));
+            new HoeItem(ModToolTiers.DAMASCUS_STEEL, -6.0f, -3.0f,properties.fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_SPEAR
             = ITEMS.registerItem("damascus_steel_spear", properties ->
             new Item(properties.spear(ModToolTiers.DAMASCUS_STEEL, 1.20F, 1.4F, 0.3F,
                     2.5F, 9.0F, 5.7F, 5.3F,
-                    9.0F, 4.9F).fireResistant().rarity(Rarity.EPIC)));
+                    9.0F, 4.9F).fireResistant().rarity(Rarity.RARE)));
 
 
     //armors
     public static final DeferredItem<Item> DAMASCUS_STEEL_HELMET
             = ITEMS.registerItem("damascus_steel_helmet", properties ->
-            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.HELMET).fireResistant().rarity(Rarity.EPIC)));
+            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.HELMET).fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_CHESTPLATE
             = ITEMS.registerItem("damascus_steel_chestplate", properties ->
-            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.CHESTPLATE).fireResistant().rarity(Rarity.EPIC)));
+            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.CHESTPLATE).fireResistant().rarity(Rarity.RARE)));
 
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_LEGGINGS
             = ITEMS.registerItem("damascus_steel_leggings", properties ->
-            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.LEGGINGS).fireResistant().rarity(Rarity.EPIC)));
+            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.LEGGINGS).fireResistant().rarity(Rarity.RARE)));
 
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_BOOTS
             = ITEMS.registerItem("damascus_steel_boots", properties ->
-            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.BOOTS).fireResistant().rarity(Rarity.EPIC)));
+            new Item(properties.humanoidArmor(ModArmorMaterials.DAMASCUS_STEEL_ARMOR_MATERIAL, ArmorType.BOOTS).fireResistant().rarity(Rarity.RARE)));
 
     //Skillet
     private static Identifier ResourceLocation;

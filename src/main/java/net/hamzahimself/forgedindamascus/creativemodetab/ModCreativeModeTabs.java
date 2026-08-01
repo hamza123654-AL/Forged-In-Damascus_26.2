@@ -24,6 +24,7 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.DAMASCUSSTEELINGOT);
                         output.accept(Moditems.DAMASCUSSTEELNUGGET);
                         output.accept(Moditems.DAMASCUS_STEEL_SWORD);
+                        output.accept(Moditems.STAR_DAMASCUS_STEEL_SWORD);
                         output.accept(Moditems.DAMASCUS_STEEL_SPEAR);
                         output.accept(Moditems.DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_AXE);
@@ -60,6 +61,7 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.COKECOAL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);
                         output.accept(ModBlocks.COKE_BRICKS);
+                        output.accept(ModBlocks.ENGRAVED_LANTERN);
                         //functional
                         output.accept(ModBlocks.FORGE_FURNACE);
                         output.accept(ModBlocks.COKE_OVEN);

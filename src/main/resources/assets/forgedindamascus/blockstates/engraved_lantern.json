@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "forgedindamascus:block/engraved_lantern" },
+    "facing=south": { "model": "forgedindamascus:block/engraved_lantern", "y": 180 },
+    "facing=east":  { "model": "forgedindamascus:block/engraved_lantern", "y": 90 },
+    "facing=west":  { "model": "forgedindamascus:block/engraved_lantern", "y": 270 }
+  }
+}

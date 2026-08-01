@@ -3,7 +3,8 @@
  "item.forgedindamascus.cast_iron_ingot": "Cast Iron Ingot",
  "item.forgedindamascus.damascus_steel_ingot": "Damascus Steel Ingot",
  "item.forgedindamascus.damascus_steel_nugget": "Damascus Steel Nugget",
- "item.forgedindamascus.damascus_sword": "Damascus Steel Sword",
+ "item.forgedindamascus.damascus_sword": "Damascus Sword",
+ "item.forgedindamascus.star_infused_damascus_sword": "Star Infused Damascus Sword",
  "item.forgedindamascus.damascus_steel_pickaxe": "Damascus Steel Pickaxe",
  "item.forgedindamascus.damascus_steel_axe": "Damascus Steel Axe",
  "item.forgedindamascus.damascus_steel_shovel": "Damascus Steel Shovel",
@@ -19,7 +20,7 @@
  "item.forgedindamascus.pig_iron_nugget": "Pig Iron Nugget",
  "item.forgedindamascus.cast_iron_nugget": "Cast Iron Nugget",
  "item.forgedindamascus.cast_iron_skillet": "Cast Iron Skillet",
- "item.forgedindamascus.coke_coal": "Coke Coal",
+ "item.forgedindamascus.coke_coal": "Coal Coke",
 
 
  "block.forgedindamascus.block_of_damascus_steel": "Block of Damascus Steel",
@@ -37,11 +38,12 @@
  "block.forgedindamascus.cast_iron_trapdoor": "Cast Iron Trapdoor",
  "block.forgedindamascus.pig_iron_trapdoor": "Cast Iron Trapdoor",
  "block.forgedindamascus.damascus_steel_trapdoor": "Damascus Steel Trapdoor",
- "block.forgedindamascus.block_of_coke_coal": "Block of Coke Coal",
+ "block.forgedindamascus.block_of_coke_coal": "Block of Coal Coke",
  "block.forgedindamascus.forge_furnace": "Forge Furnace",
  "block.forgedindamascus.coke_bricks": "Coke Bricks",
  "block.forgedindamascus.coke_oven": "Coke Oven",
  "block.forgedindamascus.piggy_bank": "Piggy Bank",
+ "block.forgedindamascus.engraved_lantern": "Engraved Lantern",
 
 
 

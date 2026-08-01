@@ -198,6 +198,15 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.COW_BELL)
                     .sound(SoundType.METAL)));
 
+    //lantern
+    public static final DeferredBlock<Block> ENGRAVED_LANTERN = registerblock("engraved_lantern",
+            properties -> new EngravedLantern(properties.strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_GRAY)
+                    .instrument(NoteBlockInstrument.COW_BELL)
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.METAL)));
+
 
 
 

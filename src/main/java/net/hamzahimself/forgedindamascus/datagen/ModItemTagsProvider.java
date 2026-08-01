@@ -46,6 +46,7 @@ public class ModItemTagsProvider extends ItemTagsProvider
 
 
         tag(ItemTags.SWORDS).add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()));
+        tag(ItemTags.SWORDS).add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
         tag(ItemTags.HOES).add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()));
         tag(ItemTags.PICKAXES).add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()));
         tag(ItemTags.AXES).add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()));
@@ -58,7 +59,8 @@ public class ModItemTagsProvider extends ItemTagsProvider
 
         tag(CommonItemTags.MELEE_WEAPONS)
                 .add(Moditems.getRK(CAST_IRON_SKILLET.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()));
+                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
+                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
         tag(CommonItemTags.MINING_TOOLS)
                 .add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
@@ -71,7 +73,8 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()));
+                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
+                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
 
         tag(ItemTags.HEAD_ARMOR).add(Moditems.getRK(DAMASCUS_STEEL_HELMET.get()));
         tag(ItemTags.CHEST_ARMOR).add(Moditems.getRK(DAMASCUS_STEEL_CHESTPLATE.get()));

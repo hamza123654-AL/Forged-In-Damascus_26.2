@@ -38,6 +38,7 @@ public class ModBLocksLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.COKE_BRICKS.get());
         dropSelf(ModBlocks.COKE_OVEN.get());
         dropSelf(ModBlocks.PIGGY_BANK.get());
+        dropSelf(ModBlocks.ENGRAVED_LANTERN.get());
     }
 
     @Override

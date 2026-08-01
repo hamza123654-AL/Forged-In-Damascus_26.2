@@ -374,6 +374,17 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output,"piggy_bank");
 
+        shaped(RecipeCategory.DECORATIONS, ModBlocks.ENGRAVED_LANTERN,4)
+                .pattern("SGS")
+                .pattern("GCG")
+                .pattern("SGS")
+                .define('S', Ingredient.of(Items.STICK))
+                .define('G', Ingredient.of(Items.GOLD_NUGGET))
+                .define('C', Ingredient.of(Moditems.COKECOAL.get()))
+                .unlockedBy(getHasName(Moditems.COKECOAL.get()), has(Moditems.COKECOAL.get()))
+                .group("Damascus Recipes")
+                .save(output,"engraveled_lantern");
+
 
 
 
