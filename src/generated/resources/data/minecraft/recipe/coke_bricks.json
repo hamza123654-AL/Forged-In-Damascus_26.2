@@ -1,14 +1,11 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
+  "type": "minecraft:crafting_shapeless",
   "group": "Damascus Recipes",
-  "key": {
-    "B": "minecraft:brick",
-    "M": "minecraft:mud"
-  },
-  "pattern": [
-    "BB",
-    "BM"
+  "ingredients": [
+    "minecraft:mud",
+    "minecraft:brick",
+    "minecraft:brick",
+    "minecraft:brick"
   ],
   "result": {
     "count": 4,

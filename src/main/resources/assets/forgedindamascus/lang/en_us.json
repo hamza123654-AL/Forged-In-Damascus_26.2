@@ -59,5 +59,7 @@
  "item.forgedindamascus.damascus_upgrade_smithing_template.applies_to": "§9Netherite Equipment",
  "item.forgedindamascus.damascus_upgrade_smithing_template.ingredients": "§9Damascus Steel Ingot",
  "item.forgedindamascus.damascus_upgrade_smithing_template.base_slot_description": "Add Netherite Equipment",
- "item.forgedindamascus.damascus_upgrade_smithing_template.additions_slot_description": "Add Damascus Steel Ingot"
+ "item.forgedindamascus.damascus_upgrade_smithing_template.additions_slot_description": "Add Damascus Steel Ingot",
+ "jei.forgedindamascus.forge_furnace": "Forge Furnace",
+ "jei.forgedindamascus.coke_kiln": "Coke Kiln"
 }

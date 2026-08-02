@@ -30,9 +30,12 @@ public class ForgeFurnaceScreen extends AbstractContainerScreen<ForgeFurnaceMenu
 
     @Override
     public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+        super.extractBackground(graphics, mouseX, mouseY, partialTick);
+
         int x = (this.width - this.imageWidth) / 2;
         int y = (this.height - this.imageHeight) / 2;
 
+        // blit signature in this version: pipeline, texture, x, y, u, v, width, height, texWidth, texHeight
         graphics.blit(RenderPipelines.GUI_TEXTURED, GUI_TEXTURE, x, y, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
 
         renderProgressArrow(graphics, x, y);

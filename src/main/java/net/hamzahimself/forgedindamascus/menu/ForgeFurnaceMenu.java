@@ -28,7 +28,6 @@ public class ForgeFurnaceMenu extends AbstractContainerMenu {
                 new SimpleContainerData(2));
     }
 
-    // Server-side constructor: called from ForgeFurnaceBlockEntity#createMenu.
     public ForgeFurnaceMenu(int containerId, Inventory playerInventory, ForgeFurnaceBlockEntity blockEntity, ContainerData containerData) {
         super(ModMenuTypes.FORGE_FURNACE_MENU.get(), containerId);
         this.blockEntity = blockEntity;

@@ -1,7 +1,7 @@
 {
   "type": "forgedindamascus:forge_furnace",
   "input_1": "minecraft:nether_star",
-  "input_2": "minecraft:nether_star",
+  "input_2": "forgedindamascus:block_of_damascus_steel",
   "input_3": "forgedindamascus:damascus_sword",
   "result": {
     "id": "forgedindamascus:star_infused_damascus_sword",

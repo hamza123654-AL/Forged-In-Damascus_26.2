@@ -94,7 +94,7 @@ public class Moditems {
     public static final DeferredItem<Item> CAST_IRON_SKILLET
             = ITEMS.registerItem("cast_iron_skillet", properties ->
             new Item(properties
-                    .durability(367)
+                    .durability(167)
                     .attributes(
                             ItemAttributeModifiers.builder()
                                     .add(

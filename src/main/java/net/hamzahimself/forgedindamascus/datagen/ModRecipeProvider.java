@@ -297,11 +297,9 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(this.output, "damascus_spear_smithing");
 
         //deco
-        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COKE_BRICKS,4)
-                .pattern("BB")
-                .pattern("BM")
-                .define('B', Ingredient.of(Items.BRICK))
-                .define('M', Ingredient.of(Blocks.MUD))
+        shapeless(RecipeCategory.MISC, ModBlocks.COKE_BRICKS.get(), 4)
+                .requires(Blocks.MUD,1)
+                .requires(Items.BRICK,3)
                 .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
                 .group("Damascus Recipes")
                 .save(output,"coke_bricks");
@@ -375,7 +373,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('C', Ingredient.of(Moditems.COKECOAL.get()))
                 .unlockedBy(getHasName(Moditems.COKECOAL.get()), has(Moditems.COKECOAL.get()))
                 .group("Damascus Recipes")
-                .save(output,"engraveled_lantern");
+                .save(output,"engraved_lantern");
 
         shaped(RecipeCategory.DECORATIONS, ModBlocks.COKE_KILN,1)
                 .pattern("BBB")
