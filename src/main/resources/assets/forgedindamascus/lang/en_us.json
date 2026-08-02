@@ -61,5 +61,7 @@
  "item.forgedindamascus.damascus_upgrade_smithing_template.base_slot_description": "Add Netherite Equipment",
  "item.forgedindamascus.damascus_upgrade_smithing_template.additions_slot_description": "Add Damascus Steel Ingot",
  "jei.forgedindamascus.forge_furnace": "Forge Furnace",
- "jei.forgedindamascus.coke_kiln": "Coke Kiln"
+ "jei.forgedindamascus.coke_kiln": "Coke Kiln",
+ "tooltip.forgedindamascus.coke_kiln": "§7Requires Heat source underneath to function",
+ "tooltip.forgedindamascus.piggy_bank": "§7Can store up to 64 of any item"
 }

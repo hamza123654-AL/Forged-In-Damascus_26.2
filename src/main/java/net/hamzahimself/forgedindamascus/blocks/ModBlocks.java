@@ -189,7 +189,7 @@ public class ModBlocks {
             properties -> new PiggyBank(properties.strength(2f)
                     .mapColor(MapColor.TERRACOTTA_PINK)
                     .instrument(NoteBlockInstrument.COW_BELL)
-                    .sound(SoundType.METAL)));
+                    .sound(SoundType.METAL)),Component.translatable("tooltip.forgedindamascus.piggy_bank"));
 
     //lantern
     public static final DeferredBlock<Block> ENGRAVED_LANTERN = registerblock("engraved_lantern",
@@ -206,7 +206,8 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_BROWN)
                     .instrument(NoteBlockInstrument.FLUTE)
                     .sound(SoundType.MUD_BRICKS)
-                    .lightLevel(state -> state.getValue(CokeKiln.ACTIVE) ? 13 : 0)));
+                    .lightLevel(state -> state.getValue(CokeKiln.ACTIVE) ? 13 : 0))
+    ,Component.translatable("tooltip.forgedindamascus.coke_kiln"));
 
 
 
