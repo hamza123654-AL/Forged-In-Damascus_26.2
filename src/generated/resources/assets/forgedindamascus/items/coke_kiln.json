@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "forgedindamascus:block/coke_oven"
+    "model": "forgedindamascus:block/coke_kiln"
   }
 }

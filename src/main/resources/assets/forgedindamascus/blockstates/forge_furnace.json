@@ -1,8 +1,13 @@
 {
   "variants": {
-    "facing=north": { "model": "forgedindamascus:block/forge_furnace" },
-    "facing=south": { "model": "forgedindamascus:block/forge_furnace", "y": 180 },
-    "facing=east":  { "model": "forgedindamascus:block/forge_furnace", "y": 90 },
-    "facing=west":  { "model": "forgedindamascus:block/forge_furnace", "y": 270 }
+    "facing=north,active=false": { "model": "forgedindamascus:block/forge_furnace" },
+    "facing=south,active=false": { "model": "forgedindamascus:block/forge_furnace", "y": 180 },
+    "facing=east,active=false":  { "model": "forgedindamascus:block/forge_furnace", "y": 90 },
+    "facing=west,active=false":  { "model": "forgedindamascus:block/forge_furnace", "y": 270 },
+
+    "facing=north,active=true": { "model": "forgedindamascus:block/forge_furnace_active" },
+    "facing=south,active=true": { "model": "forgedindamascus:block/forge_furnace_active", "y": 180 },
+    "facing=east,active=true":  { "model": "forgedindamascus:block/forge_furnace_active", "y": 90 },
+    "facing=west,active=true":  { "model": "forgedindamascus:block/forge_furnace_active", "y": 270 }
   }
 }

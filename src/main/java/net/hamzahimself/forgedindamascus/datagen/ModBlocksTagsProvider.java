@@ -7,6 +7,8 @@ import net.hamzahimself.forgedindamascus.tags.blocks.ModBlocksTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 
 import java.util.concurrent.CompletableFuture;
@@ -37,8 +39,8 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.PIG_IRON_TRAPDOOR.get()))
                 .add(ModBlocks.getRK(ModBlocks.FORGE_FURNACE.get()))
                 .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS.get()))
-                .add(ModBlocks.getRK(ModBlocks.COKE_OVEN.get()))
                 .add(ModBlocks.getRK(ModBlocks.PIGGY_BANK.get()))
+                .add(ModBlocks.getRK(ModBlocks.COKE_KILN.get()))
                 .add(ModBlocks.getRK(ModBlocks.ENGRAVED_LANTERN.get()));
 
         tag(BlockTags.NEEDS_STONE_TOOL)
@@ -86,6 +88,9 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
         tag(ModBlocksTags.INCORRECT_DAMASCUS_STEEL_TOOL)
                 .addTag(BlockTags.INCORRECT_FOR_NETHERITE_TOOL);
 
+        tag(ModBlocksTags.COKE_KILN_HEAT_SOURCE)
+                .addTag(BlockTags.CAMPFIRES)
+                .addTag(BlockTags.FIRE);
 
         //common tags
         tag(CommonBlockTags.STORAGE_BLOCKS_CAST_IRON).add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()));

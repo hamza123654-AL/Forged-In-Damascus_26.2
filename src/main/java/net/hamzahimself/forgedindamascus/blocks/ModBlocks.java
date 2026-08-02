@@ -86,6 +86,7 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.PIGLIN)
                     .sound(SoundType.MUD_BRICKS)));
 
+
     //pig iron
     public static final DeferredBlock<Block> PIG_IRON_BLOCK = registerblock("block_of_pig_iron",
             properties -> new Block(properties.strength(4f)
@@ -180,20 +181,12 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.COLOR_RED)
                     .instrument(NoteBlockInstrument.BASS)
-                    .sound(SoundType.NETHER_BRICKS)));
-
-    //coke oven
-    public static final DeferredBlock<Block> COKE_OVEN = registerblock("coke_oven",
-            properties -> new CokeOven(properties.strength(4f)
-                    .requiresCorrectToolForDrops()
-                    .mapColor(MapColor.TERRACOTTA_ORANGE)
-                    .instrument(NoteBlockInstrument.FLUTE)
-                    .sound(SoundType.MUD_BRICKS)));
+                    .sound(SoundType.NETHER_BRICKS)
+                    .lightLevel(state -> state.getValue(ForgeFurnace.ACTIVE) ? 13 : 0)));
 
     //piggy bank
     public static final DeferredBlock<Block> PIGGY_BANK = registerblock("piggy_bank",
-            properties -> new PiggyBank(properties.strength(4f)
-                    .requiresCorrectToolForDrops()
+            properties -> new PiggyBank(properties.strength(2f)
                     .mapColor(MapColor.TERRACOTTA_PINK)
                     .instrument(NoteBlockInstrument.COW_BELL)
                     .sound(SoundType.METAL)));
@@ -206,6 +199,14 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.COW_BELL)
                     .lightLevel(state -> 15)
                     .sound(SoundType.METAL)));
+    //kiln
+    public static final DeferredBlock<Block> COKE_KILN = registerblock("coke_kiln",
+            properties -> new CokeKiln(properties.strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .instrument(NoteBlockInstrument.FLUTE)
+                    .sound(SoundType.MUD_BRICKS)
+                    .lightLevel(state -> state.getValue(CokeKiln.ACTIVE) ? 13 : 0)));
 
 
 

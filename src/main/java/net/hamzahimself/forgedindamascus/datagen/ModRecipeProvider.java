@@ -296,6 +296,16 @@ public class ModRecipeProvider extends RecipeProvider {
                 )
                 .save(this.output, "damascus_spear_smithing");
 
+        //deco
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COKE_BRICKS,4)
+                .pattern("BB")
+                .pattern("BM")
+                .define('B', Ingredient.of(Items.BRICK))
+                .define('M', Ingredient.of(Blocks.MUD))
+                .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
+                .group("Damascus Recipes")
+                .save(output,"coke_bricks");
+
 
 //armor
 
@@ -333,6 +343,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output,"chain_boots");
 
+        //functional
         shaped(RecipeCategory.DECORATIONS, ModBlocks.FORGE_FURNACE,1)
                 .pattern("BNB")
                 .pattern("NRN")
@@ -344,25 +355,6 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Items.NETHERITE_INGOT), has(Items.NETHERITE_INGOT))
                 .group("Damascus Recipes")
                 .save(output,"forge_furnace");
-
-        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COKE_BRICKS,4)
-                .pattern("BB")
-                .pattern("BM")
-                .define('B', Ingredient.of(Items.BRICK))
-                .define('M', Ingredient.of(Blocks.MUD))
-                .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
-                .group("Damascus Recipes")
-                .save(output,"coke_bricks");
-
-        shaped(RecipeCategory.DECORATIONS, ModBlocks.COKE_OVEN,1)
-                .pattern("BBB")
-                .pattern("BFB")
-                .pattern("BBB")
-                .define('B', Ingredient.of(ModBlocks.COKE_BRICKS.get()))
-                .define('F', Ingredient.of(Blocks.BLAST_FURNACE))
-                .unlockedBy(getHasName(ModBlocks.COKE_BRICKS.get()), has(ModBlocks.COKE_BRICKS.get()))
-                .group("Damascus Recipes")
-                .save(output,"coke_oven");
 
         shaped(RecipeCategory.DECORATIONS, ModBlocks.PIGGY_BANK,1)
                 .pattern("P P")
@@ -384,6 +376,16 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Moditems.COKECOAL.get()), has(Moditems.COKECOAL.get()))
                 .group("Damascus Recipes")
                 .save(output,"engraveled_lantern");
+
+        shaped(RecipeCategory.DECORATIONS, ModBlocks.COKE_KILN,1)
+                .pattern("BBB")
+                .pattern("BFB")
+                .pattern("BBB")
+                .define('F', Ingredient.of(Blocks.FURNACE))
+                .define('B', Ingredient.of(ModBlocks.COKE_BRICKS.get()))
+                .unlockedBy(getHasName(ModBlocks.COKE_BRICKS.get()), has(ModBlocks.COKE_BRICKS.get()))
+                .group("Damascus Recipes")
+                .save(output,"coke_kiln");
 
 
 

@@ -1,0 +1,10 @@
+{
+  "type": "forgedindamascus:forge_furnace",
+  "input_1": "minecraft:iron_ingot",
+  "input_2": "minecraft:calcite",
+  "input_3": "forgedindamascus:coke_coal",
+  "result": {
+    "id": "forgedindamascus:pig_iron_ingot",
+    "count": 1
+  }
+}

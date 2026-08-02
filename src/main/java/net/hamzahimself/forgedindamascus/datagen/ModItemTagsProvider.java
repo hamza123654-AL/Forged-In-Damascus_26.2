@@ -27,6 +27,7 @@ public class ModItemTagsProvider extends ItemTagsProvider
             .add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
 
 
+
     //common tags
         tag(CommonItemTags.INGOT_DAMASCUS_STEEL).add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
         tag(CommonItemTags.INGOT_CAST_IRON).add(Moditems.getRK(CASTIRONINGOT.get()));

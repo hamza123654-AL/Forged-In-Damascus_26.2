@@ -19,8 +19,8 @@ public class ModModelProvider extends ModelProvider {
 
     private static final Set<Block> HAND_MODELED_BLOCKS = Set.of(
             ModBlocks.FORGE_FURNACE.get(),
-            ModBlocks.COKE_OVEN.get(),
             ModBlocks.PIGGY_BANK.get(),
+            ModBlocks.COKE_KILN.get(),
             ModBlocks.ENGRAVED_LANTERN.get()
     );
 

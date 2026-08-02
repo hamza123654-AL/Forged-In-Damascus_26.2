@@ -64,8 +64,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.ENGRAVED_LANTERN);
                         //functional
                         output.accept(ModBlocks.FORGE_FURNACE);
-                        output.accept(ModBlocks.COKE_OVEN);
                         output.accept(ModBlocks.PIGGY_BANK);
+                        output.accept(ModBlocks.COKE_KILN);
                     })
                     .build());
 

@@ -10,11 +10,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "forgedindamascus:coke_oven"
+          "name": "forgedindamascus:coke_kiln"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "forgedindamascus:blocks/coke_oven"
+  "random_sequence": "forgedindamascus:blocks/coke_kiln"
 }

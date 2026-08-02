@@ -1,10 +1,12 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.hamzahimself.forgedindamascus.menu.ModMenuTypes;
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.creativemodetab.ModCreativeModeTabs;
 import net.hamzahimself.forgedindamascus.datagen.ModBlockEntities;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.hamzahimself.forgedindamascus.loot.ModLootTableModifiers;
+import net.hamzahimself.forgedindamascus.recipe.ModRecipes;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -39,6 +41,8 @@ public class ForgedInDamascus {
         ModBlocks.register(modEventBus);
         ModLootTableModifiers.register(modEventBus);
         ModBlockEntities.register(modEventBus);
+        ModRecipes.register(modEventBus);
+        ModMenuTypes.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 
