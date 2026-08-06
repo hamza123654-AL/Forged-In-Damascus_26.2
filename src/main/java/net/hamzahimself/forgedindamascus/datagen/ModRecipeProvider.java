@@ -304,6 +304,24 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output,"coke_bricks");
 
+        stairBuilder(ModBlocks.COKE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.COKE_BRICKS.get()))
+                .unlockedBy(getHasName(ModBlocks.COKE_BRICKS), has(ModBlocks.COKE_BRICKS))
+                .group("Damascus Recipes")
+                .save(output,"coke_bricks_stairs");
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS,ModBlocks.COKE_BRICKS_SLAB.get(), Ingredient.of(ModBlocks.COKE_BRICKS.get()))
+                .unlockedBy(getHasName(ModBlocks.COKE_BRICKS), has(ModBlocks.COKE_BRICKS))
+                .group("Damascus Recipes")
+                .save(output,"coke_bricks_slab");
+
+        wallBuilder(RecipeCategory.BUILDING_BLOCKS,ModBlocks.COKE_BRICKS_WALL.get(), Ingredient.of(ModBlocks.COKE_BRICKS.get()))
+                .unlockedBy(getHasName(ModBlocks.COKE_BRICKS), has(ModBlocks.COKE_BRICKS))
+                .group("Damascus Recipes")
+                .save(output,"coke_bricks_wall");
+
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,ModBlocks.COKE_BRICKS_STAIRS,ModBlocks.COKE_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,ModBlocks.COKE_BRICKS_SLAB,ModBlocks.COKE_BRICKS,2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,ModBlocks.COKE_BRICKS_WALL,ModBlocks.COKE_BRICKS);
 
 //armor
 
@@ -391,7 +409,7 @@ public class ModRecipeProvider extends RecipeProvider {
         SmithingTransformRecipeBuilder.smithing(
                         Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
                         Ingredient.of(Items.CHAINMAIL_HELMET),
-                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        Ingredient.of(ModBlocks.DAMASCUS_STEEL_BLOCK.get()),
                         RecipeCategory.COMBAT,
                         Moditems.DAMASCUS_STEEL_HELMET.get()
                 )
@@ -404,7 +422,7 @@ public class ModRecipeProvider extends RecipeProvider {
         SmithingTransformRecipeBuilder.smithing(
                         Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
                         Ingredient.of(Items.CHAINMAIL_CHESTPLATE),
-                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        Ingredient.of(ModBlocks.DAMASCUS_STEEL_BLOCK.get()),
                         RecipeCategory.COMBAT,
                         Moditems.DAMASCUS_STEEL_CHESTPLATE.get()
                 )
@@ -417,7 +435,7 @@ public class ModRecipeProvider extends RecipeProvider {
         SmithingTransformRecipeBuilder.smithing(
                         Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
                         Ingredient.of(Items.CHAINMAIL_LEGGINGS),
-                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        Ingredient.of(ModBlocks.DAMASCUS_STEEL_BLOCK.get()),
                         RecipeCategory.COMBAT,
                         Moditems.DAMASCUS_STEEL_LEGGINGS.get()
                 )
@@ -432,7 +450,7 @@ public class ModRecipeProvider extends RecipeProvider {
         SmithingTransformRecipeBuilder.smithing(
                         Ingredient.of(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get()),
                         Ingredient.of(Items.CHAINMAIL_BOOTS),
-                        Ingredient.of(Moditems.DAMASCUSSTEELINGOT.get()),
+                        Ingredient.of(ModBlocks.DAMASCUS_STEEL_BLOCK.get()),
                         RecipeCategory.COMBAT,
                         Moditems.DAMASCUS_STEEL_BOOTS.get()
                 )

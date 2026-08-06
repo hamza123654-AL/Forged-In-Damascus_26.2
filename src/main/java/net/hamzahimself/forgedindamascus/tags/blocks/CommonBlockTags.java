@@ -11,7 +11,10 @@ public class CommonBlockTags {
     public static final TagKey<Block> STORAGE_BLOCKS_PIG_IRON = createCBlockTag("storage_blocks/pig_iron");
     public static final TagKey<Block> STORAGE_BLOCKS_COKE_COAL = createCBlockTag("storage_blocks/coke_coal");
     public static final TagKey<Block> STORAGE_BLOCKS_CAST_IRON = createCBlockTag("storage_blocks/cast_iron");
-    public static final TagKey<Block> STORAGE_BLOCKS = createCBlockTag("storage_blocks");;
+    public static final TagKey<Block> STORAGE_BLOCKS = createCBlockTag("storage_blocks");
+    public static final TagKey<Block> PLAYER_WORKSTATIONS = createCBlockTag("player_workstations");
+    public static final TagKey<Block> PLAYER_WORKSTATIONS_COKE_KILN = createCBlockTag("player_workstations/coke_kiln");
+    public static final TagKey<Block> PLAYER_WORKSTATIONS_FORGE_FURNACE = createCBlockTag("player_workstations/forge_furnace");
 
 
 

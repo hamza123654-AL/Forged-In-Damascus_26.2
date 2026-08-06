@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "forgedindamascus:block/coke_bricks_slab"
+    },
+    "type=double": {
+      "model": "forgedindamascus:block/coke_bricks"
+    },
+    "type=top": {
+      "model": "forgedindamascus:block/coke_bricks_slab_top"
+    }
+  }
+}

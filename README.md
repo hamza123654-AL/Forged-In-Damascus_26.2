@@ -10,16 +10,13 @@ while making sure it's still fun and requires some effort
 Features:
 ============
 Damscus Steel
-,Pig Iron
-,Cast Iron
-,Coke Coal
 ,Coke Kiln
 ,Forge Furnace
-, Armor, tools , and weapons and other fun additions
+, Armor, tools , weapons and other fun additions
 
 Installation:
 =============
-Drag and drop the mod in your mod folder
+Drag and drop mod in your mod folder
 
 Additional Resources: 
 ==========

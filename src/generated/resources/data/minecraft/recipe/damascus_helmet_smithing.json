@@ -1,6 +1,6 @@
 {
   "type": "minecraft:smithing_transform",
-  "addition": "forgedindamascus:damascus_steel_ingot",
+  "addition": "forgedindamascus:block_of_damascus_steel",
   "base": "minecraft:chainmail_helmet",
   "result": {
     "id": "forgedindamascus:damascus_steel_helmet"

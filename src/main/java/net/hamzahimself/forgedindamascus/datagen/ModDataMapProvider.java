@@ -1,5 +1,6 @@
 package net.hamzahimself.forgedindamascus.datagen;
 
+import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -18,6 +19,7 @@ public class ModDataMapProvider extends DataMapProvider {
     @Override
     protected void gather(HolderLookup.Provider provider) {
         builder(NeoForgeDataMaps.FURNACE_FUELS)
-                .add(Moditems.COKECOAL.get().builtInRegistryHolder(), new FurnaceFuel(2400),false);
+                .add(Moditems.COKECOAL.get().builtInRegistryHolder(), new FurnaceFuel(2400),false)
+                .add(ModBlocks.COKE_COAL_BLOCK.get().asItem().builtInRegistryHolder(), new FurnaceFuel(21600),false);
     }
 }

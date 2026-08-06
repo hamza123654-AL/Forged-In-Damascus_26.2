@@ -39,6 +39,9 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.PIG_IRON_TRAPDOOR.get()))
                 .add(ModBlocks.getRK(ModBlocks.FORGE_FURNACE.get()))
                 .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS.get()))
+                .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS_SLAB.get()))
+                .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS_WALL.get()))
+                .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS_STAIRS.get()))
                 .add(ModBlocks.getRK(ModBlocks.PIGGY_BANK.get()))
                 .add(ModBlocks.getRK(ModBlocks.COKE_KILN.get()))
                 .add(ModBlocks.getRK(ModBlocks.ENGRAVED_LANTERN.get()));
@@ -82,6 +85,13 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_TRAPDOOR.get()))
                 .add(ModBlocks.getRK(ModBlocks.DAMASCUS_STEEL_TRAPDOOR.get()));
 
+        tag(BlockTags.WALLS)
+                .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS_WALL.get()));
+        tag(BlockTags.STAIRS)
+                .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS_STAIRS.get()));
+        tag(BlockTags.SLABS)
+                .add(ModBlocks.getRK(ModBlocks.COKE_BRICKS_SLAB.get()));
+
         tag(ModBlocksTags.NEEDS_DAMASCUS_STEEL_TOOL)
                 .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
 
@@ -104,5 +114,15 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.COKE_COAL_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.PIG_IRON_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()));
+
+        tag(CommonBlockTags.PLAYER_WORKSTATIONS)
+                .add(ModBlocks.getRK(ModBlocks.COKE_KILN.get()))
+                .add(ModBlocks.getRK(ModBlocks.FORGE_FURNACE.get()));
+
+        tag(CommonBlockTags.PLAYER_WORKSTATIONS_FORGE_FURNACE)
+                .add(ModBlocks.getRK(ModBlocks.FORGE_FURNACE.get()));
+
+        tag(CommonBlockTags.PLAYER_WORKSTATIONS_COKE_KILN)
+                .add(ModBlocks.getRK(ModBlocks.COKE_KILN.get()));
     }
 }

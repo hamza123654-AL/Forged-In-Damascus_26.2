@@ -80,7 +80,29 @@ public class ModBlocks {
                     .sound(SoundType.STONE)),Component.translatable("tooltip.forgedindamascus.coke.coal.block"));
 
     public static final DeferredBlock<Block> COKE_BRICKS = registerblock("coke_bricks",
-            properties -> new Block(properties.strength(4f)
+            properties -> new Block(properties.strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.PIGLIN)
+                    .sound(SoundType.MUD_BRICKS)));
+
+    public static final DeferredBlock<Block> COKE_BRICKS_STAIRS = registerblock("coke_bricks_stairs",
+            properties -> new StairBlock(ModBlocks.COKE_BRICKS.get().defaultBlockState(),properties.strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.PIGLIN)
+                    .sound(SoundType.MUD_BRICKS)));
+
+    public static final DeferredBlock<Block> COKE_BRICKS_SLAB = registerblock("coke_bricks_slab",
+            properties -> new SlabBlock(properties.strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .instrument(NoteBlockInstrument.PIGLIN)
+                    .sound(SoundType.MUD_BRICKS)));
+
+
+    public static final DeferredBlock<Block> COKE_BRICKS_WALL = registerblock("coke_bricks_wall",
+            properties -> new WallBlock(properties.strength(4f)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.TERRACOTTA_ORANGE)
                     .instrument(NoteBlockInstrument.PIGLIN)

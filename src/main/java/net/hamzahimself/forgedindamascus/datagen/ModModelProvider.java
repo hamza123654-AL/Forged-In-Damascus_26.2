@@ -65,8 +65,6 @@ public class ModModelProvider extends ModelProvider {
 
         //Blocks
         blockModels.createTrivialCube(ModBlocks.COKE_COAL_BLOCK.get());
-        blockModels.createTrivialCube(ModBlocks.COKE_BRICKS.get());
-
         //block families
         blockModels.family(ModBlocks.DAMASCUS_STEEL_BLOCK.get())
                 .button(ModBlocks.DAMASCUS_STEEL_BUTTON.get())
@@ -85,6 +83,11 @@ public class ModModelProvider extends ModelProvider {
                 .pressurePlate(ModBlocks.CAST_IRON_PRESSURE_PLATE.get())
                 .door(ModBlocks.CAST_IRON_DOOR.get())
                 .trapdoor(ModBlocks.CAST_IRON_TRAPDOOR.get());
+
+        blockModels.family(ModBlocks.COKE_BRICKS.get())
+                .slab(ModBlocks.COKE_BRICKS_SLAB.get())
+                .stairs(ModBlocks.COKE_BRICKS_STAIRS.get())
+                .wall(ModBlocks.COKE_BRICKS_WALL.get());
 
     }
 

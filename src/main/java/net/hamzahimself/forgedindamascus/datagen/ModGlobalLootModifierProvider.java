@@ -28,7 +28,7 @@ public class ModGlobalLootModifierProvider extends GlobalLootModifierProvider {
                                 LootTableIdCondition.builder(
                                         Identifier.fromNamespaceAndPath("minecraft", "chests/ancient_city")
                                 ).build(),
-                                LootItemRandomChanceCondition.randomChance(0.05f).build() // ~1.2% chance, matching the Silence trim
+                                LootItemRandomChanceCondition.randomChance(0.05f).build()//5% chance
                         },
                         1000,
                         Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get(),

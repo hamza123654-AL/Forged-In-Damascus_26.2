@@ -36,6 +36,9 @@ public class ModBLocksLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.COKE_COAL_BLOCK.get());
         dropSelf(ModBlocks.FORGE_FURNACE.get());
         dropSelf(ModBlocks.COKE_BRICKS.get());
+        dropSelf(ModBlocks.COKE_BRICKS_STAIRS.get());
+        dropSelf(ModBlocks.COKE_BRICKS_WALL.get());
+        add(ModBlocks.COKE_BRICKS_SLAB.get(), this::createSlabItemTable);
         dropSelf(ModBlocks.PIGGY_BANK.get());
         dropSelf(ModBlocks.COKE_KILN.get());
         dropSelf(ModBlocks.ENGRAVED_LANTERN.get());

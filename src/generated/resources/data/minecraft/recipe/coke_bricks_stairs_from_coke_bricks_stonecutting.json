@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "forgedindamascus:coke_bricks",
+  "result": {
+    "id": "forgedindamascus:coke_bricks_stairs"
+  }
+}
