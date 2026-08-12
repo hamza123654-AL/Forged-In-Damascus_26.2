@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_cast_iron_nugget": {
+    "has_cast_iron_ingot": {
       "conditions": {
         "items": [
           {
-            "items": "forgedindamascus:cast_iron_nugget"
+            "items": "forgedindamascus:cast_iron_ingot"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "forgedindamascus:cast_iron_pressure_plate"
+        "recipe": "minecraft:cast_iron_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_cast_iron_nugget"
+      "has_cast_iron_ingot"
     ]
   ],
   "rewards": {
     "recipes": [
-      "forgedindamascus:cast_iron_pressure_plate"
+      "minecraft:cast_iron_block"
     ]
   }
 }

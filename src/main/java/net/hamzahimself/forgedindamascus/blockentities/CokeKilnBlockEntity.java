@@ -131,7 +131,7 @@ public class CokeKilnBlockEntity extends BaseContainerBlockEntity implements Wor
     }
 
     private boolean hasHeatSourceBelow(Level level, BlockPos pos) {
-        return level.getBlockState(pos.below()).is(ModBlocksTags.COKE_KILN_HEAT_SOURCE);
+        return level.getBlockState(pos.below()).is(ModBlocksTags.WORKSTATION_HEAT_SOURCE);
     }
 
     private void resetProgress() {

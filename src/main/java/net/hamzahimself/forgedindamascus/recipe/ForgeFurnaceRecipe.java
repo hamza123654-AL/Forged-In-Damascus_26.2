@@ -1,5 +1,6 @@
 package net.hamzahimself.forgedindamascus.recipe;
 
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -19,14 +20,19 @@ public class ForgeFurnaceRecipe implements Recipe<ForgeFurnaceRecipeInput> {
     private final Ingredient input2;
     private final Ingredient input3;
     private final ItemStackTemplate result;
+    private final int cookingTime;
+
+    private final int copyComponentsFromInput;
 
     private PlacementInfo placementInfo;
 
-    public ForgeFurnaceRecipe(Ingredient input1, Ingredient input2, Ingredient input3, ItemStackTemplate result) {
+    public ForgeFurnaceRecipe(Ingredient input1, Ingredient input2, Ingredient input3, ItemStackTemplate result, int cookingTime, int copyComponentsFromInput) {
         this.input1 = input1;
         this.input2 = input2;
         this.input3 = input3;
         this.result = result;
+        this.cookingTime = cookingTime;
+        this.copyComponentsFromInput = copyComponentsFromInput;
     }
 
     public Ingredient getInput1() {
@@ -43,6 +49,14 @@ public class ForgeFurnaceRecipe implements Recipe<ForgeFurnaceRecipeInput> {
 
     public ItemStackTemplate getResult() {
         return result;
+    }
+
+    public int getCookingTime() {
+        return cookingTime;
+    }
+
+    public int getCopyComponentsFromInput() {
+        return copyComponentsFromInput;
     }
 
     @Override
@@ -72,7 +86,15 @@ public class ForgeFurnaceRecipe implements Recipe<ForgeFurnaceRecipeInput> {
 
     @Override
     public ItemStack assemble(ForgeFurnaceRecipeInput input) {
-        return result.create();
+        ItemStack output = result.create();
+
+        if (copyComponentsFromInput >= 1 && copyComponentsFromInput <= 3) {
+            ItemStack source = input.getItem(copyComponentsFromInput - 1);
+            output.applyComponents(source.getComponentsPatch());
+            output.set(DataComponents.DAMAGE, 0);
+        }
+
+        return output;
     }
 
     @Override

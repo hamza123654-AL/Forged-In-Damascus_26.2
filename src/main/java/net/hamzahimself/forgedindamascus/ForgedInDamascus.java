@@ -1,5 +1,7 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.hamzahimself.forgedindamascus.entities.ModEntityTypes;
+import net.hamzahimself.forgedindamascus.data.ModDataComponents;
 import net.hamzahimself.forgedindamascus.menu.ModMenuTypes;
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.creativemodetab.ModCreativeModeTabs;
@@ -7,6 +9,7 @@ import net.hamzahimself.forgedindamascus.datagen.ModBlockEntities;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.hamzahimself.forgedindamascus.loot.ModLootTableModifiers;
 import net.hamzahimself.forgedindamascus.recipe.ModRecipes;
+import net.hamzahimself.forgedindamascus.sounds.ModSounds;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -14,7 +17,6 @@ import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
@@ -43,27 +45,26 @@ public class ForgedInDamascus {
         ModBlockEntities.register(modEventBus);
         ModRecipes.register(modEventBus);
         ModMenuTypes.register(modEventBus);
+        ModEntityTypes.register(modEventBus);
+        ModSounds.register(modEventBus);
+        ModDataComponents.register(modEventBus);
+        Config.register(modContainer);
 
         NeoForge.EVENT_BUS.register(this);
 
         modEventBus.addListener(this::addCreative);
-
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
-        // Some common setup code
 
     }
 
-    // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
 
-        }
+    }
 
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
 
     }
 }
-

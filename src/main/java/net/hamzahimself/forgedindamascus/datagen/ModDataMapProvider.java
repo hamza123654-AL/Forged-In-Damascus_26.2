@@ -20,6 +20,7 @@ public class ModDataMapProvider extends DataMapProvider {
     protected void gather(HolderLookup.Provider provider) {
         builder(NeoForgeDataMaps.FURNACE_FUELS)
                 .add(Moditems.COKECOAL.get().builtInRegistryHolder(), new FurnaceFuel(2400),false)
+                .add(Moditems.FLAMING_CUBE.get().builtInRegistryHolder(), new FurnaceFuel(16800),false)
                 .add(ModBlocks.COKE_COAL_BLOCK.get().asItem().builtInRegistryHolder(), new FurnaceFuel(21600),false);
     }
 }

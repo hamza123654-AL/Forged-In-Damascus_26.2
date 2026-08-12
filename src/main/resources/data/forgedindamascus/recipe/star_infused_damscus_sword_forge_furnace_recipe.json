@@ -6,5 +6,7 @@
   "result": {
     "id": "forgedindamascus:star_infused_damascus_sword",
     "count": 1
-  }
+  },
+  "cooking_time": 200,
+  "copy_components_from_input": 3
 }

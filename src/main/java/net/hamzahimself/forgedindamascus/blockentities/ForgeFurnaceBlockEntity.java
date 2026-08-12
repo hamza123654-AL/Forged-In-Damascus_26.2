@@ -6,6 +6,7 @@ import net.hamzahimself.forgedindamascus.menu.ForgeFurnaceMenu;
 import net.hamzahimself.forgedindamascus.recipe.ForgeFurnaceRecipe;
 import net.hamzahimself.forgedindamascus.recipe.ForgeFurnaceRecipeInput;
 import net.hamzahimself.forgedindamascus.recipe.ModRecipes;
+import net.hamzahimself.forgedindamascus.tags.blocks.ModBlocksTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.NonNullList;
@@ -110,7 +111,6 @@ public class ForgeFurnaceBlockEntity extends BaseContainerBlockEntity implements
         return new ForgeFurnaceMenu(containerId, playerInventory, this, containerData);
     }
 
-    // Registered as this block's ticker in ForgeFurnace#getTicker
     public static void serverTick(Level level, BlockPos pos, BlockState state, ForgeFurnaceBlockEntity blockEntity) {
         if (level.isClientSide()) {
             return;
@@ -118,11 +118,17 @@ public class ForgeFurnaceBlockEntity extends BaseContainerBlockEntity implements
 
         boolean wasActive = state.getValue(ForgeFurnace.ACTIVE);
 
-        if (blockEntity.hasRecipe(level)) {
+        Optional<RecipeHolder<ForgeFurnaceRecipe>> recipeHolder = blockEntity.getCurrentRecipe(level);
+        boolean canCraft = blockEntity.hasHeatSourceBelow(level, pos)
+                && recipeHolder.isPresent()
+                && blockEntity.canInsertResult(recipeHolder.get());
+
+        if (canCraft) {
+            blockEntity.maxProgress = recipeHolder.get().value().getCookingTime();
             blockEntity.progress++;
             blockEntity.setChanged();
             if (blockEntity.progress >= blockEntity.maxProgress) {
-                blockEntity.craftItem(level);
+                blockEntity.craftItem(level, recipeHolder.get());
                 blockEntity.resetProgress();
             }
         } else {
@@ -135,27 +141,19 @@ public class ForgeFurnaceBlockEntity extends BaseContainerBlockEntity implements
         }
     }
 
+    private boolean hasHeatSourceBelow(Level level, BlockPos pos) {
+        return level.getBlockState(pos.below()).is(ModBlocksTags.WORKSTATION_HEAT_SOURCE);
+    }
+
     private void resetProgress() {
         progress = 0;
         maxProgress = CRAFT_TIME_TICKS;
     }
 
-
-    private boolean hasRecipe(Level level) {
-        Optional<RecipeHolder<ForgeFurnaceRecipe>> recipeHolder = getCurrentRecipe(level);
-        if (recipeHolder.isEmpty()) {
-            return false;
-        }
-        ItemStack result = recipeHolder.get().value().getResult().create();
-        return canInsertAmountIntoOutputSlot(result.getCount()) && canInsertItemIntoOutputSlot(result);
-    }
-
-    private void craftItem(Level level) {
-        Optional<RecipeHolder<ForgeFurnaceRecipe>> recipeHolderOpt = getCurrentRecipe(level);
-        if (recipeHolderOpt.isEmpty()) {
-            return;
-        }
-        ItemStack result = recipeHolderOpt.get().value().getResult().create();
+    private void craftItem(Level level, RecipeHolder<ForgeFurnaceRecipe> recipeHolder) {
+        ForgeFurnaceRecipeInput input = new ForgeFurnaceRecipeInput(
+                items.get(SLOT_INPUT_1), items.get(SLOT_INPUT_2), items.get(SLOT_INPUT_3));
+        ItemStack result = recipeHolder.value().assemble(input);
 
         items.get(SLOT_INPUT_1).shrink(1);
         items.get(SLOT_INPUT_2).shrink(1);
@@ -179,6 +177,13 @@ public class ForgeFurnaceBlockEntity extends BaseContainerBlockEntity implements
                 .getRecipeFor(ModRecipes.FORGE_FURNACE_TYPE.get(), input, level);
 
         return result;
+    }
+
+    private boolean canInsertResult(RecipeHolder<ForgeFurnaceRecipe> recipeHolder) {
+        ForgeFurnaceRecipeInput input = new ForgeFurnaceRecipeInput(
+                items.get(SLOT_INPUT_1), items.get(SLOT_INPUT_2), items.get(SLOT_INPUT_3));
+        ItemStack result = recipeHolder.value().assemble(input);
+        return canInsertAmountIntoOutputSlot(result.getCount()) && canInsertItemIntoOutputSlot(result);
     }
 
     private boolean canInsertItemIntoOutputSlot(ItemStack result) {

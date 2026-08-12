@@ -176,17 +176,17 @@ public class ModRecipeProvider extends RecipeProvider {
                 .requires(Moditems.CASTIRONINGOT,9)
                 .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
                 .group("Damascus Recipes")
-                .save(output);
+                .save(output , "cast_iron_block");
 
         pressurePlateBuilder(RecipeCategory.REDSTONE,ModBlocks.CAST_IRON_PRESSURE_PLATE.get(), Ingredient.of(Moditems.CASTIRONNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.CASTIRONNUGGET.get()), has(Moditems.CASTIRONNUGGET))
                 .group("Damascus Recipes")
-                .save(output);
+                .save(output , "cast_iron_plate");
 
         buttonBuilder(ModBlocks.CAST_IRON_BUTTON.get(), Ingredient.of(Moditems.CASTIRONNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.CASTIRONNUGGET.get()), has(Moditems.CASTIRONNUGGET))
                 .group("Damascus Recipes")
-                .save(output);
+                .save(output , "cast_iron_nugget");
 
         doorBuilder(ModBlocks.CAST_IRON_DOOR.get(), Ingredient.of(Moditems.CASTIRONINGOT.get()))
                 .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
@@ -195,7 +195,7 @@ public class ModRecipeProvider extends RecipeProvider {
         trapdoorBuilder(ModBlocks.CAST_IRON_TRAPDOOR.get(), Ingredient.of(Moditems.CASTIRONINGOT.get()))
                 .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
                 .group("Damascus Recipes")
-                .save(output);
+                .save(output , "cast_iron_ingot");
 
         shaped(RecipeCategory.COMBAT, Moditems.CAST_IRON_SKILLET.get(),1)
                 .pattern("CCC")
@@ -205,7 +205,29 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('S', Ingredient.of(Items.STICK))
                 .unlockedBy(getHasName(Moditems.CASTIRONINGOT.get()), has(Moditems.CASTIRONINGOT))
                 .group("Damascus Recipes")
-                .save(output);
+                .save(output , "cast_iron_skillet");
+
+        shaped(RecipeCategory.MISC, Moditems.FLAMING_CUBE.get(),1)
+                .pattern("BPB")
+                .pattern("PNP")
+                .pattern("BPB")
+                .define('B', Ingredient.of(Items.BLAZE_ROD))
+                .define('P', Ingredient.of(Items.BLAZE_POWDER))
+                .define('N', Ingredient.of(Moditems.COKECOAL.get()))
+                .unlockedBy(getHasName(Items.BLAZE_ROD), has(Items.BLAZE_ROD))
+                .group("Damascus Recipes")
+                .save(output , "flaming_cube");
+
+        shaped(RecipeCategory.MISC, Moditems.MOLOTOV_COCKTAIL.get(),4)
+                .pattern(" B ")
+                .pattern("BFB")
+                .pattern(" B ")
+                .define('B', Ingredient.of(Items.GLASS_BOTTLE))
+                .define('F', Ingredient.of(Moditems.FLAMING_CUBE.get()))
+                .unlockedBy(getHasName(Items.BLAZE_ROD), has(Items.BLAZE_ROD))
+                .group("Damascus Recipes")
+                .save(output , "molotov_cocktail");
+
 
         //Damascus Smithing
 

@@ -3,15 +3,22 @@ package net.hamzahimself.forgedindamascus.datagen;
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.items.ModArmorMaterials;
+import net.hamzahimself.forgedindamascus.data.ModDataComponents;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
+import net.minecraft.client.data.models.model.ItemModelUtils;
 import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.client.renderer.item.ClientItem;
+import net.minecraft.client.renderer.item.ConditionalItemModel;
+import net.minecraft.client.renderer.item.ItemModel;
+import net.minecraft.client.renderer.item.properties.conditional.HasComponent;
 import net.minecraft.core.Holder;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.level.block.Block;
 
+import java.util.Optional;
 import java.util.Set;
 import java.util.stream.Stream;
 
@@ -40,6 +47,8 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.COKECOAL.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.PIGIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.CASTIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.FLAMING_CUBE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.MOLOTOV_COCKTAIL.get(), ModelTemplates.FLAT_ITEM);
 
         itemModels.generateFlatItem(Moditems.CAST_IRON_SKILLET.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
 
@@ -49,10 +58,28 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.DAMASCUSSTEELNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.STAR_DAMASCUS_STEEL_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        ItemModel.Unbaked unbakedFlamingSword = ItemModelUtils.plainModel(
+                itemModels.createFlatItemModel(Moditems.FLAMING_DAMASCUS_STEEL_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM));
+        ItemModel.Unbaked unbakedFlamingSwordOverheated = ItemModelUtils.plainModel(
+                itemModels.createFlatItemModel(Moditems.FLAMING_DAMASCUS_STEEL_SWORD.get(), "_overheated", ModelTemplates.FLAT_HANDHELD_ITEM));
+        itemModels.itemModelOutput.register(Moditems.FLAMING_DAMASCUS_STEEL_SWORD.get(),
+                new ClientItem(new ConditionalItemModel.Unbaked(Optional.empty(), new HasComponent(ModDataComponents.FLAMING_SWORD_OVERHEAT_TICKS.get(), false),
+                        unbakedFlamingSwordOverheated, unbakedFlamingSword), new ClientItem.Properties(false, false, 1f)));
+
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        ItemModel.Unbaked unbakedFlamingPickaxe = ItemModelUtils.plainModel(
+                itemModels.createFlatItemModel(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM));
+        ItemModel.Unbaked unbakedFlamingPickaxeSmelting = ItemModelUtils.plainModel(
+                itemModels.createFlatItemModel(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE.get(), "_smelting", ModelTemplates.FLAT_HANDHELD_ITEM));
+        itemModels.itemModelOutput.register(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE.get(),
+                new ClientItem(new ConditionalItemModel.Unbaked(Optional.empty(), new HasComponent(ModDataComponents.FLAMING_PICKAXE_SMELTING.get(), false),
+                        unbakedFlamingPickaxeSmelting, unbakedFlamingPickaxe), new ClientItem.Properties(false, false, 1f)));
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_MATTOCK.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateSpear(Moditems.DAMASCUS_STEEL_SPEAR.get());
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
 

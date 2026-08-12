@@ -204,7 +204,7 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_RED)
                     .instrument(NoteBlockInstrument.BASS)
                     .sound(SoundType.NETHER_BRICKS)
-                    .lightLevel(state -> state.getValue(ForgeFurnace.ACTIVE) ? 13 : 0)));
+                    .lightLevel(state -> state.getValue(ForgeFurnace.ACTIVE) ? 13 : 0)),Component.translatable("tooltip.forgedindamascus.forge_furnace"));
 
     //piggy bank
     public static final DeferredBlock<Block> PIGGY_BANK = registerblock("piggy_bank",

@@ -23,12 +23,12 @@ public class ModItemTagsProvider extends ItemTagsProvider
     protected void addTags(HolderLookup.Provider registries) {
 
 
-    tag(ModItemTags.DAMASCUS_STEEL_REPAIRABLE)
-            .add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
+        tag(ModItemTags.DAMASCUS_STEEL_REPAIRABLE)
+                .add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
 
 
 
-    //common tags
+        //common tags
         tag(CommonItemTags.INGOT_DAMASCUS_STEEL).add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
         tag(CommonItemTags.INGOT_CAST_IRON).add(Moditems.getRK(CASTIRONINGOT.get()));
         tag(CommonItemTags.INGOT_PIG_IRON).add(Moditems.getRK(PIGIRONINGOT.get()));
@@ -45,13 +45,21 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(Moditems.getRK(CASTIRONNUGGET.get()))
                 .add(Moditems.getRK(DAMASCUSSTEELNUGGET.get()));
 
+        tag(ItemTags.SWORDS)
+                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_SWORD.get()))
+                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
+                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
 
-        tag(ItemTags.SWORDS).add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()));
-        tag(ItemTags.SWORDS).add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
         tag(ItemTags.HOES).add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()));
-        tag(ItemTags.PICKAXES).add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()));
-        tag(ItemTags.AXES).add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()));
-        tag(ItemTags.SHOVELS).add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()));
+        tag(ItemTags.PICKAXES)
+                .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
+                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()));
+        tag(ItemTags.AXES)
+                .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
+                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
+        tag(ItemTags.SHOVELS)
+                .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
+                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
         tag(ItemTags.SPEARS).add(Moditems.getRK(DAMASCUS_STEEL_SPEAR.get()));
 
         tag(ItemTags.DURABILITY_ENCHANTABLE).add(Moditems.getRK(CASTIRONNUGGET.get()));
@@ -61,19 +69,24 @@ public class ModItemTagsProvider extends ItemTagsProvider
         tag(CommonItemTags.MELEE_WEAPONS)
                 .add(Moditems.getRK(CAST_IRON_SKILLET.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
-                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
+                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()))
+                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_SWORD.get()));
         tag(CommonItemTags.MINING_TOOLS)
                 .add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()));
+                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()))
+                .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
+                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
 
         tag(CommonItemTags.TOOLS)
                 .add(Moditems.getRK(CAST_IRON_SKILLET.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
+                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
+                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
                 .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
 
@@ -87,6 +100,10 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(Moditems.getRK(DAMASCUS_STEEL_CHESTPLATE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_LEGGINGS.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_LEGGINGS.get()));
+
+
+        tag(CommonItemTags.COALS)
+                .add(Moditems.getRK(COKECOAL.get()));
 
 
 

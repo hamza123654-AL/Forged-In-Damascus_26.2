@@ -25,11 +25,14 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.DAMASCUSSTEELNUGGET);
                         output.accept(Moditems.DAMASCUS_STEEL_SWORD);
                         output.accept(Moditems.STAR_DAMASCUS_STEEL_SWORD);
+                        output.accept(Moditems.FLAMING_DAMASCUS_STEEL_SWORD);
                         output.accept(Moditems.DAMASCUS_STEEL_SPEAR);
                         output.accept(Moditems.DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_AXE);
                         output.accept(Moditems.DAMASCUS_STEEL_SHOVEL);
                         output.accept(Moditems.DAMASCUS_STEEL_HOE);
+                        output.accept(Moditems.DAMASCUS_STEEL_MATTOCK);
+                        output.accept(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE);
                         output.accept(Moditems.DAMASCUS_STEEL_HELMET);
                         output.accept(Moditems.DAMASCUS_STEEL_CHESTPLATE);
@@ -59,6 +62,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.CAST_IRON_TRAPDOOR);
                         //coke coal
                         output.accept(Moditems.COKECOAL);
+                        output.accept(Moditems.FLAMING_CUBE);
+                        output.accept(Moditems.MOLOTOV_COCKTAIL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);
                         output.accept(ModBlocks.COKE_BRICKS);
                         output.accept(ModBlocks.COKE_BRICKS_WALL);

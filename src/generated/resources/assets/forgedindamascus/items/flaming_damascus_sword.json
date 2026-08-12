@@ -1,0 +1,16 @@
+{
+  "hand_animation_on_swap": false,
+  "model": {
+    "type": "minecraft:condition",
+    "component": "forgedindamascus:flaming_sword_overheat_ticks",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "forgedindamascus:item/flaming_damascus_sword"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "forgedindamascus:item/flaming_damascus_sword_overheated"
+    },
+    "property": "minecraft:has_component"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "star_sword_use": {
+    "sounds": [
+      "forgedindamascus:star_sword_use"
+    ],
+    "subtitle": "sound.forgedindamascus.star_sword_use"
+  },
+  "flaming_damascus_sword_overheated": {
+    "sounds": [
+      "forgedindamascus:flaming_damascus_sword_overheated"
+    ],
+    "subtitle": "sound.forgedindamascus.flaming_damascus_sword_overheated"
+  }
+}

@@ -5,7 +5,9 @@ import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
 import net.hamzahimself.forgedindamascus.tags.blocks.CommonBlockTags;
 import net.hamzahimself.forgedindamascus.tags.blocks.ModBlocksTags;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -16,6 +18,9 @@ import java.util.concurrent.CompletableFuture;
 public class ModBlocksTagsProvider extends BlockTagsProvider {
     public ModBlocksTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider){
         super(output, lookupProvider, ForgedInDamascus.MOD_ID);
+    }
+    private static ResourceKey<Block> vanilla(Block block) {
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
     }
 
     @Override
@@ -98,9 +103,11 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
         tag(ModBlocksTags.INCORRECT_DAMASCUS_STEEL_TOOL)
                 .addTag(BlockTags.INCORRECT_FOR_NETHERITE_TOOL);
 
-        tag(ModBlocksTags.COKE_KILN_HEAT_SOURCE)
+        tag(ModBlocksTags.WORKSTATION_HEAT_SOURCE)
                 .addTag(BlockTags.CAMPFIRES)
-                .addTag(BlockTags.FIRE);
+                .addTag(BlockTags.FIRE)
+                .add(vanilla(Blocks.LAVA))
+                .add(vanilla(Blocks.MAGMA_BLOCK));
 
         //common tags
         tag(CommonBlockTags.STORAGE_BLOCKS_CAST_IRON).add(ModBlocks.getRK(ModBlocks.CAST_IRON_BLOCK.get()));

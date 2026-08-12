@@ -3,13 +3,18 @@
  "item.forgedindamascus.cast_iron_ingot": "Cast Iron Ingot",
  "item.forgedindamascus.damascus_steel_ingot": "Damascus Steel Ingot",
  "item.forgedindamascus.damascus_steel_nugget": "Damascus Steel Nugget",
+
  "item.forgedindamascus.damascus_sword": "Damascus Sword",
  "item.forgedindamascus.star_infused_damascus_sword": "Star Infused Damascus Sword",
+ "item.forgedindamascus.flaming_damascus_sword": "Flaming Damascus Sword",
+
  "item.forgedindamascus.damascus_steel_pickaxe": "Damascus Steel Pickaxe",
  "item.forgedindamascus.damascus_steel_axe": "Damascus Steel Axe",
  "item.forgedindamascus.damascus_steel_shovel": "Damascus Steel Shovel",
  "item.forgedindamascus.damascus_steel_hoe": "Damascus Steel Hoe",
  "item.forgedindamascus.damascus_steel_spear": "Damascus Steel Spear",
+ "item.forgedindamascus.damascus_steel_mattock": "Damascus Steel Mattock",
+ "item.forgedindamascus.flaming_damascus_steel_pickaxe": "Flaming Damascus Steel Pickaxe",
  "item.forgedindamascus.damascus_steel_upgrade_template": "Damascus Steel Upgrade",
 
  "item.forgedindamascus.damascus_steel_helmet": "Damascus Steel Helmet",
@@ -21,6 +26,8 @@
  "item.forgedindamascus.cast_iron_nugget": "Cast Iron Nugget",
  "item.forgedindamascus.cast_iron_skillet": "Cast Iron Skillet",
  "item.forgedindamascus.coke_coal": "Coal Coke",
+ "item.forgedindamascus.flaming_cube": "Flaming Cube",
+ "item.forgedindamascus.molotov_cocktail": "Molotov Cocktail",
 
 
  "block.forgedindamascus.block_of_damascus_steel": "Block of Damascus Steel",
@@ -66,5 +73,28 @@
  "jei.forgedindamascus.forge_furnace": "Forge Furnace",
  "jei.forgedindamascus.coke_kiln": "Coke Kiln",
  "tooltip.forgedindamascus.coke_kiln": "§7Requires Heat source underneath to function",
- "tooltip.forgedindamascus.piggy_bank": "§7Can store up to 64 of any item"
+ "tooltip.forgedindamascus.piggy_bank": "§7Can store up to 64 of any item",
+ "tooltip.forgedindamascus.stardamascussword": "§fRight Click §7To Shoot Star Arrows",
+ "tooltip.forgedindamascus.molotov": "§7Throw to set the area around it on Fire",
+ "tooltip.forgedindamascus.flaming_sword": "§fRight Click §7to Overheat Increasing Damage and Attack Speed",
+ "tooltip.forgedindamascus.flaming_pickaxe.smelting_active": "§7Smelting: §aActive",
+ "tooltip.forgedindamascus.flaming_pickaxe.smelting_inactive": "§7Smelting: §cInactive",
+ "tooltip.forgedindamascus.forge_furnace": "§7Requires Heat source underneath to function",
+
+ "forgedindamascus.configuration.combat": "Flaming Weapons",
+ "forgedindamascus.configuration.combat.ignite_seconds": "Ignite Seconds",
+ "forgedindamascus.configuration.combat.fire_burst_damage": "Fire Burst Damage",
+
+ "forgedindamascus.configuration.flaming_sword": "Flaming Damascus Sword",
+ "forgedindamascus.configuration.flaming_sword.overheat_duration_ticks": "Overheat Duration (ticks)",
+ "forgedindamascus.configuration.flaming_sword.cooldown_ticks": "Cooldown (ticks)",
+ "forgedindamascus.configuration.flaming_sword.overheat_damage_bonus": "Overheat Damage Bonus",
+ "forgedindamascus.configuration.flaming_sword.overheat_speed_bonus": "Overheat Attack Speed Bonus",
+
+ "forgedindamascus.configuration.flaming_pickaxe": "Flaming Damascus Steel Pickaxe",
+ "forgedindamascus.configuration.flaming_pickaxe.toggle_cooldown_ticks": "Toggle Cooldown (ticks)",
+
+ "forgedindamascus.configuration.star_sword": "Star Infused Damascus Sword",
+ "forgedindamascus.configuration.star_sword.max_shots_before_cooldown": "Max Shots Before Cooldown",
+ "forgedindamascus.configuration.star_sword.cooldown_ticks": "Cooldown (ticks)"
 }

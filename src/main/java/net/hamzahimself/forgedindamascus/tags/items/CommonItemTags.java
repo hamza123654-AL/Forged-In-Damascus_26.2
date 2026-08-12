@@ -19,6 +19,8 @@ public class CommonItemTags {
     public static final TagKey<Item> MINING_TOOLS = createCItemTag("tools/mining_tool");
     public static final TagKey<Item> TOOLS = createCItemTag("tools");
     public static final TagKey<Item> ARMORS = createCItemTag("armors");
+    public static final TagKey<Item> SHIELDS = createCItemTag("shields");
+    public static final TagKey<Item> COALS = createCItemTag("coals");
 
 
 
