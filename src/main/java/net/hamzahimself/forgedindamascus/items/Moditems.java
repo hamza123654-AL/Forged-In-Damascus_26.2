@@ -7,10 +7,8 @@ import net.hamzahimself.forgedindamascus.items.custom.DamascusSteelMattockItem;
 import net.hamzahimself.forgedindamascus.items.custom.MolotovCocktailItem;
 import net.hamzahimself.forgedindamascus.items.custom.StarDamascusSwordItem;
 import net.minecraft.core.component.DataComponents;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
-import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -245,10 +243,5 @@ public class Moditems {
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
-    }
-
-
-    public static ResourceKey<Item> getRK(Item item) {
-        return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }
 }

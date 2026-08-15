@@ -1,7 +1,6 @@
 package net.hamzahimself.forgedindamascus.datagen;
 
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
-import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.hamzahimself.forgedindamascus.tags.items.CommonItemTags;
 import net.hamzahimself.forgedindamascus.tags.items.ModItemTags;
 import net.minecraft.core.HolderLookup;
@@ -24,86 +23,86 @@ public class ModItemTagsProvider extends ItemTagsProvider
 
 
         tag(ModItemTags.DAMASCUS_STEEL_REPAIRABLE)
-                .add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
+                .add(DAMASCUSSTEELINGOT.get());
 
 
 
         //common tags
-        tag(CommonItemTags.INGOT_DAMASCUS_STEEL).add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
-        tag(CommonItemTags.INGOT_CAST_IRON).add(Moditems.getRK(CASTIRONINGOT.get()));
-        tag(CommonItemTags.INGOT_PIG_IRON).add(Moditems.getRK(PIGIRONINGOT.get()));
-        tag(CommonItemTags.NUGGETS_PIG_IRON).add(Moditems.getRK(PIGIRONNUGGET.get()));
-        tag(CommonItemTags.NUGGETS_CAST_IRON).add(Moditems.getRK(CASTIRONNUGGET.get()));
-        tag(CommonItemTags.NUGGETS_DAMASCUS_STEEL).add(Moditems.getRK(DAMASCUSSTEELNUGGET.get()));
+        tag(CommonItemTags.INGOT_DAMASCUS_STEEL).add(DAMASCUSSTEELINGOT.get());
+        tag(CommonItemTags.INGOT_CAST_IRON).add(CASTIRONINGOT.get());
+        tag(CommonItemTags.INGOT_PIG_IRON).add(PIGIRONINGOT.get());
+        tag(CommonItemTags.NUGGETS_PIG_IRON).add(PIGIRONNUGGET.get());
+        tag(CommonItemTags.NUGGETS_CAST_IRON).add(CASTIRONNUGGET.get());
+        tag(CommonItemTags.NUGGETS_DAMASCUS_STEEL).add(DAMASCUSSTEELNUGGET.get());
 
         tag(CommonItemTags.INGOTS)
-                .add(Moditems.getRK(PIGIRONINGOT.get()))
-                .add(Moditems.getRK(CASTIRONINGOT.get()))
-                .add(Moditems.getRK(DAMASCUSSTEELINGOT.get()));
+                .add(PIGIRONINGOT.get())
+                .add(CASTIRONINGOT.get())
+                .add(DAMASCUSSTEELINGOT.get());
         tag(CommonItemTags.NUGGETS)
-                .add(Moditems.getRK(PIGIRONNUGGET.get()))
-                .add(Moditems.getRK(CASTIRONNUGGET.get()))
-                .add(Moditems.getRK(DAMASCUSSTEELNUGGET.get()));
+                .add(PIGIRONNUGGET.get())
+                .add(CASTIRONNUGGET.get())
+                .add(DAMASCUSSTEELNUGGET.get());
 
         tag(ItemTags.SWORDS)
-                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_SWORD.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
-                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
+                .add(FLAMING_DAMASCUS_STEEL_SWORD.get())
+                .add(DAMASCUS_STEEL_SWORD.get())
+                .add(STAR_DAMASCUS_STEEL_SWORD.get());
 
-        tag(ItemTags.HOES).add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()));
+        tag(ItemTags.HOES).add(DAMASCUS_STEEL_HOE.get());
         tag(ItemTags.PICKAXES)
-                .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
-                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()));
+                .add(DAMASCUS_STEEL_PICKAXE.get())
+                .add(FLAMING_DAMASCUS_STEEL_PICKAXE.get());
         tag(ItemTags.AXES)
-                .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
+                .add(DAMASCUS_STEEL_AXE.get())
+                .add(DAMASCUS_STEEL_MATTOCK.get());
         tag(ItemTags.SHOVELS)
-                .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
-        tag(ItemTags.SPEARS).add(Moditems.getRK(DAMASCUS_STEEL_SPEAR.get()));
+                .add(DAMASCUS_STEEL_SHOVEL.get())
+                .add(DAMASCUS_STEEL_MATTOCK.get());
+        tag(ItemTags.SPEARS).add(DAMASCUS_STEEL_SPEAR.get());
 
-        tag(ItemTags.DURABILITY_ENCHANTABLE).add(Moditems.getRK(CASTIRONNUGGET.get()));
-        tag(ItemTags.FIRE_ASPECT_ENCHANTABLE).add(Moditems.getRK(CASTIRONNUGGET.get()));
+        tag(ItemTags.DURABILITY_ENCHANTABLE).add(CASTIRONNUGGET.get());
+        tag(ItemTags.FIRE_ASPECT_ENCHANTABLE).add(CASTIRONNUGGET.get());
 
 
         tag(CommonItemTags.MELEE_WEAPONS)
-                .add(Moditems.getRK(CAST_IRON_SKILLET.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
-                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()))
-                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_SWORD.get()));
+                .add(CAST_IRON_SKILLET.get())
+                .add(DAMASCUS_STEEL_SWORD.get())
+                .add(STAR_DAMASCUS_STEEL_SWORD.get())
+                .add(FLAMING_DAMASCUS_STEEL_SWORD.get());
         tag(CommonItemTags.MINING_TOOLS)
-                .add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
-                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
+                .add(DAMASCUS_STEEL_HOE.get())
+                .add(DAMASCUS_STEEL_SHOVEL.get())
+                .add(DAMASCUS_STEEL_PICKAXE.get())
+                .add(FLAMING_DAMASCUS_STEEL_PICKAXE.get())
+                .add(DAMASCUS_STEEL_AXE.get())
+                .add(DAMASCUS_STEEL_MATTOCK.get());
 
         tag(CommonItemTags.TOOLS)
-                .add(Moditems.getRK(CAST_IRON_SKILLET.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
-                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
-                .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()));
+                .add(CAST_IRON_SKILLET.get())
+                .add(DAMASCUS_STEEL_HOE.get())
+                .add(DAMASCUS_STEEL_SHOVEL.get())
+                .add(DAMASCUS_STEEL_PICKAXE.get())
+                .add(FLAMING_DAMASCUS_STEEL_PICKAXE.get())
+                .add(DAMASCUS_STEEL_AXE.get())
+                .add(DAMASCUS_STEEL_MATTOCK.get())
+                .add(DAMASCUS_STEEL_SWORD.get())
+                .add(STAR_DAMASCUS_STEEL_SWORD.get());
 
-        tag(ItemTags.HEAD_ARMOR).add(Moditems.getRK(DAMASCUS_STEEL_HELMET.get()));
-        tag(ItemTags.CHEST_ARMOR).add(Moditems.getRK(DAMASCUS_STEEL_CHESTPLATE.get()));
-        tag(ItemTags.LEG_ARMOR).add(Moditems.getRK(DAMASCUS_STEEL_LEGGINGS.get()));
-        tag(ItemTags.FOOT_ARMOR).add(Moditems.getRK(DAMASCUS_STEEL_BOOTS.get()));
+        tag(ItemTags.HEAD_ARMOR).add(DAMASCUS_STEEL_HELMET.get());
+        tag(ItemTags.CHEST_ARMOR).add(DAMASCUS_STEEL_CHESTPLATE.get());
+        tag(ItemTags.LEG_ARMOR).add(DAMASCUS_STEEL_LEGGINGS.get());
+        tag(ItemTags.FOOT_ARMOR).add(DAMASCUS_STEEL_BOOTS.get());
 
         tag(CommonItemTags.ARMORS)
-                .add(Moditems.getRK(DAMASCUS_STEEL_HELMET.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_CHESTPLATE.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_LEGGINGS.get()))
-                .add(Moditems.getRK(DAMASCUS_STEEL_LEGGINGS.get()));
+                .add(DAMASCUS_STEEL_HELMET.get())
+                .add(DAMASCUS_STEEL_CHESTPLATE.get())
+                .add(DAMASCUS_STEEL_LEGGINGS.get())
+                .add(DAMASCUS_STEEL_LEGGINGS.get());
 
 
         tag(CommonItemTags.COALS)
-                .add(Moditems.getRK(COKECOAL.get()));
+                .add(COKECOAL.get());
 
 
 
