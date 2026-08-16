@@ -7,5 +7,7 @@
     "id": "forgedindamascus:damascus_steel_mattock",
     "count": 1
   },
-  "cooking_time": 200
+  "cooking_time": 200,
+  "copy_components_from_input": 2
+
 }
