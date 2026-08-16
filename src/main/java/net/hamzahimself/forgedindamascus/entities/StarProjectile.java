@@ -11,6 +11,8 @@ import javax.annotation.Nullable;
 
 public class StarProjectile extends AbstractArrow {
 
+    private static final int MAX_LIFE_TICKS = 600; // 30 seconds
+
     public StarProjectile(EntityType<? extends StarProjectile> type, Level level) {
         super(type, level);
         this.setNoGravity(true);
@@ -19,6 +21,15 @@ public class StarProjectile extends AbstractArrow {
     public StarProjectile(Level level, LivingEntity owner, @Nullable ItemStack firedFromWeapon) {
         super(ModEntityTypes.STAR_PROJECTILE.get(), owner, level, ItemStack.EMPTY, firedFromWeapon);
         this.setNoGravity(true);
+    }
+
+    @Override
+    public void tick() {
+        if (!this.level().isClientSide() && this.tickCount >= MAX_LIFE_TICKS) {
+            this.discard();
+            return;
+        }
+        super.tick();
     }
 
     @Override
