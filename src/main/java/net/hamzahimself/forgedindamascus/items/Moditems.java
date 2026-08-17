@@ -39,7 +39,6 @@ public class Moditems {
     public static final DeferredItem<Item> CASTIRONNUGGET = ITEMS.registerSimpleItem("cast_iron_nugget");
     public static final DeferredItem<Item> DAMASCUSSTEELNUGGET = ITEMS.registerSimpleItem("damascus_steel_nugget");
     public static final DeferredItem<Item> COKECOAL = ITEMS.registerSimpleItem("coke_coal");
-    public static final DeferredItem<Item> FLAMING_CUBE = ITEMS.registerSimpleItem("flaming_cube");
 
 
     //Weapons/Tools
@@ -51,29 +50,21 @@ public class Moditems {
             = ITEMS.registerItem("star_infused_damascus_sword", properties ->
             new StarDamascusSwordItem(properties.sword(ModToolTiers.STAR_DAMASCUS_STEEL, 7f, -2.2f).fireResistant().rarity(Rarity.EPIC)));
 
-    public static final DeferredItem<Item> FLAMING_DAMASCUS_STEEL_SWORD
-            = ITEMS.registerItem("flaming_damascus_sword", properties ->
-            new FlamingDamascusSwordItem(properties.sword(ModToolTiers.FLAMING_DAMASCUS_STEEL, 7f, -2.2f).fireResistant().rarity(Rarity.EPIC)));
-
     public static final DeferredItem<Item> DAMASCUS_STEEL_PICKAXE
             = ITEMS.registerItem("damascus_steel_pickaxe", properties ->
             new Item(properties.pickaxe(ModToolTiers.DAMASCUS_STEEL, -2.0f, -2.8f).fireResistant().rarity(Rarity.RARE)));
 
-    public static final DeferredItem<Item> FLAMING_DAMASCUS_STEEL_PICKAXE
-            = ITEMS.registerItem("flaming_damascus_steel_pickaxe", properties ->
-            new FlamingDamascusSteelPickaxeItem(ModToolTiers.FLAMING_DAMASCUS_STEEL, -2.0f, -2.8f, properties.fireResistant().rarity(Rarity.EPIC)));
-
     public static final DeferredItem<Item> DAMASCUS_STEEL_SHOVEL
             = ITEMS.registerItem("damascus_steel_shovel", properties ->
-            new ShovelItem(ModToolTiers.DAMASCUS_STEEL, -0.5f, -3.0f,properties.fireResistant().rarity(Rarity.RARE)));
+            new ShovelItem(ModToolTiers.DAMASCUS_STEEL, -0.5f, -3.0f, properties.fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_AXE
             = ITEMS.registerItem("damascus_steel_axe", properties ->
-            new AxeItem(ModToolTiers.DAMASCUS_STEEL, 5.0f, -3.0f,properties.fireResistant().rarity(Rarity.RARE)));
+            new AxeItem(ModToolTiers.DAMASCUS_STEEL, 5.0f, -3.0f, properties.fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_HOE
             = ITEMS.registerItem("damascus_steel_hoe", properties ->
-            new HoeItem(ModToolTiers.DAMASCUS_STEEL, -6.0f, 0.0f,properties.fireResistant().rarity(Rarity.RARE)));
+            new HoeItem(ModToolTiers.DAMASCUS_STEEL, -6.0f, 0.0f, properties.fireResistant().rarity(Rarity.RARE)));
 
     public static final DeferredItem<Item> DAMASCUS_STEEL_MATTOCK
             = ITEMS.registerItem("damascus_steel_mattock", properties ->
@@ -85,10 +76,29 @@ public class Moditems {
                     2.5F, 9.0F, 5.7F, 5.3F,
                     9.0F, 4.9F).fireResistant().rarity(Rarity.RARE)));
 
+    //flaming items
     public static final DeferredItem<Item> MOLOTOV_COCKTAIL
             = ITEMS.registerItem("molotov_cocktail", properties ->
             new MolotovCocktailItem(properties.stacksTo(16)));
 
+    public static final DeferredItem<Item> FLAMING_DAMASCUS_STEEL_PICKAXE
+            = ITEMS.registerItem("flaming_damascus_steel_pickaxe", properties ->
+            new FlamingDamascusSteelPickaxeItem(ModToolTiers.FLAMING_DAMASCUS_STEEL, -2.0f, -2.8f, properties.fireResistant().rarity(Rarity.EPIC)));
+
+    public static final DeferredItem<Item> FLAMING_DAMASCUS_STEEL_SWORD
+            = ITEMS.registerItem("flaming_damascus_sword", properties ->
+            new FlamingDamascusSwordItem(properties.sword(ModToolTiers.FLAMING_DAMASCUS_STEEL, 7f, -2.2f).fireResistant().rarity(Rarity.EPIC)));
+
+    public static final DeferredItem<Item> FLAMING_CUBE = ITEMS.registerSimpleItem("flaming_cube");
+
+    //high-explosive items
+    public static final DeferredItem<Item> HIGH_EXPLOSIVE_CUBE = ITEMS.registerSimpleItem("high_explosive_cube");
+    //Aquatic items
+    public static final DeferredItem<Item> AQUATIC_CUBE = ITEMS.registerSimpleItem("aquatic_cube");
+    //Earth items
+    public static final DeferredItem<Item> EARTH_CUBE = ITEMS.registerSimpleItem("earth_cube");
+    //Ender items
+    public static final DeferredItem<Item> ENDER_CUBE = ITEMS.registerSimpleItem("ender_cube");
 
     //armors
     public static final DeferredItem<Item> DAMASCUS_STEEL_HELMET
@@ -169,7 +179,6 @@ public class Moditems {
             ));
 
 
-
     //Smithing Template
     public static final DeferredItem<Item> DAMASCUS_STEEL_UPGRADE_TEMPLATE =
             ITEMS.registerItem(
@@ -242,11 +251,9 @@ public class Moditems {
             );
 
 
-
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }
-
 
     public static ResourceKey<Item> getRK(Item item) {
         return BuiltInRegistries.ITEM.getResourceKey(item).get();

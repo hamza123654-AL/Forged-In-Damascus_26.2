@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "Damascus Recipes",
+  "key": {
+    "C": "minecraft:end_crystal",
+    "G": "minecraft:gunpowder",
+    "T": "minecraft:tnt"
+  },
+  "pattern": [
+    "TGT",
+    "GCG",
+    "TGT"
+  ],
+  "result": {
+    "id": "forgedindamascus:high_explosive_cube"
+  }
+}

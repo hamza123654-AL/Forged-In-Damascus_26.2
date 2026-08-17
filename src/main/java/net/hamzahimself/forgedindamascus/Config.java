@@ -29,6 +29,7 @@ public class Config {
     public static final String CATEGORY_STAR_SWORD = "star_sword";
     public static ModConfigSpec.IntValue STAR_SWORD_MAX_SHOTS_BEFORE_COOLDOWN;
     public static ModConfigSpec.IntValue STAR_SWORD_COOLDOWN_TICKS;
+    public static ModConfigSpec.DoubleValue STAR_SWORD_ARROW_DAMAGE;
 
     public static void register(ModContainer container) {
         combatConfig();
@@ -39,9 +40,6 @@ public class Config {
         container.registerConfig(ModConfig.Type.SERVER, SERVER_CONFIG);
     }
 
-    // Builds "forgedindamascus.configuration.<category>[.<key>]" so every
-    // config screen label/section has a matching lang json entry, instead of
-    // falling back to the raw dotted path.
     private static String translation(String category, String key) {
         return key == null ? TRANSLATION_PREFIX + category : TRANSLATION_PREFIX + category + "." + key;
     }
@@ -98,6 +96,9 @@ public class Config {
         STAR_SWORD_COOLDOWN_TICKS = SERVER_BUILDER.translation(translation(CATEGORY_STAR_SWORD, "cooldown_ticks"))
                 .comment("How long the Star Sword is on cooldown after reaching max shots, in ticks (20 ticks = 1 second)")
                 .defineInRange("cooldown_ticks", 200, 0, Integer.MAX_VALUE);
+        STAR_SWORD_ARROW_DAMAGE = SERVER_BUILDER.translation(translation(CATEGORY_STAR_SWORD, "arrow_damage"))
+                .comment("Base damage dealt by the Star Projectile fired from the Star Sword")
+                .defineInRange("arrow_damage", 8.0, 0.0, 1000.0);
         SERVER_BUILDER.pop();
     }
 

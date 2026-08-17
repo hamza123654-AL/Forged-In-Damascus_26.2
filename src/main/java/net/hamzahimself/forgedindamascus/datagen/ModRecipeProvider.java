@@ -12,6 +12,7 @@ import net.minecraft.data.recipes.SmithingTransformRecipeBuilder;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -228,6 +229,54 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output , "molotov_cocktail");
 
+        shaped(RecipeCategory.MISC, Moditems.HIGH_EXPLOSIVE_CUBE.get(),1)
+                .pattern("TGT")
+                .pattern("GCG")
+                .pattern("TGT")
+                .define('T', Ingredient.of(Blocks.TNT))
+                .define('G', Ingredient.of(Items.GUNPOWDER))
+                .define('C', Ingredient.of(Items.END_CRYSTAL))
+                .unlockedBy(getHasName(Items.GUNPOWDER), has(Items.GUNPOWDER))
+                .group("Damascus Recipes")
+                .save(output , "high_explosive_cube");
+
+        shaped(RecipeCategory.MISC, Moditems.AQUATIC_CUBE.get(),1)
+                .pattern("FKF")
+                .pattern("KNK")
+                .pattern("FKF")
+                .define('F', Tags.Items.FOODS_RAW_FISH)
+                .define('K', Ingredient.of(Items.KELP))
+                .define('N', Ingredient.of(Items.NAUTILUS_SHELL))
+                .unlockedBy(getHasName(Items.NAUTILUS_SHELL), has(Items.NAUTILUS_SHELL))
+                .group("Damascus Recipes")
+                .save(output , "aquatic_cube");
+
+        shaped(RecipeCategory.MISC, Moditems.EARTH_CUBE.get(),1)
+                .pattern("TGT")
+                .pattern("IAR")
+                .pattern("SDS")
+                .define('S', Ingredient.of(Blocks.STONE))
+                .define('T', Ingredient.of(Blocks.DIRT))
+                .define('A', Ingredient.of(Items.EMERALD))
+                .define('D', Ingredient.of(Items.DIAMOND))
+                .define('G', Ingredient.of(Items.GOLD_INGOT))
+                .define('I', Ingredient.of(Items.IRON_INGOT))
+                .define('R', Ingredient.of(Items.REDSTONE))
+                .unlockedBy(getHasName(Items.EMERALD), has(Items.EMERALD))
+                .group("Damascus Recipes")
+                .save(output , "earth_cube");
+
+        shaped(RecipeCategory.MISC, Moditems.ENDER_CUBE.get(),1)
+                .pattern("SPS")
+                .pattern("PEP")
+                .pattern("SPS")
+                .define('S', Ingredient.of(Blocks.END_STONE))
+                .define('P', Ingredient.of(Blocks.PURPUR_BLOCK))
+                .define('E', Ingredient.of(Items.ENDER_PEARL))
+                .unlockedBy(getHasName(Blocks.END_STONE), has(Blocks.END_STONE))
+                .group("Damascus Recipes")
+                .save(output , "ender_cube");
+
 
         //Damascus Smithing
 
@@ -388,7 +437,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("BTB")
                 .define('B', Ingredient.of(Items.BLAZE_ROD))
                 .define('N', Ingredient.of(Blocks.NETHER_BRICKS))
-                .define('R', Ingredient.of(Items.NETHERITE_INGOT))
+                .define('R', Ingredient.of(Blocks.NETHERITE_BLOCK))
                 .define('T', Ingredient.of(Blocks.TINTED_GLASS))
                 .unlockedBy(getHasName(Items.NETHERITE_INGOT), has(Items.NETHERITE_INGOT))
                 .group("Damascus Recipes")

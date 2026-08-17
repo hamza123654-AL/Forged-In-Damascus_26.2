@@ -62,14 +62,19 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.CAST_IRON_TRAPDOOR);
                         //coke coal
                         output.accept(Moditems.COKECOAL);
-                        output.accept(Moditems.FLAMING_CUBE);
-                        output.accept(Moditems.MOLOTOV_COCKTAIL);
                         output.accept(ModBlocks.COKE_COAL_BLOCK);
                         output.accept(ModBlocks.COKE_BRICKS);
                         output.accept(ModBlocks.COKE_BRICKS_WALL);
                         output.accept(ModBlocks.COKE_BRICKS_STAIRS);
                         output.accept(ModBlocks.COKE_BRICKS_SLAB);
                         output.accept(ModBlocks.ENGRAVED_LANTERN);
+                        //Cubes
+                        output.accept(Moditems.FLAMING_CUBE);
+                        output.accept(Moditems.MOLOTOV_COCKTAIL);
+                        output.accept(Moditems.HIGH_EXPLOSIVE_CUBE);
+                        output.accept(Moditems.AQUATIC_CUBE);
+                        output.accept(Moditems.EARTH_CUBE);
+                        output.accept(Moditems.ENDER_CUBE);
                         //functional
                         output.accept(ModBlocks.FORGE_FURNACE);
                         output.accept(ModBlocks.PIGGY_BANK);

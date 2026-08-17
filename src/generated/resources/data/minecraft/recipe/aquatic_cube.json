@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "Damascus Recipes",
+  "key": {
+    "F": "#c:foods/raw_fish",
+    "K": "minecraft:kelp",
+    "N": "minecraft:nautilus_shell"
+  },
+  "pattern": [
+    "FKF",
+    "KNK",
+    "FKF"
+  ],
+  "result": {
+    "id": "forgedindamascus:aquatic_cube"
+  }
+}

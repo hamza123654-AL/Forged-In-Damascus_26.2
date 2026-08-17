@@ -48,6 +48,7 @@ public class StarDamascusSwordItem extends ModSwordItem {
 
         StarProjectile projectile = new StarProjectile(level, player, itemstack);
         projectile.setPos(player.getX(), player.getEyeY() - 0.1, player.getZ());
+        projectile.setBaseDamage(Config.STAR_SWORD_ARROW_DAMAGE.get());
         projectile.shootFromRotation(player, player.getXRot(), player.getYRot(), 0.0F, 3.0F, 0.0F);
         level.addFreshEntity(projectile);
 

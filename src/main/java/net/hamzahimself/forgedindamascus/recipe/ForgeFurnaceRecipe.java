@@ -64,18 +64,20 @@ public class ForgeFurnaceRecipe implements Recipe<ForgeFurnaceRecipeInput> {
         ItemStack[] items = {input.item1(), input.item2(), input.item3()};
         Ingredient[] ingredients = {input1, input2, input3};
         boolean[] used = new boolean[3];
-        return matchesUnordered(items, ingredients, used, 0);
+        return matchesUnordered(items, ingredients, used, 0, null);
     }
 
-
-    private boolean matchesUnordered(ItemStack[] items, Ingredient[] ingredients, boolean[] used, int ingredientIndex) {
+    private boolean matchesUnordered(ItemStack[] items, Ingredient[] ingredients, boolean[] used, int ingredientIndex, int[] assignmentOut) {
         if (ingredientIndex == ingredients.length) {
             return true;
         }
         for (int i = 0; i < items.length; i++) {
             if (!used[i] && ingredients[ingredientIndex].test(items[i])) {
                 used[i] = true;
-                if (matchesUnordered(items, ingredients, used, ingredientIndex + 1)) {
+                if (assignmentOut != null) {
+                    assignmentOut[ingredientIndex] = i;
+                }
+                if (matchesUnordered(items, ingredients, used, ingredientIndex + 1, assignmentOut)) {
                     return true;
                 }
                 used[i] = false;
@@ -89,9 +91,20 @@ public class ForgeFurnaceRecipe implements Recipe<ForgeFurnaceRecipeInput> {
         ItemStack output = result.create();
 
         if (copyComponentsFromInput >= 1 && copyComponentsFromInput <= 3) {
-            ItemStack source = input.getItem(copyComponentsFromInput - 1);
-            output.applyComponents(source.getComponentsPatch());
-            output.set(DataComponents.DAMAGE, 0);
+            ItemStack[] items = {input.item1(), input.item2(), input.item3()};
+            Ingredient[] ingredients = {input1, input2, input3};
+            boolean[] used = new boolean[3];
+            int[] assignment = new int[3];
+
+            // Recompute the same assignment matches() found, so we know which PHYSICAL
+            // slot actually holds the item logically tied to copyComponentsFromInput -
+            // not just whichever slot happens to share that number.
+            if (matchesUnordered(items, ingredients, used, 0, assignment)) {
+                int sourceSlot = assignment[copyComponentsFromInput - 1];
+                ItemStack source = items[sourceSlot];
+                output.applyComponents(source.getComponentsPatch());
+                output.set(DataComponents.DAMAGE, 0);
+            }
         }
 
         return output;

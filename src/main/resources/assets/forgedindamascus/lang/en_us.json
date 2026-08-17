@@ -28,6 +28,10 @@
  "item.forgedindamascus.coke_coal": "Coal Coke",
  "item.forgedindamascus.flaming_cube": "Flaming Cube",
  "item.forgedindamascus.molotov_cocktail": "Molotov Cocktail",
+ "item.forgedindamascus.high_explosive_cube": "High Exploive Cube",
+ "item.forgedindamascus.aquatic_cube": "Aquatic Cube",
+ "item.forgedindamascus.earth_cube": "Earth Cube",
+ "item.forgedindamascus.ender_cube": "Ender Cube",
 
 
  "block.forgedindamascus.block_of_damascus_steel": "Block of Damascus Steel",
@@ -96,5 +100,6 @@
 
  "forgedindamascus.configuration.star_sword": "Star Infused Damascus Sword",
  "forgedindamascus.configuration.star_sword.max_shots_before_cooldown": "Max Shots Before Cooldown",
+ "forgedindamascus.configuration.star_sword.arrow_damage": "Star Sword Arrow Damage",
  "forgedindamascus.configuration.star_sword.cooldown_ticks": "Cooldown (ticks)"
 }
