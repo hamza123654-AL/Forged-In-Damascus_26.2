@@ -49,6 +49,10 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.CASTIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.FLAMING_CUBE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.MOLOTOV_COCKTAIL.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.HIGH_EXPLOSIVE_CUBE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.AQUATIC_CUBE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.EARTH_CUBE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.ENDER_CUBE.get(), ModelTemplates.FLAT_ITEM);
 
         itemModels.generateFlatItem(Moditems.CAST_IRON_SKILLET.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
 

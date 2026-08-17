@@ -5,7 +5,7 @@
   "key": {
     "B": "minecraft:blaze_rod",
     "N": "minecraft:nether_bricks",
-    "R": "minecraft:netherite_ingot",
+    "R": "minecraft:netherite_block",
     "T": "minecraft:tinted_glass"
   },
   "pattern": [
