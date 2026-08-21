@@ -33,6 +33,13 @@ public class ModDataComponents {
                     .networkSynchronized(ByteBufCodecs.BOOL)
                     .build());
 
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> DESTRUCTIVE_PICKAXE_MODE =
+            COMPONENTS.register("destructive_pickaxe_mode", () -> DataComponentType.<Integer>builder()
+                    .persistent(Codec.INT)
+                    .networkSynchronized(ByteBufCodecs.VAR_INT)
+                    .build());
+
+
     public static void register(IEventBus eventBus) {
         COMPONENTS.register(eventBus);
     }

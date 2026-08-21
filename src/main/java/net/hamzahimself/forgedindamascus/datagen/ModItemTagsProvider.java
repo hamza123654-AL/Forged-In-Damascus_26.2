@@ -53,14 +53,18 @@ public class ModItemTagsProvider extends ItemTagsProvider
         tag(ItemTags.HOES).add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()));
         tag(ItemTags.PICKAXES)
                 .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
-                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()));
+                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()))
+                .add(Moditems.getRK(DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE.get()));
         tag(ItemTags.AXES)
                 .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
         tag(ItemTags.SHOVELS)
                 .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
-        tag(ItemTags.SPEARS).add(Moditems.getRK(DAMASCUS_STEEL_SPEAR.get()));
+        tag(ItemTags.SPEARS)
+                .add(Moditems.getRK(DAMASCUS_STEEL_SPEAR.get()))
+                .add(Moditems.getRK(EXPLOSIVE_DAMASCUS_STEEL_SPEAR.get()))
+                .add(Moditems.getRK(AQUATIC_DAMASCUS_STEEL_SPEAR.get()));
 
         tag(ItemTags.DURABILITY_ENCHANTABLE).add(Moditems.getRK(CASTIRONNUGGET.get()));
         tag(ItemTags.FIRE_ASPECT_ENCHANTABLE).add(Moditems.getRK(CASTIRONNUGGET.get()));
@@ -70,12 +74,16 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(Moditems.getRK(CAST_IRON_SKILLET.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))
                 .add(Moditems.getRK(STAR_DAMASCUS_STEEL_SWORD.get()))
-                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_SWORD.get()));
+                .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_SWORD.get()))
+                .add(Moditems.getRK(DAMASCUS_STEEL_SPEAR.get()))
+                .add(Moditems.getRK(EXPLOSIVE_DAMASCUS_STEEL_SPEAR.get()))
+                .add(Moditems.getRK(AQUATIC_DAMASCUS_STEEL_SPEAR.get()));
         tag(CommonItemTags.MINING_TOOLS)
                 .add(Moditems.getRK(DAMASCUS_STEEL_HOE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
                 .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()))
+                .add(Moditems.getRK(DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()));
 
@@ -85,6 +93,7 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(Moditems.getRK(DAMASCUS_STEEL_SHOVEL.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_PICKAXE.get()))
                 .add(Moditems.getRK(FLAMING_DAMASCUS_STEEL_PICKAXE.get()))
+                .add(Moditems.getRK(DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_AXE.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_MATTOCK.get()))
                 .add(Moditems.getRK(DAMASCUS_STEEL_SWORD.get()))

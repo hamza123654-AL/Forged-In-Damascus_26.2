@@ -1,5 +1,6 @@
 package net.hamzahimself.forgedindamascus.entities;
 
+import net.hamzahimself.forgedindamascus.Config;
 import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -13,6 +14,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.BaseFireBlock;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.HitResult;
 
 
@@ -49,8 +51,18 @@ public class MolotovCocktailEntity extends ThrowableItemProjectile {
                 SoundEvents.BLAZE_SHOOT, SoundSource.PLAYERS, 0.8F, 1.0F);
 
         igniteArea(serverLevel, center);
+        igniteNearbyEntities(serverLevel, center);
 
         this.discard();
+    }
+
+    private void igniteNearbyEntities(ServerLevel level, BlockPos center) {
+        AABB igniteBox = new AABB(center).inflate(RADIUS, 2.0, RADIUS);
+        for (LivingEntity target : level.getEntitiesOfClass(LivingEntity.class, igniteBox)) {
+            if (!target.fireImmune()) {
+                target.igniteForSeconds((float) Config.IGNITE_SECONDS.get());
+            }
+        }
     }
 
     private void igniteArea(ServerLevel level, BlockPos center) {

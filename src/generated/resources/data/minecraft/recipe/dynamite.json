@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "Damascus Recipes",
+  "key": {
+    "H": "forgedindamascus:high_explosive_cube",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    " P ",
+    "PHP",
+    " P "
+  ],
+  "result": {
+    "count": 4,
+    "id": "forgedindamascus:dynamite"
+  }
+}

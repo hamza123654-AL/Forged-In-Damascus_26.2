@@ -49,7 +49,10 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.CASTIRONNUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.FLAMING_CUBE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.MOLOTOV_COCKTAIL.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.DYNAMITE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.HIGH_EXPLOSIVE_CUBE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.SPONGE_BALL.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(Moditems.WET_SPONGE_BALL.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.AQUATIC_CUBE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.EARTH_CUBE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(Moditems.ENDER_CUBE.get(), ModelTemplates.FLAT_ITEM);
@@ -74,6 +77,8 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
 
+        itemModels.generateSpear(Moditems.EXPLOSIVE_DAMASCUS_STEEL_SPEAR.get());
+
         ItemModel.Unbaked unbakedFlamingPickaxe = ItemModelUtils.plainModel(
                 itemModels.createFlatItemModel(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM));
         ItemModel.Unbaked unbakedFlamingPickaxeSmelting = ItemModelUtils.plainModel(
@@ -81,10 +86,12 @@ public class ModModelProvider extends ModelProvider {
         itemModels.itemModelOutput.register(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE.get(),
                 new ClientItem(new ConditionalItemModel.Unbaked(Optional.empty(), new HasComponent(ModDataComponents.FLAMING_PICKAXE_SMELTING.get(), false),
                         unbakedFlamingPickaxeSmelting, unbakedFlamingPickaxe), new ClientItem.Properties(false, false, 1f)));
+        itemModels.generateFlatItem(Moditems.DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_MATTOCK.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateSpear(Moditems.DAMASCUS_STEEL_SPEAR.get());
+        itemModels.generateSpear(Moditems.AQUATIC_DAMASCUS_STEEL_SPEAR.get());
         itemModels.generateFlatItem(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
 
 

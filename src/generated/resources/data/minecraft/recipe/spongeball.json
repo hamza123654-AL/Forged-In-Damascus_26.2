@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    "forgedindamascus:aquatic_cube",
+    "minecraft:sponge"
+  ],
+  "result": {
+    "id": "forgedindamascus:sponge_ball"
+  }
+}

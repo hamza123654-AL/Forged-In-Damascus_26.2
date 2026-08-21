@@ -25,5 +25,9 @@ public class ModClientSetup {
         event.registerEntityRenderer(ModEntityTypes.STAR_PROJECTILE.get(), StarProjectileRenderer::new);
 
         event.registerEntityRenderer(ModEntityTypes.MOLOTOV_COCKTAIL.get(), ThrownItemRenderer::new);
+
+        event.registerEntityRenderer(ModEntityTypes.DYNAMITE.get(), ThrownItemRenderer::new);
+
+        event.registerEntityRenderer(ModEntityTypes.SPONGE_BALL.get(), ThrownItemRenderer::new);
     }
 }
