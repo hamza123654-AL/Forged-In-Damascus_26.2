@@ -32,7 +32,10 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.DAMASCUS_STEEL_SHOVEL);
                         output.accept(Moditems.DAMASCUS_STEEL_HOE);
                         output.accept(Moditems.DAMASCUS_STEEL_MATTOCK);
+                        output.accept(Moditems.EXPLOSIVE_DAMASCUS_STEEL_SPEAR);
+                        output.accept(Moditems.AQUATIC_DAMASCUS_STEEL_SPEAR);
                         output.accept(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE);
+                        output.accept(Moditems.DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE);
                         output.accept(Moditems.DAMASCUS_STEEL_HELMET);
                         output.accept(Moditems.DAMASCUS_STEEL_CHESTPLATE);
@@ -72,7 +75,10 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.FLAMING_CUBE);
                         output.accept(Moditems.MOLOTOV_COCKTAIL);
                         output.accept(Moditems.HIGH_EXPLOSIVE_CUBE);
+                        output.accept(Moditems.DYNAMITE);
                         output.accept(Moditems.AQUATIC_CUBE);
+                        output.accept(Moditems.SPONGE_BALL);
+                        output.accept(Moditems.WET_SPONGE_BALL);
                         output.accept(Moditems.EARTH_CUBE);
                         output.accept(Moditems.ENDER_CUBE);
                         //functional

@@ -52,6 +52,7 @@ public class ModItemTagsProvider extends ItemTagsProvider
         tag(ItemTags.HOES).add(DAMASCUS_STEEL_HOE.get());
         tag(ItemTags.PICKAXES)
                 .add(DAMASCUS_STEEL_PICKAXE.get())
+                .add(DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE.get())
                 .add(FLAMING_DAMASCUS_STEEL_PICKAXE.get());
         tag(ItemTags.AXES)
                 .add(DAMASCUS_STEEL_AXE.get())
@@ -59,7 +60,10 @@ public class ModItemTagsProvider extends ItemTagsProvider
         tag(ItemTags.SHOVELS)
                 .add(DAMASCUS_STEEL_SHOVEL.get())
                 .add(DAMASCUS_STEEL_MATTOCK.get());
-        tag(ItemTags.SPEARS).add(DAMASCUS_STEEL_SPEAR.get());
+        tag(ItemTags.SPEARS)
+                .add(AQUATIC_DAMASCUS_STEEL_SPEAR.get())
+                .add(EXPLOSIVE_DAMASCUS_STEEL_SPEAR.get())
+                .add(DAMASCUS_STEEL_SPEAR.get());
 
         tag(ItemTags.DURABILITY_ENCHANTABLE).add(CASTIRONNUGGET.get());
         tag(ItemTags.FIRE_ASPECT_ENCHANTABLE).add(CASTIRONNUGGET.get());
@@ -69,12 +73,15 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(CAST_IRON_SKILLET.get())
                 .add(DAMASCUS_STEEL_SWORD.get())
                 .add(STAR_DAMASCUS_STEEL_SWORD.get())
+                .add(AQUATIC_DAMASCUS_STEEL_SPEAR.get())
+                .add(EXPLOSIVE_DAMASCUS_STEEL_SPEAR.get())
                 .add(FLAMING_DAMASCUS_STEEL_SWORD.get());
         tag(CommonItemTags.MINING_TOOLS)
                 .add(DAMASCUS_STEEL_HOE.get())
                 .add(DAMASCUS_STEEL_SHOVEL.get())
                 .add(DAMASCUS_STEEL_PICKAXE.get())
                 .add(FLAMING_DAMASCUS_STEEL_PICKAXE.get())
+                .add(DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE.get())
                 .add(DAMASCUS_STEEL_AXE.get())
                 .add(DAMASCUS_STEEL_MATTOCK.get());
 
@@ -86,6 +93,7 @@ public class ModItemTagsProvider extends ItemTagsProvider
                 .add(FLAMING_DAMASCUS_STEEL_PICKAXE.get())
                 .add(DAMASCUS_STEEL_AXE.get())
                 .add(DAMASCUS_STEEL_MATTOCK.get())
+                .add(DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE.get())
                 .add(DAMASCUS_STEEL_SWORD.get())
                 .add(STAR_DAMASCUS_STEEL_SWORD.get());
 

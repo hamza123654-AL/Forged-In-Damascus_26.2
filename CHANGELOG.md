@@ -34,3 +34,25 @@
 - can be switched between normal and smelting modes
 - autos melts dropped items when activated
 * added config
+
+# V1.3:
+## New Items:
+### New Cubes:
+* High Explosive Cube
+* Aquatic Cube
+* Earth Cube
+* Ender Cube
+### New Weapons:
+* High Explosive Damascus Steel Spear:
+  Charge Attack Creates an Explosion on Impact That Differs Based On the Damage Dealt
+* Aquatic Damascus Steel Spear:
+  Charge Attack Accelerate the Player Underwater and Deals extra Damage Underwater while also Filling the player's Oxygen Bar
+### New Tool:
+* Destructive Pickaxe:
+  An AOT Tool that can Break in a 3x3, 5x5, 7x7 and 9x9, can also break Shovel Mineable Blocks (Dirt, Gravel, etc.)
+### New Fun/Useful Items:
+* Dynamite:
+  A Throwable Explosive
+* Sponge Ball:
+  A Throwable Sponge
+### A Lot of Fixes...

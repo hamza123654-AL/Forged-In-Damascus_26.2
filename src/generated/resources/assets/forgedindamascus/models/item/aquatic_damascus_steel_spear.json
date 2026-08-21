@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "forgedindamascus:item/aquatic_damascus_steel_spear"
+  }
+}

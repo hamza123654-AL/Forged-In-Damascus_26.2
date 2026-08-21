@@ -5,11 +5,9 @@ import net.hamzahimself.forgedindamascus.items.Moditems;
 import net.hamzahimself.forgedindamascus.tags.items.ModItemTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
-import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraft.data.recipes.SmithingTransformRecipeBuilder;
+import net.minecraft.data.recipes.*;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
@@ -139,7 +137,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output);
 
-      buttonBuilder(ModBlocks.PIG_IRON_BUTTON.get(), Ingredient.of(Moditems.PIGIRONNUGGET.get()))
+        buttonBuilder(ModBlocks.PIG_IRON_BUTTON.get(), Ingredient.of(Moditems.PIGIRONNUGGET.get()))
                 .unlockedBy(getHasName(Moditems.PIGIRONNUGGET.get()), has(Moditems.PIGIRONNUGGET))
                 .group("Damascus Recipes")
                 .save(output);
@@ -240,6 +238,17 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("Damascus Recipes")
                 .save(output , "high_explosive_cube");
 
+        shaped(RecipeCategory.MISC, Moditems.DYNAMITE.get(),4)
+                .pattern(" P ")
+                .pattern("PHP")
+                .pattern(" P ")
+                .define('P', Ingredient.of(Items.PAPER))
+                .define('H', Ingredient.of(Moditems.HIGH_EXPLOSIVE_CUBE.get()))
+                .unlockedBy(getHasName(Moditems.HIGH_EXPLOSIVE_CUBE.get()), has(Moditems.HIGH_EXPLOSIVE_CUBE.get()))
+                .group("Damascus Recipes")
+                .save(output , "dynamite");
+
+
         shaped(RecipeCategory.MISC, Moditems.AQUATIC_CUBE.get(),1)
                 .pattern("FKF")
                 .pattern("KNK")
@@ -250,6 +259,24 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Items.NAUTILUS_SHELL), has(Items.NAUTILUS_SHELL))
                 .group("Damascus Recipes")
                 .save(output , "aquatic_cube");
+
+        shapeless(RecipeCategory.MISC, Moditems.SPONGE_BALL.get(), 1)
+                .requires(Moditems.AQUATIC_CUBE,1)
+                .requires(Items.SPONGE,1)
+                .unlockedBy(getHasName(Blocks.SPONGE), has(Blocks.SPONGE))
+                .group("Damascus Recipes")
+                .save(output , "spongeball");
+
+        SimpleCookingRecipeBuilder.smelting(
+                        Ingredient.of(Moditems.WET_SPONGE_BALL.get()),
+                        RecipeCategory.MISC,
+                        CookingBookCategory.MISC,
+                        Moditems.SPONGE_BALL.get(),
+                        0.1f,
+                        200)
+                .unlockedBy(getHasName(Moditems.WET_SPONGE_BALL.get()), has(Moditems.WET_SPONGE_BALL.get()))
+                .group("Damascus Recipes")
+                .save(output , "spongeball_smelting");
 
         shaped(RecipeCategory.MISC, Moditems.EARTH_CUBE.get(),1)
                 .pattern("TGT")
