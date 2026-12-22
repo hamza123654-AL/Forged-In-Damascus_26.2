@@ -1,5 +1,6 @@
 # This is an example neoforge.mods.toml file. It contains the data relating to the loading mods.
-
+modLoader="javafml"
+loaderVersion="[4,)"
 # The license for your mod.
 license="${mod_license}"
 
@@ -39,8 +40,6 @@ Uncover the old Damascus way of creating powerful steel
 '''
 
 # The mixin config
-[[mixins]]
-config="${mod_id}.mixins.json"
 
 # NeoForge dependency
 [[dependencies."${mod_id}"]]
@@ -56,4 +55,10 @@ modId="minecraft"
 type="required"
 versionRange="${minecraft_version_range}"
 ordering="NONE"
+side="BOTH"
+[[dependencies."${mod_id}"]]
+modId="vanillabackport"
+type="optional"
+versionRange="[1.2,)"
+ordering="AFTER"
 side="BOTH"

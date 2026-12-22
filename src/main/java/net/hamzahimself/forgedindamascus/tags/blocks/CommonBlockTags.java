@@ -1,7 +1,7 @@
 package net.hamzahimself.forgedindamascus.tags.blocks;
 
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.block.Block;
 
@@ -32,6 +32,6 @@ public class CommonBlockTags {
 
 
     private static TagKey<Block> createCBlockTag(String name) {
-        return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c",name));
+        return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c",name));
     }
 }

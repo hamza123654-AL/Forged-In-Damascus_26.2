@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "facing=north": { "model": "forgedindamascus:block/piggy_bank" },
-    "facing=south": { "model": "forgedindamascus:block/piggy_bank", "y": 180 },
-    "facing=east":  { "model": "forgedindamascus:block/piggy_bank", "y": 90 },
-    "facing=west":  { "model": "forgedindamascus:block/piggy_bank", "y": 270 }
-  }
-}

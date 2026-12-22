@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smithing_transform",
-  "addition": "forgedindamascus:damascus_steel_ingot",
-  "base": "minecraft:netherite_spear",
-  "result": {
-    "id": "forgedindamascus:damascus_steel_spear"
-  },
-  "template": "forgedindamascus:damascus_steel_upgrade_template"
-}

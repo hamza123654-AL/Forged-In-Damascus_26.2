@@ -1,7 +1,7 @@
 package net.hamzahimself.forgedindamascus.tags.items;
 
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 
@@ -38,6 +38,6 @@ public class CommonItemTags {
 
 
     private static TagKey<Item> createCItemTag(String name) {
-        return TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("c",name));
+        return TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c",name));
     }
 }

@@ -1,8 +1,0 @@
-{
-  "type": "forgedindamascus:coke_kiln",
-  "input": "minecraft:sand",
-  "result": {
-    "id": "minecraft:glass",
-    "count": 1
-  }
-}

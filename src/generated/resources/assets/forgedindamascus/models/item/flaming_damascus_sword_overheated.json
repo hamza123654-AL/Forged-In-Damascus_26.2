@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "forgedindamascus:item/flaming_damascus_sword_overheated"
-  }
-}

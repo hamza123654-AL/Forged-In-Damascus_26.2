@@ -24,18 +24,10 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.DAMASCUSSTEELINGOT);
                         output.accept(Moditems.DAMASCUSSTEELNUGGET);
                         output.accept(Moditems.DAMASCUS_STEEL_SWORD);
-                        output.accept(Moditems.STAR_DAMASCUS_STEEL_SWORD);
-                        output.accept(Moditems.FLAMING_DAMASCUS_STEEL_SWORD);
-                        output.accept(Moditems.DAMASCUS_STEEL_SPEAR);
                         output.accept(Moditems.DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_AXE);
                         output.accept(Moditems.DAMASCUS_STEEL_SHOVEL);
                         output.accept(Moditems.DAMASCUS_STEEL_HOE);
-                        output.accept(Moditems.DAMASCUS_STEEL_MATTOCK);
-                        output.accept(Moditems.EXPLOSIVE_DAMASCUS_STEEL_SPEAR);
-                        output.accept(Moditems.AQUATIC_DAMASCUS_STEEL_SPEAR);
-                        output.accept(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE);
-                        output.accept(Moditems.DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE);
                         output.accept(Moditems.DAMASCUS_STEEL_HELMET);
                         output.accept(Moditems.DAMASCUS_STEEL_CHESTPLATE);
@@ -57,7 +49,6 @@ public class ModCreativeModeTabs {
                         //cast iron
                         output.accept(Moditems.CASTIRONINGOT);
                         output.accept(Moditems.CASTIRONNUGGET);
-                        output.accept(Moditems.CAST_IRON_SKILLET);
                         output.accept(ModBlocks.CAST_IRON_BLOCK);
                         output.accept(ModBlocks.CAST_IRON_PRESSURE_PLATE);
                         output.accept(ModBlocks.CAST_IRON_BUTTON);
@@ -73,18 +64,12 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.ENGRAVED_LANTERN);
                         //Cubes
                         output.accept(Moditems.FLAMING_CUBE);
-                        output.accept(Moditems.MOLOTOV_COCKTAIL);
                         output.accept(Moditems.HIGH_EXPLOSIVE_CUBE);
-                        output.accept(Moditems.DYNAMITE);
                         output.accept(Moditems.AQUATIC_CUBE);
-                        output.accept(Moditems.SPONGE_BALL);
                         output.accept(Moditems.WET_SPONGE_BALL);
                         output.accept(Moditems.EARTH_CUBE);
                         output.accept(Moditems.ENDER_CUBE);
                         //functional
-                        output.accept(ModBlocks.FORGE_FURNACE);
-                        output.accept(ModBlocks.PIGGY_BANK);
-                        output.accept(ModBlocks.COKE_KILN);
                     })
                     .build());
 

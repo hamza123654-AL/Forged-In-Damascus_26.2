@@ -15,6 +15,8 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class EngravedLantern extends HorizontalDirectionalBlock {
     public static final VoxelShape SHAPE = Block.box(3.0D, 2.0D, 3.0D, 13.0D, 13.0D, 13.0D);
 
+    public static final MapCodec<EngravedLantern> CODEC = simpleCodec(EngravedLantern::new);
+
     public EngravedLantern(Properties properties) {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
@@ -22,7 +24,7 @@ public class EngravedLantern extends HorizontalDirectionalBlock {
 
     @Override
     protected MapCodec<? extends HorizontalDirectionalBlock> codec() {
-        return null;
+        return CODEC;
     }
 
     @Override
