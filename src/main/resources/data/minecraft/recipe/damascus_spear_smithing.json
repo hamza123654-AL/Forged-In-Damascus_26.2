@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vanillabackport"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "forgedindamascus:damascus_steel_ingot"
+  },
+  "base": {
+    "item": "minecraft:netherite_spear"
+  },
+  "result": {
+    "id": "forgedindamascus:damascus_steel_spear"
+  },
+  "template": {
+    "item": "forgedindamascus:damascus_steel_upgrade_template"
+  }
+}

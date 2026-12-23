@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:item/generated",
+  "gui_light": "front",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "forgedindamascus:item/explosive_damascus_steel_spear_in_hand"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "forgedindamascus:item/explosive_damascus_steel_spear_flat"
+    },
+    "ground": {
+      "parent": "forgedindamascus:item/explosive_damascus_steel_spear_flat"
+    },
+    "fixed": {
+      "parent": "forgedindamascus:item/explosive_damascus_steel_spear_flat"
+    }
+  }
+}

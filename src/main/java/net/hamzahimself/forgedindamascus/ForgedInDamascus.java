@@ -1,5 +1,7 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.neoforged.fml.ModList;
+import net.hamzahimself.forgedindamascus.items.ModSpears;
 import net.hamzahimself.forgedindamascus.loot.ModLootTableModifiers;
 import net.hamzahimself.forgedindamascus.data.ModDataComponents;
 import net.hamzahimself.forgedindamascus.entities.ModEntityTypes;
@@ -23,6 +25,9 @@ public class ForgedInDamascus {
         ModArmorMaterials.register(modEventBus);
         ModBlocks.register(modEventBus);
         Moditems.register(modEventBus);
+        if (ModList.get().isLoaded("vanillabackport")) {
+            ModSpears.register();
+        }
         ModCreativeModeTabs.register(modEventBus);
         ModBlockEntities.register(modEventBus);
         ModRecipes.register(modEventBus);

@@ -3,6 +3,18 @@
     "forgedindamascus:cast_iron_skillet",
     "forgedindamascus:damascus_sword",
     "forgedindamascus:star_infused_damascus_sword",
-    "forgedindamascus:flaming_damascus_sword"
+    "forgedindamascus:flaming_damascus_sword",
+    {
+      "id": "forgedindamascus:damascus_steel_spear",
+      "required": false
+    },
+    {
+      "id": "forgedindamascus:explosive_damascus_steel_spear",
+      "required": false
+    },
+    {
+      "id": "forgedindamascus:aquatic_damascus_steel_spear",
+      "required": false
+    }
   ]
 }

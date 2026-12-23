@@ -1,3 +1,16 @@
 {
-  "values": []
+  "values": [
+    {
+      "id": "forgedindamascus:damascus_steel_spear",
+      "required": false
+    },
+    {
+      "id": "forgedindamascus:explosive_damascus_steel_spear",
+      "required": false
+    },
+    {
+      "id": "forgedindamascus:aquatic_damascus_steel_spear",
+      "required": false
+    }
+  ]
 }

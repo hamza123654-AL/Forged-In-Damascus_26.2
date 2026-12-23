@@ -1,5 +1,6 @@
 package net.hamzahimself.forgedindamascus.items;
 
+import net.minecraft.resources.ResourceLocation;
 import net.hamzahimself.forgedindamascus.items.custom.DynamiteItem;
 import net.hamzahimself.forgedindamascus.items.custom.MolotovCocktailItem;
 import net.hamzahimself.forgedindamascus.items.custom.SpongeBallItem;
@@ -15,7 +16,6 @@ import net.hamzahimself.forgedindamascus.items.custom.DestructiveDamascusSteelPi
 import net.hamzahimself.forgedindamascus.items.custom.DamascusSteelMattockItem;
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.*;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -152,6 +152,14 @@ public class Moditems {
                                     EquipmentSlotGroup.MAINHAND)
                             .build())
                     .rarity(Rarity.UNCOMMON)));
+
+    // registered in ModSpears, unbound without vanillabackport
+    public static final DeferredItem<Item> DAMASCUS_STEEL_SPEAR = DeferredItem.createItem(
+            ResourceLocation.fromNamespaceAndPath(ForgedInDamascus.MOD_ID, "damascus_steel_spear"));
+    public static final DeferredItem<Item> EXPLOSIVE_DAMASCUS_STEEL_SPEAR = DeferredItem.createItem(
+            ResourceLocation.fromNamespaceAndPath(ForgedInDamascus.MOD_ID, "explosive_damascus_steel_spear"));
+    public static final DeferredItem<Item> AQUATIC_DAMASCUS_STEEL_SPEAR = DeferredItem.createItem(
+            ResourceLocation.fromNamespaceAndPath(ForgedInDamascus.MOD_ID, "aquatic_damascus_steel_spear"));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

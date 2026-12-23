@@ -26,11 +26,20 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.DAMASCUS_STEEL_SWORD);
                         output.accept(Moditems.STAR_DAMASCUS_STEEL_SWORD);
                         output.accept(Moditems.FLAMING_DAMASCUS_STEEL_SWORD);
+                        if (Moditems.DAMASCUS_STEEL_SPEAR.isBound()) {
+                            output.accept(Moditems.DAMASCUS_STEEL_SPEAR);
+                        }
                         output.accept(Moditems.DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_AXE);
                         output.accept(Moditems.DAMASCUS_STEEL_SHOVEL);
                         output.accept(Moditems.DAMASCUS_STEEL_HOE);
                         output.accept(Moditems.DAMASCUS_STEEL_MATTOCK);
+                        if (Moditems.EXPLOSIVE_DAMASCUS_STEEL_SPEAR.isBound()) {
+                            output.accept(Moditems.EXPLOSIVE_DAMASCUS_STEEL_SPEAR);
+                        }
+                        if (Moditems.AQUATIC_DAMASCUS_STEEL_SPEAR.isBound()) {
+                            output.accept(Moditems.AQUATIC_DAMASCUS_STEEL_SPEAR);
+                        }
                         output.accept(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE);
                         output.accept(Moditems.DAMASCUS_STEEL_UPGRADE_TEMPLATE);

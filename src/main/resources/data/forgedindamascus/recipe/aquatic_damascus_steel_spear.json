@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vanillabackport"
+    }
+  ],
+  "type": "forgedindamascus:forge_furnace",
+  "input_1": {
+    "item": "forgedindamascus:aquatic_cube"
+  },
+  "input_2": {
+    "item": "forgedindamascus:damascus_steel_spear"
+  },
+  "input_3": {
+    "item": "forgedindamascus:block_of_damascus_steel"
+  },
+  "result": {
+    "id": "forgedindamascus:aquatic_damascus_steel_spear",
+    "count": 1
+  },
+  "cooking_time": 200,
+  "copy_components_from_input": 2
+}
