@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "Damascus Recipes",
+  "key": {
+    "#": {
+      "item": "forgedindamascus:pig_iron_nugget"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "count": 1,
+    "id": "forgedindamascus:pig_iron_pressure_plate"
+  }
+}

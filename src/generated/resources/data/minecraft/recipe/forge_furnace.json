@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "Damascus Recipes",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "N": {
+      "item": "minecraft:nether_bricks"
+    },
+    "R": {
+      "item": "minecraft:netherite_block"
+    },
+    "T": {
+      "item": "minecraft:tinted_glass"
+    }
+  },
+  "pattern": [
+    "BNB",
+    "NRN",
+    "BTB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "forgedindamascus:forge_furnace"
+  }
+}

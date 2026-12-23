@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "Damascus Recipes",
+  "key": {
+    "C": {
+      "item": "forgedindamascus:coke_coal"
+    },
+    "G": {
+      "item": "minecraft:gold_nugget"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "GCG",
+    "SGS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "forgedindamascus:engraved_lantern"
+  }
+}

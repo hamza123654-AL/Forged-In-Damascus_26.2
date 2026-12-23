@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "forgedindamascus:damascus_steel_ingot"
+  }
+}

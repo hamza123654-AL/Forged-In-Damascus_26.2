@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "group": "Damascus Recipes",
+  "ingredient": {
+    "item": "forgedindamascus:wet_sponge_ball"
+  },
+  "result": {
+    "count": 1,
+    "id": "forgedindamascus:sponge_ball"
+  }
+}

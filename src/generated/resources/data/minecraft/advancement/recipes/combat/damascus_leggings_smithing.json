@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_damascus_steel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#forgedindamascus:damascus_steel_repairable"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:damascus_leggings_smithing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_damascus_steel"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:damascus_leggings_smithing"
+    ]
+  }
+}

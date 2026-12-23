@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "Damascus Recipes",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "N": {
+      "item": "forgedindamascus:coke_coal"
+    },
+    "P": {
+      "item": "minecraft:blaze_powder"
+    }
+  },
+  "pattern": [
+    "BPB",
+    "PNP",
+    "BPB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "forgedindamascus:flaming_cube"
+  }
+}

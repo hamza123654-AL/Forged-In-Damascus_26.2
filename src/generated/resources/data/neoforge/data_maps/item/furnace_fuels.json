@@ -1,0 +1,13 @@
+{
+  "values": {
+    "forgedindamascus:block_of_coke_coal": {
+      "burn_time": 21600
+    },
+    "forgedindamascus:coke_coal": {
+      "burn_time": 2400
+    },
+    "forgedindamascus:flaming_cube": {
+      "burn_time": 16800
+    }
+  }
+}

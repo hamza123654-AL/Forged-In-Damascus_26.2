@@ -20,4 +20,4 @@ Drag and drop mod in your mod folder
 
 Additional Resources: 
 ==========
-
+To use the spears in version 1.21.1 make sure you have [Vanilla Backport](https://www.curseforge.com/minecraft/mc-mods/vanillabackport) installed

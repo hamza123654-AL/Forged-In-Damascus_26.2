@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "forgedindamascus:coke_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "forgedindamascus:coke_bricks_wall"
+  }
+}

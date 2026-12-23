@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "forgedindamascus:damascus_steel_ingot"
+  },
+  "base": {
+    "item": "minecraft:netherite_pickaxe"
+  },
+  "result": {
+    "count": 1,
+    "id": "forgedindamascus:damascus_steel_pickaxe"
+  },
+  "template": {
+    "item": "forgedindamascus:damascus_steel_upgrade_template"
+  }
+}

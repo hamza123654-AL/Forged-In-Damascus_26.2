@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "forgedindamascus:cast_iron_nugget"
+  }
+}
