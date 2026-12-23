@@ -1,5 +1,13 @@
 package net.hamzahimself.forgedindamascus.items;
 
+import net.hamzahimself.forgedindamascus.items.custom.DynamiteItem;
+import net.hamzahimself.forgedindamascus.items.custom.MolotovCocktailItem;
+import net.hamzahimself.forgedindamascus.items.custom.SpongeBallItem;
+import net.hamzahimself.forgedindamascus.items.custom.CastIronSkilletItem;
+import net.minecraft.world.entity.EquipmentSlotGroup;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.hamzahimself.forgedindamascus.items.custom.StarDamascusSwordItem;
 import net.hamzahimself.forgedindamascus.items.custom.FlamingDamascusSwordItem;
 import net.hamzahimself.forgedindamascus.items.custom.FlamingDamascusSteelPickaxeItem;
@@ -120,6 +128,30 @@ public class Moditems {
             () -> new DamascusSteelMattockItem(ModToolTiers.DAMASCUS_STEEL, new Item.Properties()
                     .attributes(ShovelItem.createAttributes(ModToolTiers.DAMASCUS_STEEL, 4.0f, -2.8f))
                     .fireResistant().rarity(Rarity.RARE)));
+
+    public static final DeferredItem<DynamiteItem> DYNAMITE = ITEMS.register("dynamite",
+            () -> new DynamiteItem(new Item.Properties().stacksTo(16)));
+
+    public static final DeferredItem<MolotovCocktailItem> MOLOTOV_COCKTAIL = ITEMS.register("molotov_cocktail",
+            () -> new MolotovCocktailItem(new Item.Properties().stacksTo(16)));
+
+    public static final DeferredItem<SpongeBallItem> SPONGE_BALL = ITEMS.register("sponge_ball",
+            () -> new SpongeBallItem(new Item.Properties().stacksTo(16)));
+
+    public static final DeferredItem<CastIronSkilletItem> CAST_IRON_SKILLET = ITEMS.register("cast_iron_skillet",
+            () -> new CastIronSkilletItem(new Item.Properties()
+                    .durability(167)
+                    .attributes(ItemAttributeModifiers.builder()
+                            .add(Attributes.ATTACK_DAMAGE,
+                                    new AttributeModifier(ResourceLocation.fromNamespaceAndPath(ForgedInDamascus.MOD_ID, "cast_iron_skillet_damage"),
+                                            5.0, AttributeModifier.Operation.ADD_VALUE),
+                                    EquipmentSlotGroup.MAINHAND)
+                            .add(Attributes.ATTACK_SPEED,
+                                    new AttributeModifier(ResourceLocation.fromNamespaceAndPath(ForgedInDamascus.MOD_ID, "cast_iron_skillet_speed"),
+                                            -3.0, AttributeModifier.Operation.ADD_VALUE),
+                                    EquipmentSlotGroup.MAINHAND)
+                            .build())
+                    .rarity(Rarity.UNCOMMON)));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

@@ -21,6 +21,33 @@ public class ModEntityTypes {
                             .updateInterval(20)
                             .build("star_projectile"));
 
+    public static final DeferredHolder<EntityType<?>, EntityType<MolotovCocktailEntity>> MOLOTOV_COCKTAIL =
+            ENTITY_TYPES.register("molotov_cocktail",
+                    () -> EntityType.Builder.<MolotovCocktailEntity>of(MolotovCocktailEntity::new, MobCategory.MISC)
+                            .sized(0.25F, 0.25F)
+                            .eyeHeight(0.13F)
+                            .clientTrackingRange(4)
+                            .updateInterval(10)
+                            .build("molotov_cocktail"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<DynamiteEntity>> DYNAMITE =
+            ENTITY_TYPES.register("dynamite",
+                    () -> EntityType.Builder.<DynamiteEntity>of(DynamiteEntity::new, MobCategory.MISC)
+                            .sized(0.25F, 0.25F)
+                            .eyeHeight(0.13F)
+                            .clientTrackingRange(4)
+                            .updateInterval(10)
+                            .build("dynamite"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<SpongeBallEntity>> SPONGE_BALL =
+            ENTITY_TYPES.register("sponge_ball",
+                    () -> EntityType.Builder.<SpongeBallEntity>of(SpongeBallEntity::new, MobCategory.MISC)
+                            .sized(0.25F, 0.25F)
+                            .eyeHeight(0.13F)
+                            .clientTrackingRange(4)
+                            .updateInterval(10)
+                            .build("sponge_ball"));
+
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES.register(eventBus);
     }

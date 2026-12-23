@@ -1,5 +1,6 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.hamzahimself.forgedindamascus.loot.ModLootTableModifiers;
 import net.hamzahimself.forgedindamascus.data.ModDataComponents;
 import net.hamzahimself.forgedindamascus.entities.ModEntityTypes;
 import net.hamzahimself.forgedindamascus.sounds.ModSounds;
@@ -29,6 +30,7 @@ public class ForgedInDamascus {
         ModEntityTypes.register(modEventBus);
         ModSounds.register(modEventBus);
         ModDataComponents.register(modEventBus);
+        ModLootTableModifiers.register(modEventBus);
         Config.register(modContainer);
     }
 }

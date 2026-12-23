@@ -1,5 +1,6 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.hamzahimself.forgedindamascus.client.entityrenders.StarProjectileRenderer;
 import net.hamzahimself.forgedindamascus.entities.ModEntityTypes;
 import net.hamzahimself.forgedindamascus.items.Moditems;
@@ -25,12 +26,17 @@ public class ModClientSetup {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntityTypes.STAR_PROJECTILE.get(), StarProjectileRenderer::new);
+        event.registerEntityRenderer(ModEntityTypes.MOLOTOV_COCKTAIL.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(ModEntityTypes.DYNAMITE.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(ModEntityTypes.SPONGE_BALL.get(), ThrownItemRenderer::new);
     }
 
     // swaps the item texture, see the overrides in models/item
     @SubscribeEvent
     public static void registerItemProperties(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
+            ItemProperties.register(Moditems.CAST_IRON_SKILLET.get(), ACTIVE,
+                    (stack, level, entity, seed) -> entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1 : 0);
             ItemProperties.register(Moditems.FLAMING_DAMASCUS_STEEL_SWORD.get(), ACTIVE,
                     (stack, level, entity, seed) -> FlamingDamascusSwordItem.isOverheated(stack) ? 1 : 0);
             ItemProperties.register(Moditems.FLAMING_DAMASCUS_STEEL_PICKAXE.get(), ACTIVE,

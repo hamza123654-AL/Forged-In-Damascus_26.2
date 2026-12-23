@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "Damascus Recipes",
+  "key": {
+    "C": {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CCC",
+    " S "
+  ],
+  "result": {
+    "id": "forgedindamascus:cast_iron_skillet"
+  }
+}

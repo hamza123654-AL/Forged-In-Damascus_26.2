@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 0.1,
+  "group": "Damascus Recipes",
+  "ingredient": {
+    "item": "forgedindamascus:wet_sponge_ball"
+  },
+  "result": {
+    "id": "forgedindamascus:sponge_ball"
+  }
+}

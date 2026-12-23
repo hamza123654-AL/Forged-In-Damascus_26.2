@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "forgedindamascus:item/cast_iron_skillet"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        160,
+        10
+      ],
+      "translation": [
+        -4,
+        4,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -160,
+        -10
+      ],
+      "translation": [
+        -4,
+        4,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  }
+}

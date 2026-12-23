@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "forgedindamascus:item/cast_iron_skillet"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "forgedindamascus:active": 1
+      },
+      "model": "forgedindamascus:item/cast_iron_skillet_blocking"
+    }
+  ]
+}

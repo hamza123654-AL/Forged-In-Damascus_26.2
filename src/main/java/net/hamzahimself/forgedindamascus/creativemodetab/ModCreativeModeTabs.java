@@ -54,6 +54,7 @@ public class ModCreativeModeTabs {
                         //cast iron
                         output.accept(Moditems.CASTIRONINGOT);
                         output.accept(Moditems.CASTIRONNUGGET);
+                        output.accept(Moditems.CAST_IRON_SKILLET);
                         output.accept(ModBlocks.CAST_IRON_BLOCK);
                         output.accept(ModBlocks.CAST_IRON_PRESSURE_PLATE);
                         output.accept(ModBlocks.CAST_IRON_BUTTON);
@@ -69,8 +70,11 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.ENGRAVED_LANTERN);
                         //Cubes
                         output.accept(Moditems.FLAMING_CUBE);
+                        output.accept(Moditems.MOLOTOV_COCKTAIL);
                         output.accept(Moditems.HIGH_EXPLOSIVE_CUBE);
+                        output.accept(Moditems.DYNAMITE);
                         output.accept(Moditems.AQUATIC_CUBE);
+                        output.accept(Moditems.SPONGE_BALL);
                         output.accept(Moditems.WET_SPONGE_BALL);
                         output.accept(Moditems.EARTH_CUBE);
                         output.accept(Moditems.ENDER_CUBE);
