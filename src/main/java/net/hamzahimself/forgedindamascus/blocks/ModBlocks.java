@@ -97,14 +97,12 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.PIGLIN)
                     .sound(SoundType.MUD_BRICKS)));
 
-
     public static final DeferredBlock<Block> COKE_BRICKS_WALL = registerblock("coke_bricks_wall",
             () -> new WallBlock(BlockBehaviour.Properties.of().strength(4f)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.TERRACOTTA_ORANGE)
                     .instrument(NoteBlockInstrument.PIGLIN)
                     .sound(SoundType.MUD_BRICKS)));
-
 
     //pig iron
     public static final DeferredBlock<Block> PIG_IRON_BLOCK = registerblock("block_of_pig_iron",
@@ -175,7 +173,6 @@ public class ModBlocks {
                     .strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.METAL)));
 
-
   public static final DeferredBlock<Block> CAST_IRON_TRAPDOOR = registerblock("cast_iron_trapdoor",
             () -> new TrapDoorBlock(BlockSetType.COPPER,BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_CYAN)
@@ -202,6 +199,29 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.COW_BELL)
                     .lightLevel(state -> 15)
                     .sound(SoundType.METAL)));
+    // machines
+    public static final DeferredBlock<Block> FORGE_FURNACE = registerblock("forge_furnace",
+            () -> new ForgeFurnace(BlockBehaviour.Properties.of().strength(5f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_RED)
+                    .instrument(NoteBlockInstrument.BASS)
+                    .sound(SoundType.NETHER_BRICKS)
+                    .lightLevel(state -> state.getValue(ForgeFurnace.ACTIVE) ? 13 : 0)),Component.translatable("tooltip.forgedindamascus.forge_furnace"));
+    public static final DeferredBlock<Block> PIGGY_BANK = registerblock("piggy_bank",
+            () -> new PiggyBank(BlockBehaviour.Properties.of().strength(2f)
+                    .mapColor(MapColor.TERRACOTTA_PINK)
+                    .instrument(NoteBlockInstrument.COW_BELL)
+                    .sound(SoundType.METAL)),Component.translatable("tooltip.forgedindamascus.piggy_bank"));
+
+    public static final DeferredBlock<Block> COKE_KILN = registerblock("coke_kiln",
+            () -> new CokeKiln(BlockBehaviour.Properties.of().strength(4f)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .instrument(NoteBlockInstrument.FLUTE)
+                    .sound(SoundType.MUD_BRICKS)
+                    .lightLevel(state -> state.getValue(CokeKiln.ACTIVE) ? 13 : 0))
+    ,Component.translatable("tooltip.forgedindamascus.coke_kiln"));
+
     private static <T extends Block> DeferredBlock<T> registerblock(String name, Supplier<T> supplier) {
         DeferredBlock<T> block = BLOCKS.register(name, supplier);
         Moditems.ITEMS.registerSimpleBlockItem(name, block);

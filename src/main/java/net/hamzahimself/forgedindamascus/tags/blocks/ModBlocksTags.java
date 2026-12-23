@@ -15,5 +15,4 @@ public class ModBlocksTags {
     public static final TagKey<Block> INCORRECT_DAMASCUS_STEEL_TOOL = createBlockTag("incorrect_damascus_steel_tool");
     public static final TagKey<Block> WORKSTATION_HEAT_SOURCE = createBlockTag("coke_kiln_heat_source");
 
-
 }

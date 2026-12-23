@@ -1,0 +1,10 @@
+{
+  "type": "forgedindamascus:coke_kiln",
+  "input": {
+    "item": "minecraft:coal"
+  },
+  "result": {
+    "id": "forgedindamascus:coke_coal",
+    "count": 1
+  }
+}

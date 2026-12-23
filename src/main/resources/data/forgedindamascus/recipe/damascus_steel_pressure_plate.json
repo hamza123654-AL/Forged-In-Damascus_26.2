@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "Damascus Recipes",
+  "key": {
+    "#": {
+      "item": "forgedindamascus:damascus_steel_nugget"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "forgedindamascus:damascus_steel_pressure_plate"
+  }
+}

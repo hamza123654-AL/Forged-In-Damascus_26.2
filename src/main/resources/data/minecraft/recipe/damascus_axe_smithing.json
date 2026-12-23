@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "forgedindamascus:damascus_steel_ingot"
+  },
+  "base": {
+    "item": "minecraft:netherite_axe"
+  },
+  "result": {
+    "id": "forgedindamascus:damascus_steel_axe"
+  },
+  "template": {
+    "item": "forgedindamascus:damascus_steel_upgrade_template"
+  }
+}

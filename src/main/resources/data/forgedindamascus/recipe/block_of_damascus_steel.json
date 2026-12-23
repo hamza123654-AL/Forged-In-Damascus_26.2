@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    },
+    {
+      "item": "forgedindamascus:damascus_steel_ingot"
+    }
+  ],
+  "result": {
+    "id": "forgedindamascus:block_of_damascus_steel"
+  }
+}

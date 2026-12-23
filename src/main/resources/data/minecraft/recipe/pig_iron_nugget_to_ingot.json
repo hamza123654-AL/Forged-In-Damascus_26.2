@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    },
+    {
+      "item": "forgedindamascus:pig_iron_nugget"
+    }
+  ],
+  "result": {
+    "id": "forgedindamascus:pig_iron_ingot"
+  }
+}

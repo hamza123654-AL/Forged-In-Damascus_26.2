@@ -22,21 +22,6 @@ public class CommonItemTags {
     public static final TagKey<Item> SHIELDS = createCItemTag("shields");
     public static final TagKey<Item> COALS = createCItemTag("coals");
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     private static TagKey<Item> createCItemTag(String name) {
         return TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c",name));
     }

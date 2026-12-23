@@ -70,9 +70,11 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.EARTH_CUBE);
                         output.accept(Moditems.ENDER_CUBE);
                         //functional
+                        output.accept(ModBlocks.FORGE_FURNACE);
+                        output.accept(ModBlocks.PIGGY_BANK);
+                        output.accept(ModBlocks.COKE_KILN);
                     })
                     .build());
-
 
     public static void register(IEventBus eventBus) {
         CREATIVE_MOD_TABS.register(eventBus);

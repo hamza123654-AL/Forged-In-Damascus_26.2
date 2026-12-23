@@ -16,21 +16,6 @@ public class CommonBlockTags {
     public static final TagKey<Block> PLAYER_WORKSTATIONS_COKE_KILN = createCBlockTag("player_workstations/coke_kiln");
     public static final TagKey<Block> PLAYER_WORKSTATIONS_FORGE_FURNACE = createCBlockTag("player_workstations/forge_furnace");
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     private static TagKey<Block> createCBlockTag(String name) {
         return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c",name));
     }

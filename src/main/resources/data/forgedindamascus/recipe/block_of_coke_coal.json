@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    },
+    {
+      "item": "forgedindamascus:coke_coal"
+    }
+  ],
+  "result": {
+    "id": "forgedindamascus:block_of_coke_coal"
+  }
+}

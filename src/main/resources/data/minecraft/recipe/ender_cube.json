@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "Damascus Recipes",
+  "key": {
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "P": {
+      "item": "minecraft:purpur_block"
+    },
+    "S": {
+      "item": "minecraft:end_stone"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "PEP",
+    "SPS"
+  ],
+  "result": {
+    "id": "forgedindamascus:ender_cube"
+  }
+}

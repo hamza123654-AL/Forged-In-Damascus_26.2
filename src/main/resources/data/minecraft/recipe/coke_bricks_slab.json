@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "Damascus Recipes",
+  "key": {
+    "#": {
+      "item": "forgedindamascus:coke_bricks"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "forgedindamascus:coke_bricks_slab"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "facing=north,active=false": { "model": "forgedindamascus:block/coke_kiln" },
+    "facing=south,active=false": { "model": "forgedindamascus:block/coke_kiln", "y": 180 },
+    "facing=east,active=false":  { "model": "forgedindamascus:block/coke_kiln", "y": 90 },
+    "facing=west,active=false":  { "model": "forgedindamascus:block/coke_kiln", "y": 270 },
+
+    "facing=north,active=true": { "model": "forgedindamascus:block/coke_kiln_active" },
+    "facing=south,active=true": { "model": "forgedindamascus:block/coke_kiln_active", "y": 180 },
+    "facing=east,active=true":  { "model": "forgedindamascus:block/coke_kiln_active", "y": 90 },
+    "facing=west,active=true":  { "model": "forgedindamascus:block/coke_kiln_active", "y": 270 }
+  }
+}

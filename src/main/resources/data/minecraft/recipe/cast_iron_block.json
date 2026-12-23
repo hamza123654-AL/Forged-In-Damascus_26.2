@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "Damascus Recipes",
+  "ingredients": [
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    },
+    {
+      "item": "forgedindamascus:cast_iron_ingot"
+    }
+  ],
+  "result": {
+    "id": "forgedindamascus:block_of_cast_iron"
+  }
+}
