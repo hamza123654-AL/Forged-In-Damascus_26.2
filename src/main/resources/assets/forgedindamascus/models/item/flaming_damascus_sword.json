@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "forgedindamascus:item/flaming_damascus_sword"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "forgedindamascus:active": 1
+      },
+      "model": "forgedindamascus:item/flaming_damascus_sword_overheated"
+    }
+  ]
+}

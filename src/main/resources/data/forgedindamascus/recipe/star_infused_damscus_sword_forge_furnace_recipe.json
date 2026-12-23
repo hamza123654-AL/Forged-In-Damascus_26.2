@@ -1,0 +1,18 @@
+{
+  "type": "forgedindamascus:forge_furnace",
+  "input_1": {
+    "item": "minecraft:nether_star"
+  },
+  "input_2": {
+    "item": "forgedindamascus:block_of_damascus_steel"
+  },
+  "input_3": {
+    "item": "forgedindamascus:damascus_sword"
+  },
+  "result": {
+    "id": "forgedindamascus:star_infused_damascus_sword",
+    "count": 1
+  },
+  "cooking_time": 200,
+  "copy_components_from_input": 3
+}

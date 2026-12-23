@@ -1,5 +1,9 @@
 package net.hamzahimself.forgedindamascus;
 
+import net.hamzahimself.forgedindamascus.data.ModDataComponents;
+import net.hamzahimself.forgedindamascus.entities.ModEntityTypes;
+import net.hamzahimself.forgedindamascus.sounds.ModSounds;
+import net.neoforged.fml.ModContainer;
 import net.hamzahimself.forgedindamascus.datagen.ModBlockEntities;
 import net.hamzahimself.forgedindamascus.menu.ModMenuTypes;
 import net.hamzahimself.forgedindamascus.recipe.ModRecipes;
@@ -14,7 +18,7 @@ import net.neoforged.fml.common.Mod;
 public class ForgedInDamascus {
     public static final String MOD_ID = "forgedindamascus";
 
-    public ForgedInDamascus(IEventBus modEventBus) {
+    public ForgedInDamascus(IEventBus modEventBus, ModContainer modContainer) {
         ModArmorMaterials.register(modEventBus);
         ModBlocks.register(modEventBus);
         Moditems.register(modEventBus);
@@ -22,5 +26,9 @@ public class ForgedInDamascus {
         ModBlockEntities.register(modEventBus);
         ModRecipes.register(modEventBus);
         ModMenuTypes.register(modEventBus);
+        ModEntityTypes.register(modEventBus);
+        ModSounds.register(modEventBus);
+        ModDataComponents.register(modEventBus);
+        Config.register(modContainer);
     }
 }

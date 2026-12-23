@@ -1,0 +1,18 @@
+{
+  "type": "forgedindamascus:forge_furnace",
+  "input_1": {
+    "item": "minecraft:blaze_rod"
+  },
+  "input_2": {
+    "item": "forgedindamascus:damascus_steel_axe"
+  },
+  "input_3": {
+    "item": "forgedindamascus:damascus_steel_shovel"
+  },
+  "result": {
+    "id": "forgedindamascus:damascus_steel_mattock",
+    "count": 1
+  },
+  "cooking_time": 200,
+  "copy_components_from_input": 2
+}

@@ -1,5 +1,10 @@
 package net.hamzahimself.forgedindamascus.items;
 
+import net.hamzahimself.forgedindamascus.items.custom.StarDamascusSwordItem;
+import net.hamzahimself.forgedindamascus.items.custom.FlamingDamascusSwordItem;
+import net.hamzahimself.forgedindamascus.items.custom.FlamingDamascusSteelPickaxeItem;
+import net.hamzahimself.forgedindamascus.items.custom.DestructiveDamascusSteelPickaxeItem;
+import net.hamzahimself.forgedindamascus.items.custom.DamascusSteelMattockItem;
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -90,6 +95,31 @@ public class Moditems {
                             ResourceLocation.withDefaultNamespace("item/empty_armor_slot_leggings"),
                             ResourceLocation.withDefaultNamespace("item/empty_armor_slot_boots")),
                     List.of(ResourceLocation.withDefaultNamespace("item/empty_slot_ingot"))));
+
+    public static final DeferredItem<StarDamascusSwordItem> STAR_DAMASCUS_STEEL_SWORD = ITEMS.register("star_infused_damascus_sword",
+            () -> new StarDamascusSwordItem(ModToolTiers.STAR_DAMASCUS_STEEL, new Item.Properties()
+                    .attributes(SwordItem.createAttributes(ModToolTiers.STAR_DAMASCUS_STEEL, 7, -2.2f))
+                    .fireResistant().rarity(Rarity.EPIC)));
+
+    public static final DeferredItem<FlamingDamascusSwordItem> FLAMING_DAMASCUS_STEEL_SWORD = ITEMS.register("flaming_damascus_sword",
+            () -> new FlamingDamascusSwordItem(ModToolTiers.FLAMING_DAMASCUS_STEEL, new Item.Properties()
+                    .attributes(SwordItem.createAttributes(ModToolTiers.FLAMING_DAMASCUS_STEEL, 7, -2.2f))
+                    .fireResistant().rarity(Rarity.EPIC)));
+
+    public static final DeferredItem<FlamingDamascusSteelPickaxeItem> FLAMING_DAMASCUS_STEEL_PICKAXE = ITEMS.register("flaming_damascus_steel_pickaxe",
+            () -> new FlamingDamascusSteelPickaxeItem(ModToolTiers.FLAMING_DAMASCUS_STEEL, new Item.Properties()
+                    .attributes(PickaxeItem.createAttributes(ModToolTiers.FLAMING_DAMASCUS_STEEL, -2.0f, -2.8f))
+                    .fireResistant().rarity(Rarity.EPIC)));
+
+    public static final DeferredItem<DestructiveDamascusSteelPickaxeItem> DESTRUCTIVE_DAMASCUS_STEEL_PICKAXE = ITEMS.register("destructive_damascus_steel_pickaxe",
+            () -> new DestructiveDamascusSteelPickaxeItem(ModToolTiers.EARTH_DAMASCUS_STEEL, new Item.Properties()
+                    .attributes(PickaxeItem.createAttributes(ModToolTiers.EARTH_DAMASCUS_STEEL, -2.0f, -2.8f))
+                    .fireResistant().rarity(Rarity.EPIC)));
+
+    public static final DeferredItem<DamascusSteelMattockItem> DAMASCUS_STEEL_MATTOCK = ITEMS.register("damascus_steel_mattock",
+            () -> new DamascusSteelMattockItem(ModToolTiers.DAMASCUS_STEEL, new Item.Properties()
+                    .attributes(ShovelItem.createAttributes(ModToolTiers.DAMASCUS_STEEL, 4.0f, -2.8f))
+                    .fireResistant().rarity(Rarity.RARE)));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

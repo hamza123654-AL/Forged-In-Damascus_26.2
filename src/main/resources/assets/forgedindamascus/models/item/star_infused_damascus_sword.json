@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "forgedindamascus:item/star_infused_damascus_sword"
+  }
+}

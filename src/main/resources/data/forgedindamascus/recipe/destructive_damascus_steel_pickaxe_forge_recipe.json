@@ -1,0 +1,18 @@
+{
+  "type": "forgedindamascus:forge_furnace",
+  "input_1": {
+    "item": "forgedindamascus:earth_cube"
+  },
+  "input_2": {
+    "item": "forgedindamascus:block_of_damascus_steel"
+  },
+  "input_3": {
+    "item": "forgedindamascus:damascus_steel_pickaxe"
+  },
+  "result": {
+    "id": "forgedindamascus:destructive_damascus_steel_pickaxe",
+    "count": 1
+  },
+  "cooking_time": 200,
+  "copy_components_from_input": 3
+}
