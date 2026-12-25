@@ -3,6 +3,7 @@ package net.hamzahimself.forgedindamascus.datagen;
 import java.util.concurrent.CompletableFuture;
 import net.hamzahimself.forgedindamascus.ForgedInDamascus;
 import net.hamzahimself.forgedindamascus.blocks.ModBlocks;
+import net.hamzahimself.forgedindamascus.items.ModToolTiers;
 import net.hamzahimself.forgedindamascus.tags.blocks.CommonBlockTags;
 import net.hamzahimself.forgedindamascus.tags.blocks.ModBlocksTags;
 import net.minecraft.core.HolderLookup;
@@ -126,5 +127,7 @@ public class ModBlocksTagsProvider extends BlockTagsProvider {
 
         tag(CommonBlockTags.PLAYER_WORKSTATIONS_COKE_KILN)
                 .add(ModBlocks.COKE_KILN.get());
+
+         ModToolTiers.TAGS.forEach(t -> tag(t).addTag(ModBlocksTags.INCORRECT_DAMASCUS_STEEL_TOOL));
     }
 }
